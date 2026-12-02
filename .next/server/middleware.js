@@ -1,5 +1,5 @@
 var R=require("./chunks/[turbopack]_runtime.js")("server/middleware.js")
-R.c("server/chunks/[externals]__1lm3gcs-0qq7h._.js")
-R.c("server/chunks/[root-of-the-server]__0978kgu9iw3ga._.js")
+R.c("server/chunks/[externals]__0ehk92o3fo5-r._.js")
+R.c("server/chunks/[root-of-the-server]__1z2mv_4lkoix_._.js")
 R.m(49975)
 module.exports=R.m(49975).exports
