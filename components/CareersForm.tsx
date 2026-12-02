@@ -93,6 +93,7 @@ const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
                     <option value="digital-marketing-manager">Digital Marketing Manager</option>
                     <option value="hr-executive">HR Executive</option>
                     <option value="social-media-intern">Social Media Intern</option>
+                    <option value="seo-executive">SEO Executive</option>
                   </select>
                 </label>
               </div>

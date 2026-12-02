@@ -1175,6 +1175,176 @@ const Careers: React.FC = () => {
                 </div>
               </div>
             </article>
+
+            <article className="car-job-card" data-job-card>
+              <div className="car-job-visual" aria-hidden="true">
+                <span className="car-job-index">04</span>
+                <svg className="car-job-mark" viewBox="801 344 274 272" xmlns="http://www.w3.org/2000/svg">
+                  <path className="car-job-mark-path"
+                    d="M1014.2,569.56c1.74-38.31.87-92.29-14.17-126.43-4.45-10.09-11.39-18.02-21.2-22.92-19.98-9.99-55.06-15.74-77.2-15.78l-54.99-.1c-11.88-.02-22.87-4.01-24.19-14.77-1.4-11.46,9.4-19.23,20.5-20.7,37.6-5.01,74.9-7.39,112.77-5.34,18.7,1.01,36.2,3.78,53.65,9.6,17.16,5.73,29.66,17.62,35.66,34.79s8.71,34.06,9.87,52.44c2.45,39.04-.02,77.43-5.33,116.08-1.52,11.09-10.07,21.87-21.85,19.47-10.45-2.12-14.04-14.54-13.51-26.33Z" />
+                </svg>
+              </div>
+              <div className="car-job-main">
+                <h3>SEO Executive</h3>
+                <div className="car-job-tags">
+                  <span>Full-time</span>
+                  <span>Mumbai, India</span>
+                  <span>1 Open Position</span>
+                  <span>Minimum 1 year</span>
+                </div>
+                <p>Impulse Digital is looking for a proactive and detail-oriented SEO Executive with hands-on experience in on-page SEO, off-page SEO, backlink building and basic technical SEO.</p>
+                <div className="car-job-actions">
+                  <a className="car-job-apply-btn" href="#contact-form" onClick={(e) => {
+                    e.preventDefault();
+                    document.getElementById('contact-form')?.scrollIntoView({ behavior: 'smooth' });
+                  }}>Apply</a>
+                  <button className="car-job-toggle" type="button" aria-expanded="false" aria-controls="job-seo-executive" aria-label="Toggle SEO Executive details">
+                    <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false">
+                      <path d="M1 1L5 5L9 1" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div className="car-job-details" id="job-seo-executive">
+                <p><strong>Company:</strong> Impulse Digital Pvt. Ltd. &nbsp;|&nbsp; <strong>Experience:</strong> Minimum 1 year &nbsp;|&nbsp; <strong>Employment Type:</strong> Full-time &nbsp;|&nbsp; <strong>Open Positions:</strong> 1</p>
+                <p style={{ marginTop: '0.85rem' }}>The candidate will be responsible for executing SEO activities across multiple client websites, improving organic search rankings, generating quality backlinks, increasing organic traffic and enhancing overall search visibility.</p>
+                <div className="car-job-detail-grid">
+                  <div>
+                    <h4>KEY ROLES &amp; RESPONSIBILITIES</h4>
+
+                    <h5>1. Off-Page SEO &amp; Link Building</h5>
+                    <ul>
+                      <li>Develop and execute effective backlink-building strategies to improve website authority and organic rankings.</li>
+                      <li>
+                        Hands-on experience in the following off-page SEO activities:
+                        <ul>
+                          <li>Business listing and local citation building</li>
+                          <li>Social bookmarking (SBM)</li>
+                          <li>Classified submissions</li>
+                          <li>Guest posting and blogger outreach</li>
+                          <li>Press release (PR) submissions</li>
+                          <li>RSS feed submissions</li>
+                          <li>Image and infographic submissions</li>
+                          <li>PPT, PDF and document submissions</li>
+                          <li>Article and blog submissions</li>
+                          <li>Relevant directory submissions</li>
+                          <li>Profile creation and optimisation</li>
+                          <li>Resource page link building</li>
+                          <li>Broken link building</li>
+                          <li>Competitor backlink analysis</li>
+                          <li>Brand mention and link reclamation</li>
+                          <li>Digital PR and editorial outreach</li>
+                        </ul>
+                      </li>
+                      <li>Identify relevant and authoritative websites for quality backlink opportunities.</li>
+                      <li>Evaluate backlink quality based on domain authority, topical relevance, organic traffic and spam indicators.</li>
+                      <li>Understand anchor text distribution, referring domains, follow and nofollow links.</li>
+                      <li>Monitor existing backlinks and identify lost, broken or potentially harmful links.</li>
+                      <li>Research and implement new and effective link-building techniques.</li>
+                      <li>Follow ethical SEO practices and avoid spammy or black-hat link-building techniques.</li>
+                    </ul>
+
+                    <h5>2. On-Page SEO</h5>
+                    <ul>
+                      <li>Conduct keyword research, keyword mapping and search intent analysis.</li>
+                      <li>Identify primary, secondary, long-tail and relevant semantic keywords.</li>
+                      <li>Optimise meta titles, meta descriptions and heading tags.</li>
+                      <li>Optimise website content, blogs, product pages and service pages.</li>
+                      <li>Implement effective internal linking strategies.</li>
+                      <li>Optimise URL structures, image alt tags and image file names.</li>
+                      <li>Identify duplicate content and keyword cannibalisation issues.</li>
+                      <li>Conduct competitor analysis and content gap analysis.</li>
+                      <li>Prepare SEO-friendly content briefs for the content team.</li>
+                      <li>Optimise existing content to improve organic rankings and search visibility.</li>
+                      <li>Understand E-E-A-T principles and helpful content practices.</li>
+                    </ul>
+
+                    <h5>3. Technical SEO</h5>
+                    <ul>
+                      <li>Conduct basic website SEO audits and identify technical issues.</li>
+                      <li>Understand website crawling and indexing.</li>
+                      <li>Monitor and resolve basic Google Search Console issues.</li>
+                      <li>Understand XML sitemaps and robots.txt files.</li>
+                      <li>Identify broken links, 404 errors and redirect issues.</li>
+                      <li>Basic understanding of 301 and 302 redirects, canonical tags and noindex tags.</li>
+                      <li>Basic knowledge of schema markup and structured data.</li>
+                      <li>Monitor website loading speed, mobile friendliness and Core Web Vitals.</li>
+                      <li>Coordinate with the website development team to implement technical SEO recommendations.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h5 style={{ marginTop: 0 }}>4. Local SEO</h5>
+                    <ul>
+                      <li>Create and optimise Google Business Profiles.</li>
+                      <li>Improve local search visibility through relevant citations and business listings.</li>
+                      <li>Maintain NAP (Name, Address and Phone Number) consistency across platforms.</li>
+                      <li>Conduct local keyword research and competitor analysis.</li>
+                      <li>Monitor Google Business Profile performance and recommend improvements.</li>
+                    </ul>
+
+                    <h5>5. SEO Analysis &amp; Reporting</h5>
+                    <ul>
+                      <li>Monitor keyword rankings, organic traffic, impressions, clicks and CTR.</li>
+                      <li>Track backlink acquisition and referring domain growth.</li>
+                      <li>Analyse website performance using Google Analytics 4 and Google Search Console.</li>
+                      <li>Prepare weekly and monthly SEO performance reports.</li>
+                      <li>Maintain daily SEO activity and backlink tracking sheets.</li>
+                      <li>Identify improvement opportunities based on website performance data.</li>
+                      <li>Manage SEO activities across multiple client accounts and industries.</li>
+                    </ul>
+
+                    <h5>6. Emerging SEO Trends</h5>
+                    <ul>
+                      <li>Stay updated with Google algorithm updates and the latest SEO best practices.</li>
+                      <li>Basic understanding of AI Overviews and AI-powered search platforms.</li>
+                      <li>Familiarity with Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO).</li>
+                      <li>Explore emerging opportunities to improve brand visibility across traditional and AI-powered search platforms.</li>
+                    </ul>
+
+                    <h4 style={{ marginTop: '2rem' }}>REQUIRED SKILLS &amp; QUALIFICATIONS</h4>
+                    <ul>
+                      <li>Minimum 1 year of hands-on experience in SEO.</li>
+                      <li>Strong understanding of on-page and off-page SEO.</li>
+                      <li>Practical experience in backlink building and website optimisation.</li>
+                      <li>Basic understanding of technical SEO and website audits.</li>
+                      <li>Good analytical, research and problem-solving skills.</li>
+                      <li>Good written and verbal communication skills.</li>
+                      <li>Ability to manage multiple projects and meet deadlines.</li>
+                      <li>Basic knowledge of WordPress, HTML and website CMS platforms.</li>
+                      <li>Ability to work independently and coordinate with internal teams.</li>
+                      <li>Digital marketing agency experience will be an added advantage.</li>
+                    </ul>
+
+                    <h4 style={{ marginTop: '2rem' }}>SEO TOOLS</h4>
+                    <p style={{ marginBottom: '0.75rem' }}>Hands-on experience or working knowledge of:</p>
+                    <ul>
+                      <li>Google Search Console</li>
+                      <li>Google Analytics 4 (GA4)</li>
+                      <li>Google Keyword Planner</li>
+                      <li>Google Trends</li>
+                      <li>Google Business Profile</li>
+                      <li>Ahrefs / SEMrush / Ubersuggest</li>
+                      <li>Moz</li>
+                      <li>Screaming Frog SEO Spider</li>
+                      <li>Google PageSpeed Insights</li>
+                      <li>Microsoft Excel / Google Sheets</li>
+                    </ul>
+
+                    <h4 style={{ marginTop: '2rem' }}>KEY PERFORMANCE INDICATORS (KPIS)</h4>
+                    <ul>
+                      <li>Organic traffic growth</li>
+                      <li>Keyword ranking improvements</li>
+                      <li>Quality backlink acquisition</li>
+                      <li>Growth in relevant referring domains</li>
+                      <li>Organic search impressions and clicks</li>
+                      <li>Organic click-through rate (CTR)</li>
+                      <li>Website indexing and technical health</li>
+                      <li>Timely execution of SEO activities and reporting</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
