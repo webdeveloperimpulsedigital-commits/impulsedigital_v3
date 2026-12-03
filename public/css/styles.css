@@ -7900,7 +7900,7 @@ button,
 }
 
 .careers-page .car-job-card.is-open .car-job-details {
-    max-height: 920px;
+    max-height: 4500px;
     opacity: 1;
     overflow: visible;
     transform: translateY(0);
@@ -7913,7 +7913,7 @@ button,
 
     .careers-page .car-job-card:hover .car-job-details,
     .careers-page .car-job-card:focus-within .car-job-details {
-        max-height: 920px;
+        max-height: 4500px;
         opacity: 1;
         overflow: visible;
         transform: translateY(0);
@@ -7943,10 +7943,25 @@ button,
     margin: 0 0 1rem;
 }
 
+.careers-page .car-job-details h5 {
+    font-family: var(--font-heading);
+    font-size: clamp(0.95rem, 1.08vw, 1.08rem);
+    line-height: 1.3;
+    color: rgb(188, 178, 255);
+    letter-spacing: 0.02em;
+    margin: 1.5rem 0 0.75rem;
+}
+
 .careers-page .car-job-details ul {
     list-style: none;
     padding: 0;
     margin: 0;
+}
+
+.careers-page .car-job-details ul ul {
+    margin: 0.55rem 0 0.75rem 0.35rem;
+    padding-left: 0.85rem;
+    border-left: 1px solid rgba(138, 92, 246, 0.25);
 }
 
 .careers-page .car-job-details li {
@@ -7965,6 +7980,14 @@ button,
     border-radius: 50%;
     background: var(--impulse-violet);
     box-shadow: 0 0 12px rgba(138, 92, 246, 0.7);
+}
+
+.careers-page .car-job-details ul ul li::before {
+    width: 4px;
+    height: 4px;
+    top: 0.84em;
+    background: rgba(188, 178, 255, 0.7);
+    box-shadow: none;
 }
 
 .careers-page .car-job-apply {
@@ -8291,7 +8314,12 @@ button,
 }
 
 .careers-page .car-jobs-list .car-job-card.is-open .car-job-details {
-    max-height: 920px;
+    max-height: 4500px;
+}
+
+.careers-page .car-job-details strong {
+    color: var(--white);
+    font-weight: 600;
 }
 
 @media (max-width: 900px) {

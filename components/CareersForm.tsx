@@ -2,17 +2,26 @@
 'use client';
 
 
-import React, { useEffect, useRef } from 'react';
-import { usePathname } from 'next/navigation';
+import React, { useEffect, useRef, useState } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
 
 interface CareersFormProps {
   title?: string;
 }
 
+const MAX_RESUME_BYTES = 10 * 1024 * 1024; // 10 MB
+
 const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
   const formRef = useRef<HTMLFormElement>(null);
   const pathname = usePathname();
+  const router = useRouter();
   const isAe = pathname === '/ae' || Boolean(pathname?.startsWith('/ae/'));
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [selectedFileName, setSelectedFileName] = useState('');
+  const [status, setStatus] = useState<{
+    type: 'idle' | 'success' | 'error';
+    message: string;
+  }>({ type: 'idle', message: '' });
 
   useEffect(() => {
     if (formRef.current) {
@@ -41,6 +50,87 @@ const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
       };
     }
   }, []);
+
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    setSelectedFileName(file ? file.name : '');
+    if (status.type === 'error') {
+      setStatus({ type: 'idle', message: '' });
+    }
+  };
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (isSubmitting) return;
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const resume = formData.get('resume');
+
+    if (!(resume instanceof File) || resume.size === 0) {
+      setStatus({
+        type: 'error',
+        message: 'Please attach your resume (PDF, DOC, or DOCX).',
+      });
+      return;
+    }
+
+    if (resume.size > MAX_RESUME_BYTES) {
+      setStatus({
+        type: 'error',
+        message: 'Resume file size must be 10 MB or less.',
+      });
+      return;
+    }
+
+    formData.append('sourcePath', pathname || '/careers/');
+
+    setIsSubmitting(true);
+    setStatus({ type: 'idle', message: '' });
+
+    try {
+      const response = await fetch('/api/careers/', {
+        method: 'POST',
+        body: formData,
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        setStatus({
+          type: 'error',
+          message:
+            data.error ||
+            'Unable to submit your application right now. Please email hr@theimpulsedigital.com.',
+        });
+        setIsSubmitting(false);
+        return;
+      }
+
+      setStatus({
+        type: 'success',
+        message:
+          data.message ||
+          'Thank you! Your application has been sent to our HR team.',
+      });
+      form.reset();
+      setSelectedFileName('');
+      form.querySelectorAll('label.active').forEach((label) => {
+        label.classList.remove('active');
+      });
+
+      const thankYouUrl = isAe ? '/ae/thank-you/' : '/thank-you/';
+      router.push(thankYouUrl);
+      return;
+    } catch {
+      setStatus({
+        type: 'error',
+        message:
+          'Network error while submitting your application. Please try again or email hr@theimpulsedigital.com.',
+      });
+      setIsSubmitting(false);
+    }
+  };
 
   return (
     <section id="contact-form" className="contact glass-panel">
@@ -72,7 +162,23 @@ const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
           </div>
         </div>
         <div className="contact-right contact-page" style={{ flex: '1 1 500px' }}>
-            <form className="contact-shell-form" encType="multipart/form-data" ref={formRef}>
+            <form
+              className="contact-shell-form"
+              method="POST"
+              action="/api/careers/"
+              encType="multipart/form-data"
+              onSubmit={handleSubmit}
+              ref={formRef}
+            >
+              {/* Honeypot anti-spam field */}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+              />
               <div className="contact-form-grid">
                 <label>
                   <span>Your name <span style={{color: '#ff4d4d'}}>*</span></span>
@@ -90,10 +196,12 @@ const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
                   <span>Select position <span style={{color: '#ff4d4d'}}>*</span></span>
                   <select name="position" required defaultValue="">
                     <option value="" disabled></option>
+                    <option value="account-manager">Account Manager</option>
                     <option value="digital-marketing-manager">Digital Marketing Manager</option>
                     <option value="hr-executive">HR Executive</option>
                     <option value="social-media-intern">Social Media Intern</option>
                     <option value="seo-executive">SEO Executive</option>
+                    <option value="general-application">Other / General Application</option>
                   </select>
                 </label>
               </div>
@@ -103,12 +211,50 @@ const CareersForm: React.FC<CareersFormProps> = ({ title }) => {
               </label>
               <label className="contact-upload-field">
                 <span>Attach your resume <span style={{color: '#ff4d4d'}}>*</span></span>
-                <input type="file" name="resume" required accept=".pdf,.doc,.docx" />
-                <strong>Have your resume ready? Attach it here.</strong>
-                <em>Accepted formats: PDF, DOC, DOCX</em>
+                <input
+                  type="file"
+                  name="resume"
+                  required
+                  accept=".pdf,.doc,.docx"
+                  onChange={handleFileChange}
+                />
+                <strong>
+                  {selectedFileName
+                    ? `Selected: ${selectedFileName}`
+                    : 'Have your resume ready? Attach it here.'}
+                </strong>
+                <em>Accepted formats: PDF, DOC, DOCX (Max 10 MB)</em>
               </label>
-              <button type="submit" className="contact-submit">
-                <span>Submit Application</span>
+              {status.type !== 'idle' && (
+                <div
+                  role={status.type === 'error' ? 'alert' : 'status'}
+                  style={{
+                    marginTop: '1rem',
+                    padding: '0.9rem 1.1rem',
+                    borderRadius: '8px',
+                    fontSize: '0.95rem',
+                    lineHeight: 1.5,
+                    background:
+                      status.type === 'success'
+                        ? 'rgba(34, 197, 94, 0.14)'
+                        : 'rgba(239, 68, 68, 0.14)',
+                    border:
+                      status.type === 'success'
+                        ? '1px solid rgba(34, 197, 94, 0.45)'
+                        : '1px solid rgba(239, 68, 68, 0.45)',
+                    color: status.type === 'success' ? '#bbf7d0' : '#fecaca',
+                  }}
+                >
+                  {status.message}
+                </div>
+              )}
+              <button
+                type="submit"
+                className="contact-submit"
+                disabled={isSubmitting}
+                style={isSubmitting ? { opacity: 0.7, cursor: 'not-allowed' } : undefined}
+              >
+                <span>{isSubmitting ? 'Submitting Application...' : 'Submit Application'}</span>
               </button>
             </form>
         </div>
