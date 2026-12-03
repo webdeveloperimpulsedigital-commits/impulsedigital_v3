@@ -81,6 +81,7 @@
   "/api/admin/chats/route": "/api/admin/chats",
   "/api/ae-blog-posts/route": "/api/ae-blog-posts",
   "/api/blog-posts/route": "/api/blog-posts",
+  "/api/careers/route": "/api/careers",
   "/api/chat/route": "/api/chat",
   "/api/lead/route": "/api/lead",
   "/blog/[slug]/page": "/blog/[slug]",

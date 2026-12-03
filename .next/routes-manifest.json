@@ -1444,6 +1444,12 @@
       "namedRegex": "^/api/blog\\-posts(?:/)?$"
     },
     {
+      "page": "/api/careers",
+      "regex": "^/api/careers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/careers(?:/)?$"
+    },
+    {
       "page": "/api/chat",
       "regex": "^/api/chat(?:/)?$",
       "routeKeys": {},
