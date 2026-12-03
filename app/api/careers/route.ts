@@ -6,10 +6,7 @@ export const dynamic = 'force-dynamic';
 
 const MAX_RESUME_BYTES = 10 * 1024 * 1024; // 10 MB
 const ALLOWED_EXTENSIONS = new Set(['.pdf', '.doc', '.docx']);
-const DEFAULT_RECIPIENTS = [
-  'hr@theimpulsedigital.com',
-  'shweta.k@theimpulsedigital.com',
-];
+const DEFAULT_RECIPIENTS = ['hr@theimpulsedigital.com'];
 
 const POSITION_LABELS: Record<string, string> = {
   'account-manager': 'Account Manager',
