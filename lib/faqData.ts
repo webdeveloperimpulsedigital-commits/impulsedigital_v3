@@ -43,6 +43,10 @@ export const defaultFaqs: FAQItem[] = [
   {
     question: "What skills are necessary for an agency before onboarding?",
     answer: "Look for strategic depth over tactical breadth. The digital marketing company should demonstrate the ability to diagnose before prescribing, show named outcomes from comparable engagements, communicate with the same rigour they bring to execution, and operate as a thinking partner rather than a task-taker. At Impulse Digital, every engagement is led by people who understand the business problem first and the marketing channel second."
+  },
+  {
+    question: "How much does digital marketing cost for a manufacturing company?",
+    answer: "We prepare a proposal around the products you want to promote, the markets you serve and the work your website needs. For example, promoting one product line in India has a different scope from building an export campaign across several countries. Depending on the agreed scope, a monthly retainer can include SEO, technical content, campaign management and reporting. If paid advertising is part of the plan, your proposal will show the agency fee and media budget separately so you can see the total investment before you commit."
   }
 ];
 
