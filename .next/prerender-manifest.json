@@ -94,74 +94,11 @@
       ]
     }
   },
-  "dynamicRoutes": {
-    "/ae/blog/[slug]": {
-      "routeType": "page",
-      "response": "empty",
-      "compute": "blocking",
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "routeRegex": "^/ae/blog/([^/]+?)(?:/)?$",
-      "dataRoute": "/ae/blog/[slug].rsc",
-      "fallback": null,
-      "fallbackRootParams": [],
-      "fallbackRouteParams": [],
-      "dataRouteRegex": "^/ae/blog/([^/]+?)\\.rsc$",
-      "prefetchDataRoute": null,
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
-    "/blog/[slug]": {
-      "routeType": "page",
-      "response": "empty",
-      "compute": "blocking",
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "routeRegex": "^/blog/([^/]+?)(?:/)?$",
-      "dataRoute": "/blog/[slug].rsc",
-      "fallback": null,
-      "fallbackRootParams": [],
-      "fallbackRouteParams": [],
-      "dataRouteRegex": "^/blog/([^/]+?)\\.rsc$",
-      "prefetchDataRoute": null,
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    }
-  },
+  "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "df077a06aba9dd518211e30a756a94d1",
-    "previewModeSigningKey": "209c85f7705ae50bb6b79e5dc830809cac57e02a17db2e2eb863b0202da18283",
-    "previewModeEncryptionKey": "ef9029dd58646d42c2c9e7ba6a4a0217856f54148d4466fd7e5f152165e21197"
+    "previewModeId": "0834aa2b8863452b11c3d67d71348c76",
+    "previewModeSigningKey": "aa70c95aad083142f2871728089684c7f6623a20f88da1226cc6742e06a30e0f",
+    "previewModeEncryptionKey": "0e3c743d57f10a92726c78f562599f15036d47b19920424bcc6ba140d76ac67b"
   }
 }
