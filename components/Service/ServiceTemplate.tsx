@@ -608,12 +608,17 @@ export const ServiceFAQ: React.FC<{ data: any }> = ({ data }) => {
   );
 };
 
-function formatStatValue(target: number | string, suffix = '', decimals: number | string = 0): string {
+function formatStatValue(
+  target: number | string,
+  suffix = '',
+  decimals: number | string = 0,
+  prefix = ''
+): string {
   const num = typeof target === 'number' ? target : parseFloat(String(target ?? '0'));
   const dec = typeof decimals === 'number' ? decimals : parseInt(String(decimals ?? '0'), 10);
-  if (Number.isNaN(num)) return `0${suffix || ''}`;
+  if (Number.isNaN(num)) return `${prefix || ''}0${suffix || ''}`;
   const val = dec > 0 ? num.toFixed(dec) : Math.round(num).toLocaleString('en-US');
-  return `${val}${suffix || ''}`;
+  return `${prefix || ''}${val}${suffix || ''}`;
 }
 
 export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
@@ -636,20 +641,21 @@ export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
 
       document.querySelectorAll('[data-stat-target]').forEach((el) => {
         const target = parseFloat(el.getAttribute('data-stat-target') || '0');
+        const prefix = el.getAttribute('data-stat-prefix') || '';
         const suffix = el.getAttribute('data-stat-suffix') || '';
         const decimals = parseInt(el.getAttribute('data-stat-decimals') || '0', 10);
         const obs = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
             const proxy = { v: 0 };
-            el.textContent = formatStatValue(0, suffix, decimals);
+            el.textContent = formatStatValue(0, suffix, decimals, prefix);
             gsap.to(proxy, {
               v: target, duration: 2.0, ease: 'power3.out',
               onUpdate: () => {
-                el.textContent = formatStatValue(proxy.v, suffix, decimals);
+                el.textContent = formatStatValue(proxy.v, suffix, decimals, prefix);
               },
               onComplete: () => {
-                el.textContent = formatStatValue(target, suffix, decimals);
+                el.textContent = formatStatValue(target, suffix, decimals, prefix);
               }
             });
             obs.unobserve(el);
@@ -673,8 +679,14 @@ export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
           {data.metrics.map((stat: any, i: number) => (
             <div className="svc-stat" key={i}>
               <div className="svc-stat-mark mark-glyph"><svg viewBox="801 344 274 272"><use href="#impulse-mark" /></svg></div>
-              <div className="svc-stat-number" data-stat-target={stat.target} data-stat-suffix={stat.suffix} data-stat-decimals={stat.decimals}>
-                {formatStatValue(stat.target, stat.suffix, stat.decimals)}
+              <div
+                className="svc-stat-number"
+                data-stat-target={stat.target}
+                data-stat-prefix={stat.prefix || ''}
+                data-stat-suffix={stat.suffix}
+                data-stat-decimals={stat.decimals}
+              >
+                {formatStatValue(stat.target, stat.suffix, stat.decimals, stat.prefix)}
               </div>
               <p className="svc-stat-desc">{stat.desc}</p>
             </div>
