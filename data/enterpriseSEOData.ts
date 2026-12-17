@@ -5,7 +5,7 @@ export const enterpriseSEOData = {
       "Services"
     ],
     "headlineAccent": "Services",
-    "description": "<span class=\"seo-hero-lead\">Large websites are built around the business.</span> Buyers are not. They want the right page, proof and next step without fighting the structure. Impulse Digital builds enterprise SEO systems that make complex websites easier to find, understand, manage and grow.",
+    "description": "<span class=\"seo-hero-lead\">Impulse Digital is an enterprise SEO agency based in Mumbai, India that builds scalable search architecture, technical SEO governance, and Generative Engine Optimisation (GEO) systems for large, multi-region, and multi-stakeholder websites trusted by teams at Qure.ai, ElectroMech, HDFC Securities, Aditya Birla Group, and Tata Consumer Products.",
     "buttons": [
       {
         "text": "Find Your Enterprise Search Gaps",
@@ -112,7 +112,7 @@ export const enterpriseSEOData = {
     "outro": "The issue is not always lack of content.\nSometimes the right answer already exists.\nIt is just buried too deep for the buyer to reach."
   },
   "whenToUse": {
-    "title": "We Build Enterprise SEO Around Control, Clarity, and Scale",
+    "title": "An Enterprise SEO Service Built Around Control, Clarity, and Scale",
     "paragraphs": [
       "Enterprise SEO becomes weak when every team solves search in its own way.",
       "One team owns content. Another owns tech. Another owns product pages. Another owns regional pages. Another owns campaigns. Another owns reporting. Everyone is moving. But the search system is not always moving together."
@@ -131,7 +131,7 @@ export const enterpriseSEOData = {
     "punchline": ["Not more pages.", "Fewer places for demand to disappear."]
   },
   "process": {
-    "title": "How We Build Enterprise SEO That Compounds",
+    "title": "How Our Enterprise SEO Agency Builds Search Systems That Compound",
     "steps": [
       {
         "num": "1.",
@@ -162,7 +162,7 @@ export const enterpriseSEOData = {
     "footer": "The aim is not to optimise pages one by one forever.\n\nThe aim is to build a system that keeps improving even as the website grows."
   },
   "fit": {
-    "title": "Enterprise SEO Is Right for You If",
+    "title": "Our Enterprise SEO Service Is Right for Your If",
     "list": [
       "Your website has scale, complexity, or multiple teams involved.",
       "Your technical SEO issues are recurring across templates or page types.",
@@ -198,40 +198,36 @@ export const enterpriseSEOData = {
     "title": "What to Know Before You Scale Search",
     "items": [
       {
-        "q": "What is enterprise SEO?",
-        "a": "Enterprise SEO is SEO for large, complex websites. It focuses on technical health, content architecture, governance, internal linking, structured data, reporting, and search visibility at scale."
+        "q": "Does your enterprise SEO service help our brand show up on ChatGPT, Perplexity, and Google AI Overviews?",
+        "a": "Yes. Corporate buyers increasingly shortlist agencies and vendors inside ChatGPT, Perplexity, Claude, and Google AI Overviews alongside traditional Google Search results. Our enterprise SEO service includes Generative Search Optimisation (GSO) within the core scope. We verify that search and answer crawlers can access your pages without firewall blocks, place clear factual proof and schema markup on key service pages, and strengthen third-party mentions across the industry directories those platforms reference."
       },
       {
-        "q": "How is enterprise SEO different from regular SEO?",
-        "a": "Regular SEO often improves a smaller set of pages. Enterprise SEO works across large websites, multiple teams, many page types, regional needs, technical systems, and approval layers."
+        "q": "When should a brand hire an enterprise SEO company instead of a regular SEO vendor?",
+        "a": "Standard SEO work focuses on editing individual pages one by one. That approach stops working once a website grows past a few thousand URLs or spans multiple business units. You need an enterprise SEO company when small template flaws, duplicate filter URLs, or uncoordinated publishing start hurting rankings across entire directories. Backed by 34 years of combined senior search experience across mandates like Qure.ai and ElectroMech, our team fixes the underlying page templates, site structure, and crawl rules so organic visibility holds up as your site grows."
       },
       {
-        "q": "Why do large websites need a different SEO approach?",
-        "a": "Large websites create scale problems. Small technical issues, weak templates, inconsistent content, duplicate pages, and unclear internal linking can multiply quickly and affect performance across the site."
+        "q": "How do you protect rankings and leads during a website redesign or CMS migration?",
+        "a": "Migrations and redesigns are usually where established brands lose years of organic traffic overnight. Before launch, we benchmark every traffic-driving and backlinked URL, map direct redirects to the new structure, update legacy internal links, and audit the staging site prior to go-live. After launch, we check Google Search Console crawl logs and indexation status daily. Following this structured rebuild process on Qure.ai's US healthcare search mandate helped deliver 20 qualified organic leads in the first month and 737% organic traffic growth overall."
       },
       {
         "q": "What does enterprise technical SEO include?",
-        "a": "It can include crawlability, indexation, site architecture, Core Web Vitals, duplicate content, structured data, internal linking, rendering, templates, redirects, and technical prioritisation."
+        "a": "We focus on the technical bottlenecks that hold large websites back in Google Search. That covers server crawl efficiency, indexation cleanup, JavaScript rendering checks, URL parameter and filter controls, canonical and redirect mapping, Core Web Vitals fixes across page templates, and structured data markup. Before your developers push major site updates live, we check the staging build so a routine code release does not accidentally drop important pages out of the index."
       },
       {
-        "q": "Can you manage SEO across multiple teams?",
-        "a": "Yes. Enterprise SEO needs governance. We help create shared standards, documentation, reporting rhythms, and prioritisation frameworks so marketing, content, product, design, and tech teams can work in one direction."
+        "q": "How does your enterprise SEO agency coordinate across product, content, and engineering teams?",
+        "a": "Most large websites do not stall because they lack an audit. Fixes get stuck when developers are handed a 100-page PDF that does not fit their sprint backlog. When we step in as your enterprise SEO agency, we write clear ticket specifications for developers, test changes on staging servers before release, and set practical publishing rules for content and regional teams. Marketing, product, and engineering work from one shared priority list ordered by commercial impact and development effort."
       },
       {
-        "q": "Can you support multilingual or multi-region SEO?",
-        "a": "Yes. We can support regional keyword mapping, localisation inputs, hreflang recommendations, market-specific page structures, and consistency across countries or languages."
+        "q": "Can you handle multi-region, multi-city, or international websites?",
+        "a": "Yes. Running one brand across India, the UAE, the United States, or multiple city markets requires clean folder and domain boundaries so regional pages do not undercut your main pages. We plan country and city folder structures, set up and test hreflang tags, and research how local buyers actually phrase searches in each market rather than relying on word-for-word translations. This approach has helped B2B and industrial clients like ElectroMech earn first-page rankings across international markets."
       },
       {
-        "q": "How do you approach enterprise content?",
-        "a": "We organise content around buyer intent, topic depth, service priorities, decision-stage needs, internal linking, and authority. The goal is to make expertise easier to find and trust."
+        "q": "How do you manage content on a large website without pages competing against each other?",
+        "a": "Publishing more pages often hurts large websites when three different URLs end up competing for the same buyer search. We prevent this through single-topic page ownership. Before any new page goes live, we map commercial, comparison, and research queries so one primary URL owns each search intent. Where older pages already overlap, we consolidate them and clean up internal links so buyers and search crawlers reach the strongest page first."
       },
       {
-        "q": "How do you measure enterprise SEO success?",
-        "a": "We look at organic visibility, priority keyword movement, technical health, indexed pages, crawl efficiency, traffic quality, conversions, content performance, implementation progress, and business impact."
-      },
-      {
-        "q": "Is enterprise SEO a one-time project?",
-        "a": "It can begin with an audit or roadmap, but enterprise SEO works best as an ongoing system because large websites keep changing."
+        "q": "Do you offer your enterprise SEO service as a one-time audit or an ongoing retainer, and how do you measure results?",
+        "a": "Most engagements start with a technical and content baseline audit paired with a 90-day action plan, and clients typically continue on a monthly enterprise SEO service retainer because large websites change every week. We do not promise guaranteed rankings or pad reports with vanity impression charts. Monthly reviews connect Google Search Console evidence directly to Google Analytics and your CRM pipeline, tracking non-brand search visibility, qualified enquiries, phone calls, and organic lead conversions."
       },
       {
         "q": "Is enterprise SEO right for every business?",
