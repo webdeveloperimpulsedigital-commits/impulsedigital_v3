@@ -1,11 +1,10 @@
 export const enterpriseSEOData = {
   "hero": {
     "headlineParts": [
-      "Your Website May Be Large.",
-      "The Buyer’s Patience",
-      "Is Not."
+      "Enterprise SEO",
+      "Services"
     ],
-    "headlineAccent": "Is Not.",
+    "headlineAccent": "Services",
     "description": "<span class=\"seo-hero-lead\">Large websites are built around the business.</span> Buyers are not. They want the right page, proof and next step without fighting the structure. Impulse Digital builds enterprise SEO systems that make complex websites easier to find, understand, manage and grow.",
     "buttons": [
       {
