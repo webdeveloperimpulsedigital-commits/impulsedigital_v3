@@ -18,8 +18,8 @@
     "@types/nodemailer": "^8.0.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "next": "16.4.6",
-    "nodemailer": "^10.6.3",
+    "next": "16.5.3",
+    "nodemailer": "^10.6.7",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.4",
     "react-dom": "19.2.4",
@@ -33,6 +33,7 @@
     "sharp": "^0.35.5",
     "nanoid": "^3.3.18",
     "source-map-js": "^1.2.2",
-    "baseline-browser-mapping": "^2.11.30"
+    "baseline-browser-mapping": "^2.11.30",
+    "semver": "^7.8.6"
   }
 }

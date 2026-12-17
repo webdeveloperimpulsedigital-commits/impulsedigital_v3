@@ -40,7 +40,11 @@ function sanitizeFilename(filename: string): string {
 }
 
 function isValidEmail(email: string): boolean {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  return /^[^\s@<>",;()]+@[^\s@<>",;()]+\.[^\s@<>",;()]+$/.test(email);
+}
+
+function sanitizeHeaderText(value: string): string {
+  return value.replace(/[\r\n]+/g, ' ').trim();
 }
 
 export async function POST(req: NextRequest) {
@@ -243,11 +247,14 @@ export async function POST(req: NextRequest) {
       .filter(Boolean)
       .join('\n');
 
+    const safeHeaderName = sanitizeHeaderText(name);
+    const safeHeaderPosition = sanitizeHeaderText(positionLabel);
+
     await transporter.sendMail({
       from: fromAddress,
       to: toList,
-      replyTo: `"${name.replace(/"/g, '')}" <${email}>`,
-      subject: `New Career Application: ${positionLabel} — ${name}`,
+      replyTo: { name: safeHeaderName, address: email },
+      subject: `New Career Application: ${safeHeaderPosition} — ${safeHeaderName}`,
       text: textContent,
       html: htmlContent,
       attachments: [
