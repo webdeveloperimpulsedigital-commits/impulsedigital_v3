@@ -608,8 +608,17 @@ export const ServiceFAQ: React.FC<{ data: any }> = ({ data }) => {
   );
 };
 
+function formatStatValue(target: number | string, suffix = '', decimals: number | string = 0): string {
+  const num = typeof target === 'number' ? target : parseFloat(String(target ?? '0'));
+  const dec = typeof decimals === 'number' ? decimals : parseInt(String(decimals ?? '0'), 10);
+  if (Number.isNaN(num)) return `0${suffix || ''}`;
+  const val = dec > 0 ? num.toFixed(dec) : Math.round(num).toLocaleString('en-US');
+  return `${val}${suffix || ''}`;
+}
+
 export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
   useEffect(() => {
+    const observers: IntersectionObserver[] = [];
     const cancel = whenGsapReady((gsap, ScrollTrigger) => {
       const statsGrid = document.querySelector('.svc-stats-grid');
       const statsCols = document.querySelectorAll('.svc-stat');
@@ -633,20 +642,27 @@ export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
             const proxy = { v: 0 };
+            el.textContent = formatStatValue(0, suffix, decimals);
             gsap.to(proxy, {
               v: target, duration: 2.0, ease: 'power3.out',
               onUpdate: () => {
-                const val = decimals > 0 ? proxy.v.toFixed(decimals) : Math.round(proxy.v).toLocaleString();
-                el.textContent = val + suffix;
+                el.textContent = formatStatValue(proxy.v, suffix, decimals);
+              },
+              onComplete: () => {
+                el.textContent = formatStatValue(target, suffix, decimals);
               }
             });
             obs.unobserve(el);
           });
         }, { threshold: 0.4 });
         obs.observe(el);
+        observers.push(obs);
       });
     });
-    return cancel;
+    return () => {
+      cancel();
+      observers.forEach((obs) => obs.disconnect());
+    };
   }, []);
 
   return (
@@ -657,7 +673,9 @@ export const ServiceStats: React.FC<{ data: any }> = ({ data }) => {
           {data.metrics.map((stat: any, i: number) => (
             <div className="svc-stat" key={i}>
               <div className="svc-stat-mark mark-glyph"><svg viewBox="801 344 274 272"><use href="#impulse-mark" /></svg></div>
-              <div className="svc-stat-number" data-stat-target={stat.target} data-stat-suffix={stat.suffix} data-stat-decimals={stat.decimals}>0</div>
+              <div className="svc-stat-number" data-stat-target={stat.target} data-stat-suffix={stat.suffix} data-stat-decimals={stat.decimals}>
+                {formatStatValue(stat.target, stat.suffix, stat.decimals)}
+              </div>
               <p className="svc-stat-desc">{stat.desc}</p>
             </div>
           ))}

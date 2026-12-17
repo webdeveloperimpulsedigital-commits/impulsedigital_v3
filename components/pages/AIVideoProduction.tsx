@@ -487,6 +487,14 @@ const AIVideoProduction: React.FC<{ data: any }> = ({ data }) => {
     const pageScrollTriggers: any[] = [];
 
     // Stats reveal sequence
+    const formatStatValue = (target: number | string, suffix = '', decimals: number | string = 0) => {
+      const num = typeof target === 'number' ? target : parseFloat(String(target ?? '0'));
+      const dec = typeof decimals === 'number' ? decimals : parseInt(String(decimals ?? '0'), 10);
+      if (Number.isNaN(num)) return `0${suffix || ''}`;
+      const val = dec > 0 ? num.toFixed(dec) : Math.round(num).toLocaleString('en-US');
+      return `${val}${suffix || ''}`;
+    };
+
     const statsGrid = document.querySelector('.svc-stats-grid');
     const statsCols = document.querySelectorAll('.svc-stat');
     if (statsGrid && statsCols.length) {
@@ -496,6 +504,13 @@ const AIVideoProduction: React.FC<{ data: any }> = ({ data }) => {
         start: 'top 70%',
         once: true,
         onEnter: () => {
+          statsCols.forEach((col) => {
+            const numEl = col.querySelector('[data-stat-target]');
+            if (!numEl) return;
+            const suffix = numEl.getAttribute('data-stat-suffix') || '';
+            const decimals = parseInt(numEl.getAttribute('data-stat-decimals') || '0', 10);
+            numEl.textContent = formatStatValue(0, suffix, decimals);
+          });
           gsap.to(statsCols, {
             opacity: 1, y: 0,
             duration: 0.8,
@@ -515,8 +530,10 @@ const AIVideoProduction: React.FC<{ data: any }> = ({ data }) => {
                   ease: 'power3.out',
                   delay: 0.1,
                   onUpdate: () => {
-                    const val = decimals > 0 ? proxy.v.toFixed(decimals) : Math.round(proxy.v).toLocaleString();
-                    numEl.textContent = val + suffix;
+                    numEl.textContent = formatStatValue(proxy.v, suffix, decimals);
+                  },
+                  onComplete: () => {
+                    numEl.textContent = formatStatValue(target, suffix, decimals);
                   }
                 });
               });
@@ -697,7 +714,15 @@ const AIVideoProduction: React.FC<{ data: any }> = ({ data }) => {
             {data.stats.metrics.map((stat, i) => (
               <div className="svc-stat" key={i}>
                 <div className="svc-stat-mark mark-glyph"><svg viewBox="801 344 274 272"><use href="#impulse-mark" /></svg></div>
-                <div className="svc-stat-number" data-stat-target={stat.target} data-stat-suffix={stat.suffix} data-stat-decimals={stat.decimals}>0</div>
+                <div className="svc-stat-number" data-stat-target={stat.target} data-stat-suffix={stat.suffix} data-stat-decimals={stat.decimals}>
+                  {(() => {
+                    const num = typeof stat.target === 'number' ? stat.target : parseFloat(String(stat.target ?? '0'));
+                    const dec = typeof stat.decimals === 'number' ? stat.decimals : parseInt(String(stat.decimals ?? '0'), 10);
+                    if (Number.isNaN(num)) return `0${stat.suffix || ''}`;
+                    const val = dec > 0 ? num.toFixed(dec) : Math.round(num).toLocaleString('en-US');
+                    return `${val}${stat.suffix || ''}`;
+                  })()}
+                </div>
                 <p className="svc-stat-desc">{stat.desc}</p>
               </div>
             ))}
