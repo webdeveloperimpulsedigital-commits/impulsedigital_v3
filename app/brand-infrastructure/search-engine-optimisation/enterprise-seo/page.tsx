@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import EnterpriseSEO from '@/components/pages/EnterpriseSEO';
+import { buildSeoCaseStudiesData } from '@/data/seoCaseStudiesData';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
   title: 'Enterprise SEO Agency & Services in India | Impulse Digital',
@@ -60,7 +61,7 @@ export default function EnterpriseSEOPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
       />
-      <EnterpriseSEO />
+      <EnterpriseSEO caseStudies={buildSeoCaseStudiesData('Proven Outcomes From Our Enterprise SEO Service')} />
     </>
   );
 

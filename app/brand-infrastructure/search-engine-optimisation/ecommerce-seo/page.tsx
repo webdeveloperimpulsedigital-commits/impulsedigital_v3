@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import ECommerceSEO from '@/components/pages/ECommerceSEO';
+import { buildSeoCaseStudiesData } from '@/data/seoCaseStudiesData';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
   title: 'Ecommerce SEO Services | Impulse Digital',
@@ -60,7 +61,7 @@ export default function ECommerceSEOPage() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
           />
-          <ECommerceSEO />
+          <ECommerceSEO caseStudies={buildSeoCaseStudiesData('Proven Outcomes From Our eCommerce SEO Service')} />
         </>
       );
         

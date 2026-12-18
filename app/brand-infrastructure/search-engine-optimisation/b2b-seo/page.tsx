@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import B2BSEO from '@/components/pages/B2BSEO';
+import { buildSeoCaseStudiesData } from '@/data/seoCaseStudiesData';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
   title: 'B2B SEO Agency in Mumbai & Services India | Impulse Digital',
@@ -71,8 +72,7 @@ export default function B2BSEOPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
       />
-      <B2BSEO />
+      <B2BSEO caseStudies={buildSeoCaseStudiesData('Proven Outcomes From Our B2B SEO Service')} />
     </>
   );
-
 }
