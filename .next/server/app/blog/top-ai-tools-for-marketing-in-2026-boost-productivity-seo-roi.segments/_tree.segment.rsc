@@ -7,9 +7,8 @@
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=optional","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style",{"media":"print"}]
 :HL["/css/blog.css?v=1","style"]
-:HL["https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2026/04/pensive-man-in-denim-shirt-contemplates-future-2026-03-13-04-23-19-utc.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"top-ai-tools-for-marketing-in-2026-boost-productivity-seo-roi","s":["sitemap-index"]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
-0:{"b":"0c_0rdeuPUlYcrXahp2Tq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fJIGActDwpsSJza8_SGQj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
