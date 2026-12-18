@@ -4,8 +4,6 @@ import RootDocument from '@/components/RootDocument';
 import '../globals.css';
 import '../styles/resources.css';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: {
     default: 'Best Digital Marketing Agency in Mumbai | Impulse Digital',
