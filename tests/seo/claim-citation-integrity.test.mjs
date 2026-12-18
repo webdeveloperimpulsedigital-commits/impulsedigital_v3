@@ -50,8 +50,8 @@ test('ecommerce proof is qualified to selected engagements', async () => {
   const sources = await Promise.all([
     read('data/websiteDevelopmentData.ts'),
     read('data/ae/websiteDevelopmentData.ts'),
-    read('app/ppt/PPTGalleryClient.tsx'),
-    read('app/ae/ppt/PPTGalleryClient.tsx'),
+    read('app/(in)/ppt/PPTGalleryClient.tsx'),
+    read('app/(ae)/ae/ppt/PPTGalleryClient.tsx'),
   ]);
 
   for (const source of sources) {

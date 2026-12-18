@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   // Limit build workers so Hostinger container doesn't hit thread/process limit (OS error 11)
   experimental: {
     cpus: 4,
+    globalNotFound: true,
   },
 
   // Preserve existing URL structure — all routes have trailing slashes

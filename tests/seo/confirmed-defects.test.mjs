@@ -5,15 +5,15 @@ import test from 'node:test';
 const read = (path) => readFile(new URL(`../../${path}`, import.meta.url), 'utf8');
 
 const uaeLocationPages = [
-  'app/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/ajman/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/al-ain/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/business-bay/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/deira/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/fujairah/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/sharjah/page.tsx',
-  'app/ae/brand-infrastructure/search-engine-optimisation/uae/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/ajman/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/al-ain/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/business-bay/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/deira/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/fujairah/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/sharjah/page.tsx',
+  'app/(ae)/ae/brand-infrastructure/search-engine-optimisation/uae/page.tsx',
 ];
 
 test('UAE location pages do not claim an unverified LocalBusiness', async () => {
@@ -31,9 +31,15 @@ test('UAE location pages do not duplicate FAQPage owned by SEOLocationTemplate',
 });
 
 test('root metadata does not infer cross-market city equivalence', async () => {
-  const source = await read('app/layout.tsx');
-  assert.doesNotMatch(source, /exactLocationMap/);
-  assert.doesNotMatch(source, /navi-mumbai\/?['"]\s*:\s*['"]\/brand-infrastructure\/search-engine-optimisation\/abu-dhabi/);
+  const sources = await Promise.all([
+    read('app/(in)/layout.tsx'),
+    read('app/(ae)/layout.tsx'),
+    read('seo/registries/pages.ts'),
+  ]);
+  for (const source of sources) {
+    assert.doesNotMatch(source, /exactLocationMap/);
+    assert.doesNotMatch(source, /navi-mumbai\/?['"]\s*:\s*['"]\/brand-infrastructure\/search-engine-optimisation\/abu-dhabi/);
+  }
 });
 
 test('regional links do not route one city to a different city', async () => {
@@ -43,7 +49,7 @@ test('regional links do not route one city to a different city', async () => {
 });
 
 test('UAE homepage graph references the stable root organization ID', async () => {
-  const source = await read('app/ae/page.tsx');
+  const source = await read('app/(ae)/ae/page.tsx');
   assert.doesNotMatch(source, /https:\/\/www\.theimpulsedigital\.com\/ae\/#organization/);
   assert.match(source, /buildHomeGraph\(['"]ae['"]\)/);
   const entities = await read('seo/registries/entities.ts');

@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 
 export type Market = 'in' | 'ae';
@@ -404,4 +405,32 @@ export function getMarketDestination(pathname: string, targetMarket: Market): st
     return '/brand-infrastructure/search-engine-optimisation/';
   }
   return '/';
+}
+
+export function withRegistryMetadata(
+  pathname: string,
+  metadata: Metadata,
+): Metadata {
+  const pageRecord = getPageRecord(pathname);
+  const alternates = getAlternates(pathname);
+  const isNoindex = pageRecord?.state === 'noindex';
+
+  const robots = isNoindex
+    ? { index: false, follow: false, nocache: true }
+    : (metadata.robots ?? { index: true, follow: true });
+
+  const resolvedAlternates = isNoindex
+    ? {}
+    : alternates.canonical
+      ? {
+          canonical: alternates.canonical,
+          ...(alternates.languages ? { languages: alternates.languages } : {}),
+        }
+      : metadata.alternates;
+
+  return {
+    ...metadata,
+    robots,
+    ...(resolvedAlternates !== undefined ? { alternates: resolvedAlternates } : {}),
+  };
 }

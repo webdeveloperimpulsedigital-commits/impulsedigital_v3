@@ -33,9 +33,10 @@ test('publication registry has unique, real and sitemap-safe paths', async () =>
 
   for (const page of SITEMAP_PAGES) {
     assert.equal(page.state, 'public', page.path);
+    const group = page.market === 'ae' ? '(ae)' : '(in)';
     const file = page.path === '/'
-      ? new URL('app/page.tsx', root)
-      : new URL(`app/${page.path.replace(/^\/|\/$/g, '')}/page.tsx`, root);
+      ? new URL('app/(in)/page.tsx', root)
+      : new URL(`app/${group}/${page.path.replace(/^\/|\/$/g, '')}/page.tsx`, root);
     assert.equal((await stat(file)).isFile(), true, page.path);
   }
 
@@ -111,7 +112,8 @@ test('UAE SEO conversion routes stay inside the UAE journey', async () => {
 
 test('lead analytics requires a recent same-tab submission and excludes non-production traffic', async () => {
   const analytics = await read('lib/leadAnalytics.ts');
-  const layout = await read('app/layout.tsx');
+  const rootDoc = await read('components/RootDocument.tsx');
+  const adminLayout = await read('app/(admin)/layout.tsx');
   const contact = await read('components/Contact.tsx');
 
   assert.match(analytics, /sessionStorage\.setItem\(SUBMISSION_KEY/);
@@ -119,8 +121,9 @@ test('lead analytics requires a recent same-tab submission and excludes non-prod
   assert.match(analytics, /MAX_SUBMISSION_AGE_MS/);
   assert.match(analytics, /submission\.region !== expectedRegion/);
   assert.match(analytics, /lead_form_success/);
-  assert.match(layout, /!pathname\.startsWith\('\/admin\/'\)/);
-  assert.match(layout, /hostname === 'www\.theimpulsedigital\.com'/);
+  assert.match(rootDoc, /!window\.location\.pathname\.startsWith\('\/admin\/'\)/);
+  assert.match(rootDoc, /=== 'www\.theimpulsedigital\.com'/);
+  assert.match(adminLayout, /disableAnalytics/);
   assert.match(contact, /markLeadFormAttempt/);
 });
 
@@ -161,18 +164,24 @@ test('UAE subpages retain UAE navigation identity', async () => {
 
 test('sitemap and root metadata are driven by the publication registry', async () => {
   const sitemap = await read('app/sitemap.ts');
-  const layout = await read('app/layout.tsx');
+  const registry = await read('seo/registries/pages.ts');
+  const indiaHome = await read('app/(in)/page.tsx');
+  const uaeHome = await read('app/(ae)/ae/page.tsx');
   assert.match(sitemap, /SITEMAP_PAGES/);
   assert.doesNotMatch(sitemap, /priority|changeFrequency|new Date/);
-  assert.match(layout, /getAlternates\(pathname\)/);
-  assert.doesNotMatch(layout, /x-default/);
+  assert.match(registry, /getAlternates\(pathname\)/);
+  assert.match(indiaHome, /withRegistryMetadata\('\/'/);
+  assert.match(uaeHome, /withRegistryMetadata\('\/ae\/'/);
+  assert.doesNotMatch(registry, /x-default/);
 });
 
 test('noindex and not-found pages cannot inherit hreflang clusters', async () => {
   for (const path of [
-    'app/not-found.tsx',
-    'app/thank-you/page.tsx',
-    'app/ae/thank-you/page.tsx',
+    'app/global-not-found.tsx',
+    'app/(in)/not-found.tsx',
+    'app/(ae)/ae/not-found.tsx',
+    'app/(in)/thank-you/page.tsx',
+    'app/(ae)/ae/thank-you/page.tsx',
   ]) {
     const source = await read(path);
     assert.match(source, /index:\s*false/, path);
@@ -201,13 +210,13 @@ test('blog proxy rewrites raw, JSON-escaped and encoded legacy identities', asyn
 
 test('one visible component owns FAQ schema on commercial and social location pages', async () => {
   const files = [
-    'app/digital-marketing-agency-in-india/page.tsx',
-    'app/digital-marketing-agency-in-thane/page.tsx',
-    'app/digital-marketing-agency-in-navi-mumbai/page.tsx',
-    'app/digital-marketing-agency-in-pune/page.tsx',
-    'app/ae/digital-marketing-agency-in-abu-dhabi/page.tsx',
-    'app/ae/digital-marketing-agency-in-sharjah/page.tsx',
-    'app/ae/digital-marketing-agency-in-ajman/page.tsx',
+    'app/(in)/digital-marketing-agency-in-india/page.tsx',
+    'app/(in)/digital-marketing-agency-in-thane/page.tsx',
+    'app/(in)/digital-marketing-agency-in-navi-mumbai/page.tsx',
+    'app/(in)/digital-marketing-agency-in-pune/page.tsx',
+    'app/(ae)/ae/digital-marketing-agency-in-abu-dhabi/page.tsx',
+    'app/(ae)/ae/digital-marketing-agency-in-sharjah/page.tsx',
+    'app/(ae)/ae/digital-marketing-agency-in-ajman/page.tsx',
   ];
   for (const path of files) {
     const source = await read(path);
@@ -216,7 +225,7 @@ test('one visible component owns FAQ schema on commercial and social location pa
   }
 
   const socialDir = new URL(
-    'app/brand-infrastructure/social-media-marketing/',
+    'app/(in)/brand-infrastructure/social-media-marketing/',
     root,
   );
   for (const slug of ['andheri', 'malad', 'mumbai', 'navi-mumbai', 'thane', 'vashi']) {
@@ -227,8 +236,8 @@ test('one visible component owns FAQ schema on commercial and social location pa
 
 test('homepage entity graph uses stable IDs and only existing assets', async () => {
   const structuredData = await read('lib/structuredData.ts');
-  const india = await read('app/page.tsx');
-  const uae = await read('app/ae/page.tsx');
+  const india = await read('app/(in)/page.tsx');
+  const uae = await read('app/(ae)/ae/page.tsx');
 
   assert.match(structuredData, /ENTITY_IDS\.organization/);
   assert.match(structuredData, /ENTITY_IDS\.website/);
