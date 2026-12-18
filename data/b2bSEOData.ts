@@ -1,12 +1,12 @@
 export const b2bSEOData = {
   "hero": {
     "headlineParts": [
-      "The First Pitch Often",
-      "Happens Without You",
-      "in the Room."
+      "B2B SEO Agency",
+      "for Complex",
+      "Buying Cycles."
     ],
-    "headlineAccent": "in the Room.",
-    "description": "<span class=\"seo-hero-lead\">B2B buyers form an opinion before sales enters.</span> They search, compare, shortlist, check proof, spot risk, and discuss internally. By the time they enquire, your website and search presence have already done the first pitch. Impulse Digital builds B2B SEO systems that help serious buyers find you, trust you, and keep you on the shortlist.",
+    "headlineAccent": "Buying Cycles.",
+    "description": "<span class=\"seo-hero-lead\">B2B buyers form an opinion before sales enters the room. Engineers, finance leads, and department heads compare specifications, verify proof, and shortlist providers across Google, Gemini, ChatGPT, and Claude. Operating as a specialist B2B SEO agency in Mumbai serving clients across India, the UAE, and the US, Impulse Digital builds technical foundations and decision-stage pages that turn stakeholder research into qualified sales enquiries.",
     "buttons": [
       {
         "text": "Find Your B2B Search Gaps",
@@ -97,7 +97,7 @@ export const b2bSEOData = {
     ]
   },
   "uses": {
-    "title": "Where B2B SEO Creates Business Leverage",
+    "title": "Where Our B2B SEO Service Creates Business Leverage",
     "cards": [
       {
         "title": "Buyer Journey Mapping",
@@ -166,7 +166,7 @@ export const b2bSEOData = {
     "punchline": ["Not more visitors.", "More serious conversations."]
   },
   "process": {
-    "title": "How We Build B2B SEO That Compounds",
+    "title": "How Our B2B SEO Agency Builds Search Pipelines That Compound",
     "steps": [
       {
         "num": "1.",
@@ -197,7 +197,7 @@ export const b2bSEOData = {
     "footer": "The aim is not to make search look active.\n\nThe aim is to make search support the buying journey before sales enters it."
   },
   "fit": {
-    "title": "B2B SEO Is Right for You If",
+    "title": "B2B SEO Service Is Right for You If",
     "list": [
       "Your buyers research deeply before speaking to sales.",
       "Your website needs to attract more qualified enquiries.",
@@ -231,35 +231,39 @@ export const b2bSEOData = {
     "footnote": "No keyword stuffing. No ranking theatre. No empty traffic. Just B2B SEO built to help the right buyers trust you sooner."
   },
   "faq": {
-    "title": "What to Know Before You Build B2B SEO",
+    "title": "Questions to Ask Before Hiring a B2B SEO Agency",
     "items": [
       {
-        "q": "What is B2B SEO?",
-        "a": "B2B SEO improves how your business is found, understood, and trusted by decision-makers through search. It focuses on qualified visibility, authority, technical clarity, content depth, and lead quality."
+        "q": "Why work with a B2B SEO agency in Mumbai if our buyers are across India or overseas?",
+        "a": "Many industrial manufacturers, SaaS firms, healthcare technology providers, and financial groups headquartered around Mumbai, Thane, and Pune sell across India, the Middle East, Europe, and North America. Partnering with our B2B SEO agency in Mumbai gives your leadership team direct local collaboration while running multi-region technical SEO, hreflang architecture, and global lead generation proven on mandates like Qure.ai and ElectroMech."
       },
       {
         "q": "How is B2B SEO different from B2C or D2C SEO?",
-        "a": "B2B SEO supports longer buying journeys and multiple stakeholders. It needs to answer business, technical, financial, and operational questions before a buyer is ready to enquire."
+        "a": "B2C SEO chases high-volume keywords and single-visit impulse purchases. In B2B, an engineer, a procurement manager, and a business head often inspect your website separately over several weeks before anyone submits an enquiry. As a B2B SEO agency, we focus on commercial specification terms, application pages, vendor comparison guides, and proof assets that help buying committees justify putting your company on the shortlist."
       },
       {
-        "q": "What does B2B SEO include?",
-        "a": "It can include technical SEO, keyword research, buyer journey mapping, content strategy, service page optimisation, authority building, internal linking, reporting, and conversion-path improvements."
+        "q": "What does your B2B SEO service include in the first 90 days?",
+        "a": "Our B2B SEO service begins with a technical crawl and indexation audit, a review of your past CRM enquiries to see which product lines generate the best margin, and single-topic page ownership mapping so older pages stop competing against each other. Within 90 days, we clear crawl and template bottlenecks, overhaul priority revenue pages, configure GA4 lead-source tracking, and publish decision-stage pages aimed at active buyers."
       },
       {
-        "q": "How do you identify the right B2B keywords?",
-        "a": "We focus on intent-driven searches that indicate real business need, problem-solving, comparison, or vendor evaluation. The goal is not traffic volume alone. The goal is relevance and lead quality."
+        "q": "How can a B2B SEO company grow leads in niche technical categories with low search volume?",
+        "a": "Standard keyword tools regularly underestimate niche industrial and B2B software categories because engineers search by operational failure, load capacity, or compliance standard rather than marketing slogans. Our B2B SEO company reviews sales call notes and speaks with your product engineers to build both equipment specification pages and problem-led application pages. Even 30 monthly searches from qualified procurement leads can drive substantial contract pipeline when your page answers their exact brief."
+      },
+      {
+        "q": "How do you help our B2B brand appear in Gemini, ChatGPT, Claude, and Google AI Overviews?",
+        "a": "Corporate buyers frequently ask Gemini, ChatGPT, Claude, and Perplexity to shortlist suppliers or compare technical capabilities before opening ten separate tabs. We integrate Generative Search Optimisation (GSO) directly into our B2B SEO work by verifying AI crawler access, adding clear HTML specification tables and Service schema, and strengthening your verified footprint on industry directories that AI models cross-check."
       },
       {
         "q": "What kind of content works for B2B SEO?",
         "a": "Service pages, industry pages, comparison content, thought leadership, case studies, technical explainers, question-led sections, solution pages, and proof-led content can all support B2B search performance."
       },
       {
-        "q": "How does B2B SEO support lead generation?",
-        "a": "It helps decision-makers find the right information before they speak to sales. When the content, proof, technical structure, and conversion path are strong, search can bring better-informed enquiries."
+        "q": "How do you filter out job seekers, students, and spare-part requests to protect lead quality?",
+        "a": "Traffic spikes do not help if your sales engineers spend their week disqualifying micro-budget forms. We control lead quality through query selection and conversion friction tuning. On the search side, we skip broad textbook definitions that attract students and target commercial, integration, and RFQ queries. On the landing page, we pair clear enterprise proof with structured enquiry forms capturing work email, company URL, and requirement scope upfront."
       },
       {
-        "q": "How do you measure B2B SEO success?",
-        "a": "We look at organic visibility, keyword movement, qualified traffic, engagement, enquiry quality, conversion movement, lead source performance, and how search supports pipeline."
+        "q": "How do you measure ROI on a B2B SEO retainer when deals take three to nine months to close?",
+        "a": "Because complex B2B contracts rarely close on the first session, raw visit counts hide real progress. We report on early pipeline milestones first, including commercial category rankings, engagement on solution and case study pages, booked video strategy calls, specification downloads, and sales-accepted RFQs. Passing landing-page source data into your CRM lets your leadership trace closed revenue back to the organic searches that started the deal."
       },
       {
         "q": "Can B2B SEO work for niche or technical industries?",

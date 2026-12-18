@@ -3,13 +3,13 @@ import { SITE_URL } from '@/lib/siteUrl';
 import EnterpriseSEO from '@/components/pages/EnterpriseSEO';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
-  title: 'Enterprise SEO Services | Impulse Digital',
-  description: 'Impulse Digital delivers enterprise SEO Services for large-scale websites, helping businesses improve rankings, drive organic traffic, and dominate competitive search markets.',
+  title: 'Enterprise SEO Agency & Services in India | Impulse Digital',
+  description: 'Enterprise SEO services for multi-team, 10,000+ page websites across India, UAE, and the US. Template technical control, clean migrations, and real leads.',
   keywords: 'enterprise seo, enterprise seo agency, large scale seo services',
   robots: { index: true, follow: true },
   openGraph: {
-    title: 'Enterprise SEO Services | Impulse Digital',
-    description: 'Impulse Digital delivers enterprise SEO Services for large-scale websites, helping businesses improve rankings, drive organic traffic, and dominate competitive search markets.',
+    title: 'Enterprise SEO Agency & Services in India | Impulse Digital',
+    description: 'Enterprise SEO services for multi-team, 10,000+ page websites across India, UAE, and the US. Template technical control, clean migrations, and real leads.',
     url: `${SITE_URL}/brand-infrastructure/search-engine-optimisation/enterprise-seo/`,
     images: [{ url: `https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg` }],
     type: 'website',
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Enterprise SEO Services | Impulse Digital',
-    description: 'Impulse Digital delivers enterprise SEO Services for large-scale websites, helping businesses improve rankings, drive organic traffic, and dominate competitive search markets.',
+    title: 'Enterprise SEO Agency & Services in India | Impulse Digital',
+    description: 'Enterprise SEO services for multi-team, 10,000+ page websites across India, UAE, and the US. Template technical control, clean migrations, and real leads.',
     images: [`https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg`],
     site: '@impulsedigi',
   },

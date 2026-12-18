@@ -3,13 +3,13 @@ import { SITE_URL } from '@/lib/siteUrl';
 import B2BSEO from '@/components/pages/B2BSEO';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
-  title: 'B2B SEO Services | B2B Search Engine Optimisation | Impulse Digital',
-  description: 'Impulse Digital\'s B2B SEO services help business-to-business companies rank for high-intent commercial keywords and generate qualified leads through organic search.',
-  keywords: 'b2b seo, b2b seo agency, b2b search engine optimisation',
+  title: 'B2B SEO Agency in Mumbai & Services India | Impulse Digital',
+  description: 'Impulse Digital\'s B2B SEO Agency help b2b companies rank for high-intent commercial keywords & generate qualified leads through B2b SEO services.',
+  keywords: 'b2b seo service, b2b seo agency, b2b search engine optimisation, impulse digital, mumbai, india',
   robots: { index: true, follow: true },
   openGraph: {
-    title: 'B2B SEO Services | B2B Search Engine Optimisation | Impulse Digital',
-    description: 'Impulse Digital\'s B2B SEO services help business-to-business companies rank for high-intent commercial keywords and generate qualified leads through organic search.',
+    title: 'B2B SEO Agency in Mumbai & Services India | Impulse Digital',
+    description: 'Impulse Digital\'s B2B SEO Agency help b2b companies rank for high-intent commercial keywords & generate qualified leads through B2b SEO services.',
     url: `${SITE_URL}/brand-infrastructure/search-engine-optimisation/b2b-seo/`,
     images: [{ url: `https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg` }],
     type: 'website',
@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'B2B SEO Services | B2B Search Engine Optimisation | Impulse Digital',
-    description: 'Impulse Digital\'s B2B SEO services help business-to-business companies rank for high-intent commercial keywords and generate qualified leads through organic search.',
+    title: 'B2B SEO Agency in Mumbai & Services India | Impulse Digital',
+    description: 'Impulse Digital\'s B2B SEO Agency help b2b companies rank for high-intent commercial keywords & generate qualified leads through B2b SEO services.',
     images: [`https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg`],
     site: '@impulsedigi',
   },
@@ -26,42 +26,53 @@ export const metadata: Metadata = {
 
 export default function B2BSEOPage() {
 
-      const schemas = [
-      {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": "https://www.theimpulsedigital.com/brand-infrastructure/search-engine-optimisation/b2b-seo/#service",
-        "name": "B2B SEO Services",
-        "url": "https://www.theimpulsedigital.com/brand-infrastructure/search-engine-optimisation/b2b-seo/",
-        "description": "Impulse Digital provides B2B SEO services focused on improving search visibility, qualified lead generation, industry authority, technical optimisation, and content strategy for business-to-business brands.",
-        "serviceType": [
-          "B2B SEO",
-          "Lead Generation SEO",
-          "Technical SEO",
-          "B2B Content SEO",
-          "Authority Building",
-          "Search Strategy"
-        ],
-        "areaServed": [
-          "IN",
-          "US"
-        ],
-        "provider": {
-          "@type": "Organization",
-          "name": "Impulse Digital",
-          "url": "https://www.theimpulsedigital.com/"
+  const schemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://www.theimpulsedigital.com/brand-infrastructure/search-engine-optimisation/b2b-seo/#service",
+      "name": "B2B SEO Services",
+      "alternateName": [
+        "B2B SEO Agency",
+        "B2B SEO Company",
+        "B2B SEO Agency in Mumbai"
+      ],
+      "serviceType": "B2B Search Engine Optimization",
+      "url": "https://www.theimpulsedigital.com/brand-infrastructure/search-engine-optimisation/b2b-seo/",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Impulse Digital",
+        "url": "https://www.theimpulsedigital.com/",
+        "telephone": "+91-9769285224",
+        "email": "collabs@theimpulsedigital.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Chirag Infotech, 304 - 305, Road No. 16/Z, Ambica Nagar, Wagle Industrial Estate",
+          "addressLocality": "Thane",
+          "addressRegion": "Maharashtra",
+          "postalCode": "400604",
+          "addressCountry": "IN"
         }
-      }
-    ];
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Mumbai" },
+        { "@type": "City", "name": "Thane" },
+        { "@type": "Country", "name": "India" },
+        { "@type": "Country", "name": "United Arab Emirates" },
+        { "@type": "Country", "name": "United States" }
+      ],
+      "description": "B2B SEO agency and company in Mumbai and India helping SaaS, industrial manufacturing, healthcare, and corporate teams turn buyer research into qualified sales pipeline."
+    }
+  ];
 
-      return (
-        <>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
-          />
-          <B2BSEO />
-        </>
-      );
-        
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
+      />
+      <B2BSEO />
+    </>
+  );
+
 }
