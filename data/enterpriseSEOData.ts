@@ -203,7 +203,7 @@ export const enterpriseSEOData = {
       },
       {
         "q": "When should a brand hire an enterprise SEO company instead of a regular SEO vendor?",
-        "a": "Standard SEO work focuses on editing individual pages one by one. That approach stops working once a website grows past a few thousand URLs or spans multiple business units. You need an enterprise SEO company when small template flaws, duplicate filter URLs, or uncoordinated publishing start hurting rankings across entire directories. Backed by 34 years of combined senior search experience across mandates like Qure.ai and ElectroMech, our team fixes the underlying page templates, site structure, and crawl rules so organic visibility holds up as your site grows."
+        "a": "Standard SEO work focuses on editing individual pages one by one. That approach stops working once a website grows past a few thousand URLs or spans multiple business units. You need an enterprise SEO company when small template flaws, duplicate filter URLs, or uncoordinated publishing start hurting rankings across entire directories. Backed by 34 years of combined senior-team experience across mandates like Qure.ai and ElectroMech, our team fixes the underlying page templates, site structure, and crawl rules so organic visibility holds up as your site grows."
       },
       {
         "q": "How do you protect rankings and leads during a website redesign or CMS migration?",
