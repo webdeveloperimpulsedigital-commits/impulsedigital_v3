@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/contact-us/layout,_N_T_/contact-us/page,_N_T_/contact-us"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/contact-us/layout,_N_T_/(in)/contact-us/page,_N_T_/contact-us"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/contact-us/__PAGE__",
-    "/contact-us",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/contact-us/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ddec0a9eb8566060f6c42abe73fa5049bf2ffc90146b0992ba2e186598e3f7a9/$/contact-us",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/contact-us/page"
+    },
+    "isFallback": false
+  }
 }

@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/amazon-talent-communication-engine/layout,_N_T_/case-studies/amazon-talent-communication-engine/page,_N_T_/case-studies/amazon-talent-communication-engine"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/amazon-talent-communication-engine/layout,_N_T_/(in)/case-studies/amazon-talent-communication-engine/page,_N_T_/case-studies/amazon-talent-communication-engine"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/amazon-talent-communication-engine/__PAGE__",
-    "/case-studies/amazon-talent-communication-engine",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/amazon-talent-communication-engine/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a7bcdce62bf17797fb7cf697745a2febdca9352a6413d105a6c2d74862f43eda/$/case-studies/amazon-talent-communication-engine",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/amazon-talent-communication-engine/page"
+    },
+    "isFallback": false
+  }
 }

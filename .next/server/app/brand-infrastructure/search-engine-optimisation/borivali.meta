@@ -2,16 +2,48 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/search-engine-optimisation/layout,_N_T_/brand-infrastructure/search-engine-optimisation/borivali/layout,_N_T_/brand-infrastructure/search-engine-optimisation/borivali/page,_N_T_/brand-infrastructure/search-engine-optimisation/borivali"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/borivali/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/borivali/page,_N_T_/brand-infrastructure/search-engine-optimisation/borivali"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/search-engine-optimisation/borivali/__PAGE__",
-    "/brand-infrastructure/search-engine-optimisation/borivali",
-    "/brand-infrastructure/search-engine-optimisation",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/search-engine-optimisation/borivali/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/09b99fc305a8216d862527f84f9a26fadc2d63e46bec641e79aa0ba9826cf25d/$/brand-infrastructure/search-engine-optimisation/borivali",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/search-engine-optimisation/borivali/page"
+    },
+    "isFallback": false
+  }
 }

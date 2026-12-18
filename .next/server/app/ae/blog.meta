@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/blog/layout,_N_T_/(ae)/ae/blog/page,_N_T_/ae/blog"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/blog/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c6ee5bbf58536690aa353e830e9c647bdea3228fe44bfe7b7834deaa7abfe06e/$/ae/blog",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/blog/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/andheri/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/andheri/page,_N_T_/brand-infrastructure/social-media-marketing/andheri"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/social-media-marketing/andheri/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ac9a383c396b7bf1cdf4758ac73d6b6dd2d21f0db219202787faf54ce46f0fd7/$/brand-infrastructure/social-media-marketing/andheri",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/social-media-marketing/andheri/page"
+    },
+    "isFallback": false
+  }
+}

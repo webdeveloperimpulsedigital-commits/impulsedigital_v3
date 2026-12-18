@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/case-studies/layout,_N_T_/(ae)/ae/case-studies/amazon-talent-communication-engine/layout,_N_T_/(ae)/ae/case-studies/amazon-talent-communication-engine/page,_N_T_/ae/case-studies/amazon-talent-communication-engine"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/case-studies/amazon-talent-communication-engine/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2a1c797841b16152911ea9e034f6415f97fb07a5c1f1640f30958d2ba03500c7/$/ae/case-studies/amazon-talent-communication-engine",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/case-studies/amazon-talent-communication-engine/page"
+    },
+    "isFallback": false
+  }
+}

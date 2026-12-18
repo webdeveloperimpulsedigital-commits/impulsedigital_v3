@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/video-production/layout,_N_T_/brand-infrastructure/video-production/page,_N_T_/brand-infrastructure/video-production"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/video-production/layout,_N_T_/(in)/brand-infrastructure/video-production/page,_N_T_/brand-infrastructure/video-production"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/video-production/__PAGE__",
-    "/brand-infrastructure/video-production",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/video-production/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c913564302695f843b2aaa220a93de9d569bd725a04d41c2419a8ed18ff54f61/$/brand-infrastructure/video-production",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/video-production/page"
+    },
+    "isFallback": false
+  }
 }

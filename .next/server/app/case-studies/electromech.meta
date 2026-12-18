@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/electromech/layout,_N_T_/case-studies/electromech/page,_N_T_/case-studies/electromech"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/electromech/layout,_N_T_/(in)/case-studies/electromech/page,_N_T_/case-studies/electromech"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/electromech/__PAGE__",
-    "/case-studies/electromech",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/electromech/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d11d8c937158c1086abd669f0a614f1938840fd1138aa8cdd92022394725c7c6/$/case-studies/electromech",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/electromech/page"
+    },
+    "isFallback": false
+  }
 }

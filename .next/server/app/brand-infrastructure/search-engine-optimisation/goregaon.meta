@@ -2,16 +2,48 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/search-engine-optimisation/layout,_N_T_/brand-infrastructure/search-engine-optimisation/goregaon/layout,_N_T_/brand-infrastructure/search-engine-optimisation/goregaon/page,_N_T_/brand-infrastructure/search-engine-optimisation/goregaon"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/goregaon/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/goregaon/page,_N_T_/brand-infrastructure/search-engine-optimisation/goregaon"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/search-engine-optimisation/goregaon/__PAGE__",
-    "/brand-infrastructure/search-engine-optimisation/goregaon",
-    "/brand-infrastructure/search-engine-optimisation",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/search-engine-optimisation/goregaon/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/460f69c443ee7ddf5fc152b694d1d7f1f2a107bf6554cb7d58269587c8e1853c/$/brand-infrastructure/search-engine-optimisation/goregaon",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/search-engine-optimisation/goregaon/page"
+    },
+    "isFallback": false
+  }
 }

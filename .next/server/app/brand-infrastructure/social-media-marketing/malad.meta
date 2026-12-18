@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/malad/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/malad/page,_N_T_/brand-infrastructure/social-media-marketing/malad"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/social-media-marketing/malad/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/51d9bd45311be150196e948cf3882210fce0e82170b28001b1fff38395496d82/$/brand-infrastructure/social-media-marketing/malad",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/social-media-marketing/malad/page"
+    },
+    "isFallback": false
+  }
+}

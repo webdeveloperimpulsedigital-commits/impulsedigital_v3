@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/uppercase/layout,_N_T_/case-studies/uppercase/page,_N_T_/case-studies/uppercase"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/uppercase/layout,_N_T_/(in)/case-studies/uppercase/page,_N_T_/case-studies/uppercase"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/uppercase/__PAGE__",
-    "/case-studies/uppercase",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/uppercase/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bb2768672c7ea45774aa2bbbe30ffc3b9668b858bb2d9dc3276551cb7c01e97d/$/case-studies/uppercase",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/uppercase/page"
+    },
+    "isFallback": false
+  }
 }

@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/automag-india/layout,_N_T_/case-studies/automag-india/page,_N_T_/case-studies/automag-india"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/automag-india/layout,_N_T_/(in)/case-studies/automag-india/page,_N_T_/case-studies/automag-india"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/automag-india/__PAGE__",
-    "/case-studies/automag-india",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/automag-india/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/61274cf59c467a0979dc2a5ac603b4e0695ce865eeab6af4fa0cbe030b111cf5/$/case-studies/automag-india",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/automag-india/page"
+    },
+    "isFallback": false
+  }
 }

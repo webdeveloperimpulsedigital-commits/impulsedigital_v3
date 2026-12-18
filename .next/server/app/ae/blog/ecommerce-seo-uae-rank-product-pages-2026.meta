@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/blog/layout,_N_T_/(ae)/ae/blog/[slug]/layout,_N_T_/(ae)/ae/blog/[slug]/page,_N_T_/ae/blog/ecommerce-seo-uae-rank-product-pages-2026"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/blog/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3c8bab27e9bebbf26e30900634cc480dc761b060bf87def6121adadf306a4e22/$/ae/blog/ecommerce-seo-uae-rank-product-pages-2026",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/blog/[slug]/page"
+    },
+    "isFallback": false
+  }
+}

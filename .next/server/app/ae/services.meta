@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/services/layout,_N_T_/(ae)/ae/services/page,_N_T_/ae/services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/services/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/5003ed6258af30c001f15625a0c2f2fc60ddf9e8f45b2c024389244e42ae97b5/$/ae/services",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/services/page"
+    },
+    "isFallback": false
+  }
+}

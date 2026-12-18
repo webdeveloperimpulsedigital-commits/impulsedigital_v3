@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/growth-intelligence/layout,_N_T_/(in)/growth-intelligence/social-intelligence/layout,_N_T_/(in)/growth-intelligence/social-intelligence/page,_N_T_/growth-intelligence/social-intelligence"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/growth-intelligence/social-intelligence/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1082d87dccafd2a658fccdf075108fa05fc2ef0eb1ff58774b1daccc46b5b6ab/$/growth-intelligence/social-intelligence",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/growth-intelligence/social-intelligence/page"
+    },
+    "isFallback": false
+  }
+}

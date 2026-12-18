@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[85398,a=>{a.s(["G",0,function(a=window.location.pathname){return"/"===a||"/ae"===a||"/ae/"===a?"homepage":a.endsWith("/contact-us/")||a.endsWith("/contact-us")?"contact_page":"service_page"},"O",0,function(){},"c",0,function(a=window.location.pathname,b){},"e",0,function(a,b={}){},"y",0,function(){}])},33354,(a,b,c)=>{c._=function(a){return a&&a.__esModule?a:{default:a}}}];})()
+
+//# sourceMappingURL=_0d26vidby4x2d._.js.map

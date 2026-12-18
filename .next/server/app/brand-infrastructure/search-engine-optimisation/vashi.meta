@@ -2,16 +2,48 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/search-engine-optimisation/layout,_N_T_/brand-infrastructure/search-engine-optimisation/vashi/layout,_N_T_/brand-infrastructure/search-engine-optimisation/vashi/page,_N_T_/brand-infrastructure/search-engine-optimisation/vashi"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/vashi/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/vashi/page,_N_T_/brand-infrastructure/search-engine-optimisation/vashi"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/search-engine-optimisation/vashi/__PAGE__",
-    "/brand-infrastructure/search-engine-optimisation/vashi",
-    "/brand-infrastructure/search-engine-optimisation",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/search-engine-optimisation/vashi/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/709da16c64e73d68ae8166c9a2d7d26070a52b459947e795fc84941a631a074b/$/brand-infrastructure/search-engine-optimisation/vashi",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/search-engine-optimisation/vashi/page"
+    },
+    "isFallback": false
+  }
 }

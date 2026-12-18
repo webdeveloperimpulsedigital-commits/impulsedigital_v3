@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/terms-and-conditions/layout,_N_T_/terms-and-conditions/page,_N_T_/terms-and-conditions"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/terms-and-conditions/layout,_N_T_/(in)/terms-and-conditions/page,_N_T_/terms-and-conditions"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/terms-and-conditions/__PAGE__",
-    "/terms-and-conditions",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/terms-and-conditions/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/dc2d2fff1ef4cfc2d1a69977af2b7f6148f449a466c7c0bad0ea6f630210c4fa/$/terms-and-conditions",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/terms-and-conditions/page"
+    },
+    "isFallback": false
+  }
 }

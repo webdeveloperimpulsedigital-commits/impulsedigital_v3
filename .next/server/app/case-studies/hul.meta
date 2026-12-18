@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/hul/layout,_N_T_/case-studies/hul/page,_N_T_/case-studies/hul"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/hul/layout,_N_T_/(in)/case-studies/hul/page,_N_T_/case-studies/hul"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/hul/__PAGE__",
-    "/case-studies/hul",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/hul/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d94353b73c6044171ff9167529444be5789be12197dc634c0d7f29caa7742bfb/$/case-studies/hul",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/hul/page"
+    },
+    "isFallback": false
+  }
 }

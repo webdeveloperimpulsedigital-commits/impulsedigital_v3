@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/lg-hing/layout,_N_T_/case-studies/lg-hing/page,_N_T_/case-studies/lg-hing"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/lg-hing/layout,_N_T_/(in)/case-studies/lg-hing/page,_N_T_/case-studies/lg-hing"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/lg-hing/__PAGE__",
-    "/case-studies/lg-hing",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/lg-hing/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2f256c029dc1fd2807fd4e4c4086848955092e1240e1eb6adb03b0b2019828b1/$/case-studies/lg-hing",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/lg-hing/page"
+    },
+    "isFallback": false
+  }
 }

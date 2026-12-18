@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/growth-intelligence/layout,_N_T_/growth-intelligence/customer-intelligence/layout,_N_T_/growth-intelligence/customer-intelligence/page,_N_T_/growth-intelligence/customer-intelligence"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/growth-intelligence/layout,_N_T_/(in)/growth-intelligence/customer-intelligence/layout,_N_T_/(in)/growth-intelligence/customer-intelligence/page,_N_T_/growth-intelligence/customer-intelligence"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/growth-intelligence/customer-intelligence/__PAGE__",
-    "/growth-intelligence/customer-intelligence",
-    "/growth-intelligence",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/growth-intelligence/customer-intelligence/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/99331316e08c9368f7763ea9769c16de79857834b79090834b43f556f345cc70/$/growth-intelligence/customer-intelligence",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/growth-intelligence/customer-intelligence/page"
+    },
+    "isFallback": false
+  }
 }

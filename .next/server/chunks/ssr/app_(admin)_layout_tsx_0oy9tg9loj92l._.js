@@ -1,0 +1,3 @@
+module.exports=[46057,a=>{"use strict";var b=a.i(7997),c=a.i(69313),d=a.i(68858);let e={title:"Admin | Impulse Digital",robots:{index:!1,follow:!1,nocache:!0},alternates:{},metadataBase:new URL(c.f)};a.s(["default",0,function({children:a}){return(0,b.jsx)(d.f,{region:"in",disableAnalytics:!0,children:a})},"dynamic",0,"force-dynamic","metadata",0,e])},30683,function(a){a.n(a.i(46057))}];
+
+//# sourceMappingURL=app_%28admin%29_layout_tsx_0oy9tg9loj92l._.js.map

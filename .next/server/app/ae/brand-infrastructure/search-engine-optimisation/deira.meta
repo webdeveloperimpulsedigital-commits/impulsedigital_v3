@@ -1,0 +1,54 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/brand-infrastructure/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/deira/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/deira/page,_N_T_/ae/brand-infrastructure/search-engine-optimisation/deira"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/brand-infrastructure/search-engine-optimisation/deira/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 96,
+                        "slots": {
+                          "children": {
+                            "hints": 160,
+                            "slots": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/83100c9bac612dfb670528bb09f3afdd4e38d21703cf7d0c389595f35028e68a/$/ae/brand-infrastructure/search-engine-optimisation/deira",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/brand-infrastructure/search-engine-optimisation/deira/page"
+    },
+    "isFallback": false
+  }
+}

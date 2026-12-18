@@ -1,0 +1,29 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+c:"/_next/static/chunks/43_zkzu3zbhfk.js"
+d:"/_next/static/chunks/393inu7lry5pw.js"
+e:"/_next/static/chunks/0aayl4rzo5zon.js"
+f:"/_next/static/chunks/0uy9bbcv0fo5z.js"
+10:I[32542,["$c","$d","$e","$f"],"default"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+8:X
+8:C
+9:X
+b:T6b2,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/#webpage","url":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/","name":"Digital Marketing Agency in Thane | Impulse Digital","description":"Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.theimpulsedigital.com/#website"},"about":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"breadcrumb":{"@id":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/#breadcrumb"}},{"@type":"Service","@id":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/#service","url":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/","name":"Digital Marketing Agency in Thane | Impulse Digital","description":"Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane.","provider":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"areaServed":{"@type":"City","name":"Thane"}},{"@type":"BreadcrumbList","@id":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Impulse Digital India","item":"https://www.theimpulsedigital.com"},{"@type":"ListItem","position":2,"name":"Digital Marketing Agency in Thane | Impulse Digital","item":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/"}]}]}a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"id":"service-page-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$b"}}],["$","$L10",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0aayl4rzo5zon.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0uy9bbcv0fo5z.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"digital-marketing-agency-in-thane","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Digital Marketing Agency in Thane | Impulse Digital"}],["$","meta","1",{"name":"description","content":"Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane."}],["$","meta","2",{"name":"keywords","content":"digital marketing agency in thane, digital marketing company thane, digital marketing service in thane, impulse digital"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/"}],["$","link","5",{"rel":"alternate","hrefLang":"en-IN","href":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/"}],["$","meta","6",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","7",{"property":"og:title","content":"Digital Marketing Agency in Thane | Impulse Digital"}],["$","meta","8",{"property":"og:description","content":"Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane."}],["$","meta","9",{"property":"og:url","content":"https://www.theimpulsedigital.com/digital-marketing-agency-in-thane/"}],["$","meta","10",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","11",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","15",{"name":"twitter:title","content":"Digital Marketing Agency in Thane | Impulse Digital"}],["$","meta","16",{"name":"twitter:description","content":"Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane."}],["$","meta","17",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+13:null
+1a:true
+9:300
+9:C
+7:"$undefined"
+19:"$undefined"
+14:"$undefined"

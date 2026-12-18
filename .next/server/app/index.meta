@@ -2,13 +2,33 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/page,_N_T_/,_N_T_/index"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/page,_N_T_/,_N_T_/index"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/__PAGE__",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 128,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c788110002ee9f6e8e618c65447508f7263ad4ceda64599a165a87921677d5e8/$/index",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/page"
+    },
+    "isFallback": false
+  }
 }

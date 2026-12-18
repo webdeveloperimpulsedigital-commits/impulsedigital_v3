@@ -2,16 +2,48 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/search-engine-optimisation/layout,_N_T_/brand-infrastructure/search-engine-optimisation/local-seo/layout,_N_T_/brand-infrastructure/search-engine-optimisation/local-seo/page,_N_T_/brand-infrastructure/search-engine-optimisation/local-seo"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/local-seo/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/local-seo/page,_N_T_/brand-infrastructure/search-engine-optimisation/local-seo"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/search-engine-optimisation/local-seo/__PAGE__",
-    "/brand-infrastructure/search-engine-optimisation/local-seo",
-    "/brand-infrastructure/search-engine-optimisation",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/search-engine-optimisation/local-seo/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/da44e4dcb9c61de96f3e37ba05f34a71eaabdaa9db2290e2e0d0ca8b59ed4576/$/brand-infrastructure/search-engine-optimisation/local-seo",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/search-engine-optimisation/local-seo/page"
+    },
+    "isFallback": false
+  }
 }

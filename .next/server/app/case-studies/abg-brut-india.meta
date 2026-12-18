@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/abg-brut-india/layout,_N_T_/case-studies/abg-brut-india/page,_N_T_/case-studies/abg-brut-india"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/abg-brut-india/layout,_N_T_/(in)/case-studies/abg-brut-india/page,_N_T_/case-studies/abg-brut-india"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/abg-brut-india/__PAGE__",
-    "/case-studies/abg-brut-india",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/abg-brut-india/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/65b5e583d5d2a8cfe454275e007f65daadef7313770d21fb3ce28eaf2d396671/$/case-studies/abg-brut-india",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/abg-brut-india/page"
+    },
+    "isFallback": false
+  }
 }

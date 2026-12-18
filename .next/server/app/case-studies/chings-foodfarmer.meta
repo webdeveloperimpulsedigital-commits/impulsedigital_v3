@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/chings-foodfarmer/layout,_N_T_/case-studies/chings-foodfarmer/page,_N_T_/case-studies/chings-foodfarmer"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/chings-foodfarmer/layout,_N_T_/(in)/case-studies/chings-foodfarmer/page,_N_T_/case-studies/chings-foodfarmer"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/chings-foodfarmer/__PAGE__",
-    "/case-studies/chings-foodfarmer",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/chings-foodfarmer/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/8cca1bbde6d54efde33508b4a7fdd49896656194290007dad06997fd47dcfeeb/$/case-studies/chings-foodfarmer",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/chings-foodfarmer/page"
+    },
+    "isFallback": false
+  }
 }

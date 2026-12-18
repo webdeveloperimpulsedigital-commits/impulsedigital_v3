@@ -2,16 +2,48 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/brand-infrastructure/layout,_N_T_/brand-infrastructure/search-engine-optimisation/layout,_N_T_/brand-infrastructure/search-engine-optimisation/mumbai/layout,_N_T_/brand-infrastructure/search-engine-optimisation/mumbai/page,_N_T_/brand-infrastructure/search-engine-optimisation/mumbai"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/mumbai/layout,_N_T_/(in)/brand-infrastructure/search-engine-optimisation/mumbai/page,_N_T_/brand-infrastructure/search-engine-optimisation/mumbai"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/brand-infrastructure/search-engine-optimisation/mumbai/__PAGE__",
-    "/brand-infrastructure/search-engine-optimisation/mumbai",
-    "/brand-infrastructure/search-engine-optimisation",
-    "/brand-infrastructure",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/search-engine-optimisation/mumbai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/20a0a7f5fcf1e402e3448d096a22986345f8bab768a9fb17653625359d649911/$/brand-infrastructure/search-engine-optimisation/mumbai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/search-engine-optimisation/mumbai/page"
+    },
+    "isFallback": false
+  }
 }

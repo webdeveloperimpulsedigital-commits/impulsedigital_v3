@@ -252,7 +252,7 @@
       "useCache": false,
       "durableUseCacheEntries": true,
       "useCacheStaticRootParamTracking": false,
-      "globalNotFound": false,
+      "globalNotFound": true,
       "explicitParallelRouteChildren": true,
       "strictRouteMatching": true,
       "browserDebugInfoInTerminal": "warn",

@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/qure-ai/layout,_N_T_/case-studies/qure-ai/page,_N_T_/case-studies/qure-ai"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/qure-ai/layout,_N_T_/(in)/case-studies/qure-ai/page,_N_T_/case-studies/qure-ai"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/qure-ai/__PAGE__",
-    "/case-studies/qure-ai",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/qure-ai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d33b738f01ca869c62d262988ee814eec983ffd39c64ac8da677a5b49a664acd/$/case-studies/qure-ai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/qure-ai/page"
+    },
+    "isFallback": false
+  }
 }

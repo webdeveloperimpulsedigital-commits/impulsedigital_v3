@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+7:"/_next/static/chunks/43_zkzu3zbhfk.js"
+8:"/_next/static/chunks/393inu7lry5pw.js"
+9:"/_next/static/chunks/17t713hfkoniz.js"
+a:I[6890,["$7","$8","$9"],"default"]
+15:"/_next/static/chunks/0aayl4rzo5zon.js"
+16:"/_next/static/chunks/2p7d51uc0wxok.js"
+17:I[76169,["$7","$8","$15","$16"],"default"]
+18:I[97367,["$4"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1c:"ViewportBoundary"
+1d:I[97367,["$4"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$4"],"$1e"]
+c:X
+f:X
+f:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.theimpulsedigital.com/ae/brand-infrastructure/search-engine-optimisation/deira/#service\",\"name\":\"SEO Services in Deira\",\"url\":\"https://www.theimpulsedigital.com/ae/brand-infrastructure/search-engine-optimisation/deira/\",\"description\":\"Impulse Digital is a top SEO agency in Deira with transparent SEO strategies and proven results across Deira and across Dubai.\",\"serviceType\":[\"Search Engine Optimisation\",\"Technical SEO\",\"Local SEO\",\"eCommerce SEO\",\"Enterprise SEO\"],\"areaServed\":[\"AE\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Impulse Digital\",\"url\":\"https://www.theimpulsedigital.com/ae/\"}}]"}}],["$","$L17",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0aayl4rzo5zon.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2p7d51uc0wxok.js","async":true}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":"$@1b","v":null,"s":"$c"}}]]
+12:[["children",{"s":"deira","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@13","v":"$f","s":"$c"},"c":"$Q14"}]]
+10:[["children",{"s":"search-engine-optimisation","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"brand-infrastructure","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+2:[["children",{"s":"ae","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","$La",null,{}],[]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(ae)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SEO Agency in Deira | Best SEO Company in Deira | Impulse Digital"}],["$","meta","1",{"name":"description","content":"Impulse Digital is a top SEO agency in Deira with transparent SEO strategies and proven results across Deira and across Dubai. Talk to us."}],["$","meta","2",{"name":"keywords","content":"seo agency in deira, seo company in deira, SEO services in deira, best seo agency deira, uae, impulse digital"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","5",{"property":"og:title","content":"SEO Agency in Deira | Best SEO Company in Deira | Impulse Digital"}],["$","meta","6",{"property":"og:description","content":"Impulse Digital is a top SEO agency in Deira with transparent SEO strategies and proven results across Deira and across Dubai. Talk to us."}],["$","meta","7",{"property":"og:url","content":"https://www.theimpulsedigital.com/ae/brand-infrastructure/search-engine-optimisation/deira/"}],["$","meta","8",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","9",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","13",{"name":"twitter:title","content":"SEO Agency in Deira | Best SEO Company in Deira | Impulse Digital"}],["$","meta","14",{"name":"twitter:description","content":"Impulse Digital is a top SEO agency in Deira with transparent SEO strategies and proven results across Deira and across Dubai. Talk to us."}],["$","meta","15",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$c"}},"u":"$@21","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+1a:null
+21:true
+c:300
+c:C
+13:"$undefined"
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+20:"$undefined"
+1b:"$undefined"

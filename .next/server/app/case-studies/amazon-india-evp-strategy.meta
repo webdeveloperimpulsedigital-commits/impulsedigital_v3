@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/amazon-india-evp-strategy/layout,_N_T_/case-studies/amazon-india-evp-strategy/page,_N_T_/case-studies/amazon-india-evp-strategy"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/amazon-india-evp-strategy/layout,_N_T_/(in)/case-studies/amazon-india-evp-strategy/page,_N_T_/case-studies/amazon-india-evp-strategy"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/amazon-india-evp-strategy/__PAGE__",
-    "/case-studies/amazon-india-evp-strategy",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/amazon-india-evp-strategy/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9b6354f2fcb2431e5c93748f70a95146bb51aac741386dd5fc85ac3262477c92/$/case-studies/amazon-india-evp-strategy",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/amazon-india-evp-strategy/page"
+    },
+    "isFallback": false
+  }
 }

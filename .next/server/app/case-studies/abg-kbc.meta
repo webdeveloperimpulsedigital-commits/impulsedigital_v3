@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/abg-kbc/layout,_N_T_/case-studies/abg-kbc/page,_N_T_/case-studies/abg-kbc"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/abg-kbc/layout,_N_T_/(in)/case-studies/abg-kbc/page,_N_T_/case-studies/abg-kbc"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/abg-kbc/__PAGE__",
-    "/case-studies/abg-kbc",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/abg-kbc/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/5bad710c7eefde99cb01a3ea025ebaa1b28483638fcafb94a9075c0eaa0c47cd/$/case-studies/abg-kbc",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/abg-kbc/page"
+    },
+    "isFallback": false
+  }
 }

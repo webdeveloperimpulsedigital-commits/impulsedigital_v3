@@ -7,36 +7,25 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/f_oPkkrB_1w2hAbKJQcwg/_buildManifest.js",
-    "static/f_oPkkrB_1w2hAbKJQcwg/_ssgManifest.js",
-    "static/f_oPkkrB_1w2hAbKJQcwg/_clientMiddlewareManifest.js"
+    "static/CwJ2fJdnSfFz4mG1pup1Y/_buildManifest.js",
+    "static/CwJ2fJdnSfFz4mG1pup1Y/_ssgManifest.js",
+    "static/CwJ2fJdnSfFz4mG1pup1Y/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/2o9y1ilqinnel.js",
     "static/chunks/2m7z1zbibcxn9.js",
-    "static/chunks/0um-ae9bz0dp5.js",
-    "static/chunks/1cgdn9-g9c_cc.js",
+    "static/chunks/115f_2btd1ls7.js",
+    "static/chunks/10aix-invv6py.js",
     "static/chunks/turbopack-2lihmh2pdnr2x.js"
   ],
   "rootMainFilesTree": {},
   "pagesChunkGroupBootstrapParams": {
-    "/page": {
-      "otherChunks": [
-        "static/chunks/2o9y1ilqinnel.js",
-        "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
-      ],
-      "runtimeModuleIds": [
-        94553
-      ]
-    },
     "/_not-found/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
@@ -46,1746 +35,1757 @@
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/about-us/page": {
+    "/(admin)/admin/chats/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/admin/chats/page": {
+    "/(ae)/ae/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/page": {
+    "/(ae)/ae/about-us/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/about-us/page": {
+    "/(ae)/ae/ai-marketing-systems/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ai-marketing-systems/page": {
+    "/(ae)/ae/ai-marketing-systems/agentic-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ai-marketing-systems/agentic-ai/page": {
+    "/(ae)/ae/ai-marketing-systems/ai-video-production/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ai-marketing-systems/ai-video-production/page": {
+    "/(ae)/ae/ai-marketing-systems/archer-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ai-marketing-systems/archer-ai/page": {
+    "/(ae)/ae/ai-marketing-systems/generative-search-optimisation/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ai-marketing-systems/generative-search-optimisation/page": {
+    "/(ae)/ae/blog/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/blog/page": {
+    "/(ae)/ae/blog/[slug]/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/blog/[slug]/page": {
+    "/(ae)/ae/brand-infrastructure/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/page": {
+    "/(ae)/ae/brand-infrastructure/branding/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/branding/page": {
+    "/(ae)/ae/brand-infrastructure/employer-branding/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/employer-branding/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/ajman/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/ajman/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/al-ain/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/al-ain/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/b2b-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/b2b-seo/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/business-bay/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/business-bay/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/deira/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/deira/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/dubai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/dubai/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/ecommerce-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/ecommerce-seo/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/enterprise-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/enterprise-seo/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/fujairah/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/fujairah/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/local-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/local-seo/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/sharjah/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/sharjah/page": {
+    "/(ae)/ae/brand-infrastructure/search-engine-optimisation/uae/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/search-engine-optimisation/uae/page": {
+    "/(ae)/ae/brand-infrastructure/social-media-marketing/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/social-media-marketing/page": {
+    "/(ae)/ae/brand-infrastructure/video-production/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/video-production/page": {
+    "/(ae)/ae/brand-infrastructure/website-development/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/brand-infrastructure/website-development/page": {
+    "/(ae)/ae/careers/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/careers/page": {
+    "/(ae)/ae/case-studies/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/page": {
+    "/(ae)/ae/case-studies/abg-brut-india/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/abg-brut-india/page": {
+    "/(ae)/ae/case-studies/abg-kbc/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/abg-kbc/page": {
+    "/(ae)/ae/case-studies/amazon-india-evp-strategy/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/amazon-india-evp-strategy/page": {
+    "/(ae)/ae/case-studies/amazon-talent-communication-engine/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/amazon-talent-communication-engine/page": {
+    "/(ae)/ae/case-studies/amazon-unplugged/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/amazon-unplugged/page": {
+    "/(ae)/ae/case-studies/automag-bajaj-auto/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/automag-bajaj-auto/page": {
+    "/(ae)/ae/case-studies/automag-india/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/automag-india/page": {
+    "/(ae)/ae/case-studies/chings-foodfarmer/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/chings-foodfarmer/page": {
+    "/(ae)/ae/case-studies/chings-kurkure/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/chings-kurkure/page": {
+    "/(ae)/ae/case-studies/dmart/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/dmart/page": {
+    "/(ae)/ae/case-studies/electromech/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/electromech/page": {
+    "/(ae)/ae/case-studies/fours-for-good/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/fours-for-good/page": {
+    "/(ae)/ae/case-studies/hul/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/hul/page": {
+    "/(ae)/ae/case-studies/lg-hing/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/lg-hing/page": {
+    "/(ae)/ae/case-studies/mastercard/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/mastercard/page": {
+    "/(ae)/ae/case-studies/qure-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/qure-ai/page": {
+    "/(ae)/ae/case-studies/shaking-things-up/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/shaking-things-up/page": {
+    "/(ae)/ae/case-studies/tata-soulfull/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/tata-soulfull/page": {
+    "/(ae)/ae/case-studies/tcpl/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/tcpl/page": {
+    "/(ae)/ae/case-studies/uppercase/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/case-studies/uppercase/page": {
+    "/(ae)/ae/contact-us/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/contact-us/page": {
+    "/(ae)/ae/digital-marketing-agency-in-abu-dhabi/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/digital-marketing-agency-in-abu-dhabi/page": {
+    "/(ae)/ae/digital-marketing-agency-in-ajman/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/digital-marketing-agency-in-ajman/page": {
+    "/(ae)/ae/digital-marketing-agency-in-dubai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/digital-marketing-agency-in-dubai/page": {
+    "/(ae)/ae/digital-marketing-agency-in-sharjah/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/digital-marketing-agency-in-sharjah/page": {
+    "/(ae)/ae/growth-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/growth-intelligence/page": {
+    "/(ae)/ae/growth-intelligence/campaign-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/growth-intelligence/campaign-intelligence/page": {
+    "/(ae)/ae/growth-intelligence/customer-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/growth-intelligence/customer-intelligence/page": {
+    "/(ae)/ae/growth-intelligence/market-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/growth-intelligence/market-intelligence/page": {
+    "/(ae)/ae/growth-intelligence/social-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/growth-intelligence/social-intelligence/page": {
+    "/(ae)/ae/ppt/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ppt/page": {
+    "/(ae)/ae/ppt/[category]/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/ppt/[category]/page": {
+    "/(ae)/ae/privacy-policy/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/privacy-policy/page": {
+    "/(ae)/ae/services/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/services/page": {
+    "/(ae)/ae/terms-and-conditions/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/terms-and-conditions/page": {
+    "/(ae)/ae/test-chatbot/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/test-chatbot/page": {
+    "/(ae)/ae/thank-you/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ae/thank-you/page": {
+    "/(in)/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ai-marketing-systems/page": {
+    "/(in)/about-us/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ai-marketing-systems/agentic-ai/page": {
+    "/(in)/ai-marketing-systems/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ai-marketing-systems/ai-video-production/page": {
+    "/(in)/ai-marketing-systems/agentic-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ai-marketing-systems/archer-ai/page": {
+    "/(in)/ai-marketing-systems/ai-video-production/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ai-marketing-systems/generative-search-optimisation/page": {
+    "/(in)/ai-marketing-systems/archer-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/blog/page": {
+    "/(in)/ai-marketing-systems/generative-search-optimisation/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/blog/[slug]/page": {
+    "/(in)/blog/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/page": {
+    "/(in)/blog/[slug]/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/branding/page": {
+    "/(in)/brand-infrastructure/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/employer-branding/page": {
+    "/(in)/brand-infrastructure/branding/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/page": {
+    "/(in)/brand-infrastructure/employer-branding/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/airoli/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/andheri/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/airoli/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/b2b-seo/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/andheri/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/bandra/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/b2b-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/borivali/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/bandra/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/dadar/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/borivali/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/ecommerce-seo/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/dadar/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/enterprise-seo/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/ecommerce-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/ghansoli/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/enterprise-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/ghatkopar/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/ghansoli/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/goregaon/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/ghatkopar/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/jogeshwari/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/goregaon/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/kandivali/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/jogeshwari/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/kharghar/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/kandivali/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/koparkhairane/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/kharghar/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/local-seo/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/koparkhairane/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/malad/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/local-seo/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/mansarovar/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/malad/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/mira-road/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/mansarovar/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/mulund/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/mira-road/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/mumbai/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/mulund/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/navi-mumbai/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/mumbai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/nerul/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/navi-mumbai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/panvel/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/nerul/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/sanpada/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/panvel/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/thane/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/sanpada/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/turbhe/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/thane/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/search-engine-optimisation/vashi/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/turbhe/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/page": {
+    "/(in)/brand-infrastructure/search-engine-optimisation/vashi/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/andheri/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/malad/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/andheri/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/mumbai/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/malad/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/navi-mumbai/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/mumbai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/thane/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/navi-mumbai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/social-media-marketing/vashi/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/thane/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/video-production/page": {
+    "/(in)/brand-infrastructure/social-media-marketing/vashi/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/brand-infrastructure/website-development/page": {
+    "/(in)/brand-infrastructure/video-production/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/careers/page": {
+    "/(in)/brand-infrastructure/website-development/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/page": {
+    "/(in)/careers/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/abg-brut-india/page": {
+    "/(in)/case-studies/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/abg-kbc/page": {
+    "/(in)/case-studies/abg-brut-india/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/amazon-india-evp-strategy/page": {
+    "/(in)/case-studies/abg-kbc/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/amazon-talent-communication-engine/page": {
+    "/(in)/case-studies/amazon-india-evp-strategy/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/amazon-unplugged/page": {
+    "/(in)/case-studies/amazon-talent-communication-engine/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/automag-bajaj-auto/page": {
+    "/(in)/case-studies/amazon-unplugged/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/automag-india/page": {
+    "/(in)/case-studies/automag-bajaj-auto/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/chings-foodfarmer/page": {
+    "/(in)/case-studies/automag-india/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/chings-kurkure/page": {
+    "/(in)/case-studies/chings-foodfarmer/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/dmart/page": {
+    "/(in)/case-studies/chings-kurkure/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/electromech/page": {
+    "/(in)/case-studies/dmart/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/fours-for-good/page": {
+    "/(in)/case-studies/electromech/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/hul/page": {
+    "/(in)/case-studies/fours-for-good/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/lg-hing/page": {
+    "/(in)/case-studies/hul/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/mastercard/page": {
+    "/(in)/case-studies/lg-hing/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/qure-ai/page": {
+    "/(in)/case-studies/mastercard/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/shaking-things-up/page": {
+    "/(in)/case-studies/qure-ai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/tata-soulfull/page": {
+    "/(in)/case-studies/shaking-things-up/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/tcpl/page": {
+    "/(in)/case-studies/tata-soulfull/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/case-studies/uppercase/page": {
+    "/(in)/case-studies/tcpl/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/contact-us/page": {
+    "/(in)/case-studies/uppercase/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/digital-marketing-agency-in-india/page": {
+    "/(in)/contact-us/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/digital-marketing-agency-in-navi-mumbai/page": {
+    "/(in)/digital-marketing-agency-in-india/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/digital-marketing-agency-in-pune/page": {
+    "/(in)/digital-marketing-agency-in-navi-mumbai/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/digital-marketing-agency-in-thane/page": {
+    "/(in)/digital-marketing-agency-in-pune/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/growth-intelligence/page": {
+    "/(in)/digital-marketing-agency-in-thane/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/growth-intelligence/campaign-intelligence/page": {
+    "/(in)/growth-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/growth-intelligence/customer-intelligence/page": {
+    "/(in)/growth-intelligence/campaign-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/growth-intelligence/market-intelligence/page": {
+    "/(in)/growth-intelligence/customer-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/growth-intelligence/social-intelligence/page": {
+    "/(in)/growth-intelligence/market-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ppt/page": {
+    "/(in)/growth-intelligence/social-intelligence/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/ppt/[category]/page": {
+    "/(in)/ppt/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/privacy-policy/page": {
+    "/(in)/ppt/[category]/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/services/page": {
+    "/(in)/privacy-policy/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/terms-and-conditions/page": {
+    "/(in)/services/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/test-chatbot/page": {
+    "/(in)/terms-and-conditions/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553
       ]
     },
-    "/thank-you/page": {
+    "/(in)/test-chatbot/page": {
       "otherChunks": [
         "static/chunks/2o9y1ilqinnel.js",
         "static/chunks/2m7z1zbibcxn9.js",
-        "static/chunks/0um-ae9bz0dp5.js",
-        "static/chunks/1cgdn9-g9c_cc.js"
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/(in)/thank-you/page": {
+      "otherChunks": [
+        "static/chunks/2o9y1ilqinnel.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/115f_2btd1ls7.js",
+        "static/chunks/10aix-invv6py.js"
       ],
       "runtimeModuleIds": [
         94553

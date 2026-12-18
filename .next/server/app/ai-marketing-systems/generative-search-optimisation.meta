@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/ai-marketing-systems/layout,_N_T_/ai-marketing-systems/generative-search-optimisation/layout,_N_T_/ai-marketing-systems/generative-search-optimisation/page,_N_T_/ai-marketing-systems/generative-search-optimisation"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/ai-marketing-systems/layout,_N_T_/(in)/ai-marketing-systems/generative-search-optimisation/layout,_N_T_/(in)/ai-marketing-systems/generative-search-optimisation/page,_N_T_/ai-marketing-systems/generative-search-optimisation"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/ai-marketing-systems/generative-search-optimisation/__PAGE__",
-    "/ai-marketing-systems/generative-search-optimisation",
-    "/ai-marketing-systems",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/ai-marketing-systems/generative-search-optimisation/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2bb0759f2576f47f5809351131ebb892a6f721f3a219579d7699f3703b427f88/$/ai-marketing-systems/generative-search-optimisation",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/ai-marketing-systems/generative-search-optimisation/page"
+    },
+    "isFallback": false
+  }
 }

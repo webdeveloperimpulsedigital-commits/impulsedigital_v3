@@ -1,0 +1,35 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+7:"/_next/static/chunks/43_zkzu3zbhfk.js"
+8:"/_next/static/chunks/393inu7lry5pw.js"
+9:"/_next/static/chunks/17t713hfkoniz.js"
+a:I[6890,["$7","$8","$9"],"default"]
+14:"/_next/static/chunks/0q09ziia098uk.js"
+15:I[11569,["$7","$8","$14"],"default"]
+16:I[97367,["$4"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$4"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$4"],"$1c"]
+:HL["/css/case-study.css?v=27","style"]
+c:X
+11:X
+11:C
+13:T7ba,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#webpage","url":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/","name":"Uppercase Case Study | Impulse Digital","description":"How Impulse Digital helped Uppercase build digital brand presence and drive growth through strategic digital marketing and content.","inLanguage":"en-AE","isPartOf":{"@id":"https://www.theimpulsedigital.com/#website"},"about":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"breadcrumb":{"@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#breadcrumb"},"mainEntity":{"@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#case-study"}},{"@type":"BreadcrumbList","@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Impulse Digital UAE","item":"https://www.theimpulsedigital.com/ae/"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://www.theimpulsedigital.com/ae/case-studies/"},{"@type":"ListItem","position":3,"name":"Uppercase Case Study | Impulse Digital","item":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/"}]},{"@type":"Article","@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#case-study","url":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/","headline":"Uppercase Case Study | Impulse Digital","description":"How Impulse Digital helped Uppercase build digital brand presence and drive growth through strategic digital marketing and content.","articleSection":"Case Studies","inLanguage":"en-AE","mainEntityOfPage":{"@id":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/#webpage"},"author":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"publisher":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"}}]}12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"id":"case-study-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$13"}}],["$","$L15",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0q09ziia098uk.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$c"}}]]
+f:[["children",{"s":"uppercase","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$11","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"case-studies","h":96,"d":{"r":["$","$3","c",{"children":[null,[["$","link",null,{"rel":"stylesheet","href":"/css/case-study.css?v=27"}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]]}],"p":"$@e","v":null,"s":"$c"},"c":"$Qf"}]]
+2:[["children",{"s":"ae","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","$La",null,{}],[]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"}]]
+1:[["children",{"s":"(ae)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Uppercase Case Study | Impulse Digital"}],["$","meta","1",{"name":"description","content":"How Impulse Digital helped Uppercase build digital brand presence and drive growth through strategic digital marketing and content."}],["$","meta","2",{"name":"keywords","content":"uppercase case study, digital marketing case study"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/case-studies/uppercase/"}],["$","meta","5",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","6",{"property":"og:title","content":"Uppercase Case Study | Impulse Digital"}],["$","meta","7",{"property":"og:description","content":"How Impulse Digital helped Uppercase build digital brand presence and drive growth through strategic digital marketing and content."}],["$","meta","8",{"property":"og:url","content":"https://www.theimpulsedigital.com/ae/case-studies/uppercase/"}],["$","meta","9",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","10",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","14",{"name":"twitter:title","content":"Uppercase Case Study | Impulse Digital"}],["$","meta","15",{"name":"twitter:description","content":"How Impulse Digital helped Uppercase build digital brand presence and drive growth through strategic digital marketing and content."}],["$","meta","16",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$c"}},"u":"$@1f","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+18:null
+1f:true
+c:300
+c:C
+10:"$undefined"
+e:"$undefined"
+b:"$undefined"
+1e:"$undefined"
+19:"$undefined"

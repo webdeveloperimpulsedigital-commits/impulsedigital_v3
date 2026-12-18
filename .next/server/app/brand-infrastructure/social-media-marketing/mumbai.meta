@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/mumbai/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/mumbai/page,_N_T_/brand-infrastructure/social-media-marketing/mumbai"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/social-media-marketing/mumbai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c4a5e88f6501cfe09aba4480d3f00a5921f0680a22610c0292af985793286cde/$/brand-infrastructure/social-media-marketing/mumbai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/social-media-marketing/mumbai/page"
+    },
+    "isFallback": false
+  }
+}

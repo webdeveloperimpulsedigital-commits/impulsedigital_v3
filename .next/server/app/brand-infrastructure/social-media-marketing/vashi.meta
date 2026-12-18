@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/vashi/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/vashi/page,_N_T_/brand-infrastructure/social-media-marketing/vashi"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/social-media-marketing/vashi/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e5e30d893858bf9693ff0c9e86a748d8f58755b3660d6f14908b72190445771a/$/brand-infrastructure/social-media-marketing/vashi",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/social-media-marketing/vashi/page"
+    },
+    "isFallback": false
+  }
+}

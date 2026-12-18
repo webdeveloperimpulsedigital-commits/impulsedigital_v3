@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/digital-marketing-agency-in-india/layout,_N_T_/digital-marketing-agency-in-india/page,_N_T_/digital-marketing-agency-in-india"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/digital-marketing-agency-in-india/layout,_N_T_/(in)/digital-marketing-agency-in-india/page,_N_T_/digital-marketing-agency-in-india"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/digital-marketing-agency-in-india/__PAGE__",
-    "/digital-marketing-agency-in-india",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/digital-marketing-agency-in-india/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ae74994c554a15b4578cb59f33cb2111d9d4bb3e05e438c10323c0d1ec562d87/$/digital-marketing-agency-in-india",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/digital-marketing-agency-in-india/page"
+    },
+    "isFallback": false
+  }
 }

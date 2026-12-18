@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+e:"/_next/static/chunks/43_zkzu3zbhfk.js"
+f:"/_next/static/chunks/393inu7lry5pw.js"
+10:"/_next/static/chunks/16jlp-zrdub0n.js"
+11:I[86693,["$e","$f","$10"],"default"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+:HL["/css/case-study.css?v=27","style"]
+8:X
+b:X
+b:C
+d:T7f8,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#webpage","url":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/","name":"Tata Soulfull Case Study | Impulse Digital","description":"How Impulse Digital helped Tata Soulfull build digital brand presence and reach health-conscious consumers through targeted content and digital campaigns.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.theimpulsedigital.com/#website"},"about":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"breadcrumb":{"@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#breadcrumb"},"mainEntity":{"@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#case-study"}},{"@type":"BreadcrumbList","@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Impulse Digital India","item":"https://www.theimpulsedigital.com"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://www.theimpulsedigital.com/case-studies/"},{"@type":"ListItem","position":3,"name":"Tata Soulfull Case Study | Impulse Digital","item":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/"}]},{"@type":"Article","@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#case-study","url":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/","headline":"Tata Soulfull Case Study | Impulse Digital","description":"How Impulse Digital helped Tata Soulfull build digital brand presence and reach health-conscious consumers through targeted content and digital campaigns.","articleSection":"Case Studies","inLanguage":"en-IN","mainEntityOfPage":{"@id":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/#webpage"},"author":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"publisher":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"}}]}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"id":"case-study-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","$L11",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/16jlp-zrdub0n.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$8"}}]]
+9:[["children",{"s":"tata-soulfull","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+2:[["children",{"s":"case-studies","h":64,"d":{"r":["$","$3","c",{"children":[null,[["$","link",null,{"rel":"stylesheet","href":"/css/case-study.css?v=27"}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"}]]
+1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tata Soulfull Case Study | Impulse Digital"}],["$","meta","1",{"name":"description","content":"How Impulse Digital helped Tata Soulfull build digital brand presence and reach health-conscious consumers through targeted content and digital campaigns."}],["$","meta","2",{"name":"keywords","content":"tata soulfull case study, health food digital marketing"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/"}],["$","link","5",{"rel":"alternate","hrefLang":"en-IN","href":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/"}],["$","link","6",{"rel":"alternate","hrefLang":"en-AE","href":"https://www.theimpulsedigital.com/ae/case-studies/tata-soulfull/"}],["$","meta","7",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","8",{"property":"og:title","content":"Tata Soulfull Case Study | Impulse Digital"}],["$","meta","9",{"property":"og:description","content":"How Impulse Digital helped Tata Soulfull build digital brand presence and reach health-conscious consumers through targeted content and digital campaigns."}],["$","meta","10",{"property":"og:url","content":"https://www.theimpulsedigital.com/case-studies/tata-soulfull/"}],["$","meta","11",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","12",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","16",{"name":"twitter:title","content":"Tata Soulfull Case Study | Impulse Digital"}],["$","meta","17",{"name":"twitter:description","content":"How Impulse Digital helped Tata Soulfull build digital brand presence and reach health-conscious consumers through targeted content and digital campaigns."}],["$","meta","18",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+14:null
+1b:true
+8:300
+8:C
+a:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+15:"$undefined"

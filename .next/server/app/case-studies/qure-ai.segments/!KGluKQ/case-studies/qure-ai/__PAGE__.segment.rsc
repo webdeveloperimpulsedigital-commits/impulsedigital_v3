@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+e:"/_next/static/chunks/43_zkzu3zbhfk.js"
+f:"/_next/static/chunks/393inu7lry5pw.js"
+10:"/_next/static/chunks/1b4mhn15tmzye.js"
+11:I[81962,["$e","$f","$10"],"default"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+:HL["/css/case-study.css?v=27","style"]
+8:X
+b:X
+b:C
+d:T78e,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#webpage","url":"https://www.theimpulsedigital.com/case-studies/qure-ai/","name":"Qure.ai Case Study | Impulse Digital","description":"How Impulse Digital helped Qure.ai expand their digital presence and reach healthcare decision-makers through targeted digital marketing.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.theimpulsedigital.com/#website"},"about":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"breadcrumb":{"@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#breadcrumb"},"mainEntity":{"@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#case-study"}},{"@type":"BreadcrumbList","@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Impulse Digital India","item":"https://www.theimpulsedigital.com"},{"@type":"ListItem","position":2,"name":"Case Studies","item":"https://www.theimpulsedigital.com/case-studies/"},{"@type":"ListItem","position":3,"name":"Qure.ai Case Study | Impulse Digital","item":"https://www.theimpulsedigital.com/case-studies/qure-ai/"}]},{"@type":"Article","@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#case-study","url":"https://www.theimpulsedigital.com/case-studies/qure-ai/","headline":"Qure.ai Case Study | Impulse Digital","description":"How Impulse Digital helped Qure.ai expand their digital presence and reach healthcare decision-makers through targeted digital marketing.","articleSection":"Case Studies","inLanguage":"en-IN","mainEntityOfPage":{"@id":"https://www.theimpulsedigital.com/case-studies/qure-ai/#webpage"},"author":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"},"publisher":{"@type":"Organization","@id":"https://www.theimpulsedigital.com/#organization"}}]}c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"id":"case-study-schema","type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$d"}}],["$","$L11",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/1b4mhn15tmzye.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$8"}}]]
+9:[["children",{"s":"qure-ai","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+2:[["children",{"s":"case-studies","h":64,"d":{"r":["$","$3","c",{"children":[null,[["$","link",null,{"rel":"stylesheet","href":"/css/case-study.css?v=27"}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"}]]
+1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Qure.ai Case Study | Impulse Digital"}],["$","meta","1",{"name":"description","content":"How Impulse Digital helped Qure.ai expand their digital presence and reach healthcare decision-makers through targeted digital marketing."}],["$","meta","2",{"name":"keywords","content":"qure ai case study, healthcare digital marketing case study"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/case-studies/qure-ai/"}],["$","meta","5",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","6",{"property":"og:title","content":"Qure.ai Case Study | Impulse Digital"}],["$","meta","7",{"property":"og:description","content":"How Impulse Digital helped Qure.ai expand their digital presence and reach healthcare decision-makers through targeted digital marketing."}],["$","meta","8",{"property":"og:url","content":"https://www.theimpulsedigital.com/case-studies/qure-ai/"}],["$","meta","9",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","10",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","14",{"name":"twitter:title","content":"Qure.ai Case Study | Impulse Digital"}],["$","meta","15",{"name":"twitter:description","content":"How Impulse Digital helped Qure.ai expand their digital presence and reach healthcare decision-makers through targeted digital marketing."}],["$","meta","16",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+14:null
+1b:true
+8:300
+8:C
+a:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+15:"$undefined"

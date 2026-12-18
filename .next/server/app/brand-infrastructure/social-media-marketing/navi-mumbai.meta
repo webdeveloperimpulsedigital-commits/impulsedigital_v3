@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/brand-infrastructure/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/navi-mumbai/layout,_N_T_/(in)/brand-infrastructure/social-media-marketing/navi-mumbai/page,_N_T_/brand-infrastructure/social-media-marketing/navi-mumbai"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/brand-infrastructure/social-media-marketing/navi-mumbai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3b3a3e49a493ca8163414f007584188f31ab9f9425bc588e47017e34cf3e33a7/$/brand-infrastructure/social-media-marketing/navi-mumbai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/brand-infrastructure/social-media-marketing/navi-mumbai/page"
+    },
+    "isFallback": false
+  }
+}

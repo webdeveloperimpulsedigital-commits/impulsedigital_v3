@@ -1,0 +1,54 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/brand-infrastructure/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/al-ain/layout,_N_T_/(ae)/ae/brand-infrastructure/search-engine-optimisation/al-ain/page,_N_T_/ae/brand-infrastructure/search-engine-optimisation/al-ain"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/brand-infrastructure/search-engine-optimisation/al-ain/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 96,
+                        "slots": {
+                          "children": {
+                            "hints": 160,
+                            "slots": null
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ae4a8494610bb8151be5a71dc24ab230db1cc76b29f5f21569b1eaa4bbcf2cca/$/ae/brand-infrastructure/search-engine-optimisation/al-ain",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/brand-infrastructure/search-engine-optimisation/al-ain/page"
+    },
+    "isFallback": false
+  }
+}

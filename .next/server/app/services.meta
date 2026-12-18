@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/services/layout,_N_T_/services/page,_N_T_/services"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/services/layout,_N_T_/(in)/services/page,_N_T_/services"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/services/__PAGE__",
-    "/services",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/services/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/fd3952805b0a11a7377660fc0ae90d1ee43144dd883c30850fe9762e960947c1/$/services",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/services/page"
+    },
+    "isFallback": false
+  }
 }

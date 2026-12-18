@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/about-us/layout,_N_T_/about-us/page,_N_T_/about-us"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/about-us/layout,_N_T_/(in)/about-us/page,_N_T_/about-us"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/about-us/__PAGE__",
-    "/about-us",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/about-us/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/11eafedbeea6628bebb580c27673cf2b3d68ae0df6c22900f54b428c12526dbb/$/about-us",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/about-us/page"
+    },
+    "isFallback": false
+  }
 }

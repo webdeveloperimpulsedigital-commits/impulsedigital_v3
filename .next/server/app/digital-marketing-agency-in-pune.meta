@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/digital-marketing-agency-in-pune/layout,_N_T_/digital-marketing-agency-in-pune/page,_N_T_/digital-marketing-agency-in-pune"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/digital-marketing-agency-in-pune/layout,_N_T_/(in)/digital-marketing-agency-in-pune/page,_N_T_/digital-marketing-agency-in-pune"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/digital-marketing-agency-in-pune/__PAGE__",
-    "/digital-marketing-agency-in-pune",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/digital-marketing-agency-in-pune/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/d550daf91ee809ef28d9d20d650442c7c9a430909575f73d87d362d22df7676d/$/digital-marketing-agency-in-pune",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/digital-marketing-agency-in-pune/page"
+    },
+    "isFallback": false
+  }
 }

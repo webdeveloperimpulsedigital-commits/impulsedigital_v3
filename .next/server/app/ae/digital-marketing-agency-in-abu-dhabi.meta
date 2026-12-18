@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/digital-marketing-agency-in-abu-dhabi/layout,_N_T_/(ae)/ae/digital-marketing-agency-in-abu-dhabi/page,_N_T_/ae/digital-marketing-agency-in-abu-dhabi"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/digital-marketing-agency-in-abu-dhabi/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ee43463cc83c864f51e9bf9804e21755b09d7f9e425d510334994bff59c3419b/$/ae/digital-marketing-agency-in-abu-dhabi",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/digital-marketing-agency-in-abu-dhabi/page"
+    },
+    "isFallback": false
+  }
+}

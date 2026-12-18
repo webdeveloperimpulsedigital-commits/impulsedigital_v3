@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/digital-marketing-agency-in-thane/layout,_N_T_/digital-marketing-agency-in-thane/page,_N_T_/digital-marketing-agency-in-thane"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/digital-marketing-agency-in-thane/layout,_N_T_/(in)/digital-marketing-agency-in-thane/page,_N_T_/digital-marketing-agency-in-thane"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/digital-marketing-agency-in-thane/__PAGE__",
-    "/digital-marketing-agency-in-thane",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/digital-marketing-agency-in-thane/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/21955509e1c987f244e46597bd03f2377143881dba882d6c3bfb362b8030f6d8/$/digital-marketing-agency-in-thane",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/digital-marketing-agency-in-thane/page"
+    },
+    "isFallback": false
+  }
 }

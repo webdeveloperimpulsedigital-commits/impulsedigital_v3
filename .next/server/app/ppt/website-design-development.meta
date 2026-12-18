@@ -1,0 +1,44 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/ppt/layout,_N_T_/(in)/ppt/[category]/layout,_N_T_/(in)/ppt/[category]/page,_N_T_/ppt/website-design-development"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGluKQ",
+    "/!KGluKQ/ppt/$d$category/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4ec96aadb416fb96b16d65777bb465412368460dbf0b38b21647cd065c28396b/$/ppt/website-design-development",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/ppt/[category]/page"
+    },
+    "isFallback": false
+  }
+}

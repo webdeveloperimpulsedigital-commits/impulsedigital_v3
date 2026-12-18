@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/ai-marketing-systems/layout,_N_T_/ai-marketing-systems/agentic-ai/layout,_N_T_/ai-marketing-systems/agentic-ai/page,_N_T_/ai-marketing-systems/agentic-ai"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/ai-marketing-systems/layout,_N_T_/(in)/ai-marketing-systems/agentic-ai/layout,_N_T_/(in)/ai-marketing-systems/agentic-ai/page,_N_T_/ai-marketing-systems/agentic-ai"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/ai-marketing-systems/agentic-ai/__PAGE__",
-    "/ai-marketing-systems/agentic-ai",
-    "/ai-marketing-systems",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/ai-marketing-systems/agentic-ai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/eaa3ddb1fa9210c99e8c8774cf928d4b89c76a42b96490c32f9c8b75daa38ef8/$/ai-marketing-systems/agentic-ai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/ai-marketing-systems/agentic-ai/page"
+    },
+    "isFallback": false
+  }
 }

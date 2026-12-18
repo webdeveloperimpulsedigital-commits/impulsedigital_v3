@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/test-chatbot/layout,_N_T_/test-chatbot/page,_N_T_/test-chatbot"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/test-chatbot/layout,_N_T_/(in)/test-chatbot/page,_N_T_/test-chatbot"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/test-chatbot/__PAGE__",
-    "/test-chatbot",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/test-chatbot/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c084ab30c5382ac7ac31dd0596b05fa8b274facdd295283f0730b5b2d8fa3b48/$/test-chatbot",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/test-chatbot/page"
+    },
+    "isFallback": false
+  }
 }

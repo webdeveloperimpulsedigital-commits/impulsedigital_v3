@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/dmart/layout,_N_T_/case-studies/dmart/page,_N_T_/case-studies/dmart"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/dmart/layout,_N_T_/(in)/case-studies/dmart/page,_N_T_/case-studies/dmart"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/dmart/__PAGE__",
-    "/case-studies/dmart",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/dmart/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ec8b6169c595f1ab6daa7e2018da9da245f1c7216574b826e871bd9ea04553ce/$/case-studies/dmart",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/dmart/page"
+    },
+    "isFallback": false
+  }
 }

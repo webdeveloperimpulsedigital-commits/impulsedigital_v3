@@ -1,8 +1,12 @@
-:HL["/_next/static/chunks/0-l1_spz2e8sc.css","style"]
-:HL["/_next/static/chunks/0fwx12ld_1jig.css","style"]
-:HL["/_next/static/chunks/0-__qisv14fbg.css","style"]
+:HL["/_next/static/chunks/2ug8rx9yunqrg.css","style"]
+:HL["/_next/static/chunks/2hx6fd-aduef-.css","style"]
+:HL["/_next/static/chunks/39emhs4wqno7u.css","style"]
 :HL["/fonts/Satoshi-Bold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/Satoshi-Regular.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
-:HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap","style"]
+:HL["/fonts/Satoshi-Black.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=optional","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style",{"media":"print"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"terms-and-conditions","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"9JbXNClsS-X4TUP1Chit3"}
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"terms-and-conditions","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
+0:{"b":"CwJ2fJdnSfFz4mG1pup1Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

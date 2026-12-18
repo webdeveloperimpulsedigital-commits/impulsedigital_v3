@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/case-studies/layout,_N_T_/(ae)/ae/case-studies/automag-bajaj-auto/layout,_N_T_/(ae)/ae/case-studies/automag-bajaj-auto/page,_N_T_/ae/case-studies/automag-bajaj-auto"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/case-studies/automag-bajaj-auto/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c8f8ae1f88f4c75dee6ca8d78605db3753b85ab1a7f477b03ba7ef42033eaa99/$/ae/case-studies/automag-bajaj-auto",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/case-studies/automag-bajaj-auto/page"
+    },
+    "isFallback": false
+  }
+}

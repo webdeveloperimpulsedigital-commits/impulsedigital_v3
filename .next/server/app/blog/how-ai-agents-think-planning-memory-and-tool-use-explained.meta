@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/blog/layout,_N_T_/blog/[slug]/layout,_N_T_/blog/[slug]/page,_N_T_/blog/how-ai-agents-think-planning-memory-and-tool-use-explained"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/blog/layout,_N_T_/(in)/blog/[slug]/layout,_N_T_/(in)/blog/[slug]/page,_N_T_/blog/how-ai-agents-think-planning-memory-and-tool-use-explained"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/blog/$d$slug/__PAGE__",
-    "/blog/$d$slug",
-    "/blog",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/blog/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/431c9307bd93472e8a2a3d1b40c6a10aadddb5106a9191e37803abfdeabc0402/$/blog/how-ai-agents-think-planning-memory-and-tool-use-explained",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/blog/[slug]/page"
+    },
+    "isFallback": false
+  }
 }

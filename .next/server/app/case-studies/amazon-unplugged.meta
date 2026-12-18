@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/case-studies/layout,_N_T_/case-studies/amazon-unplugged/layout,_N_T_/case-studies/amazon-unplugged/page,_N_T_/case-studies/amazon-unplugged"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/case-studies/layout,_N_T_/(in)/case-studies/amazon-unplugged/layout,_N_T_/(in)/case-studies/amazon-unplugged/page,_N_T_/case-studies/amazon-unplugged"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/case-studies/amazon-unplugged/__PAGE__",
-    "/case-studies/amazon-unplugged",
-    "/case-studies",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/case-studies/amazon-unplugged/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/95533767f36269560150a27c85dd0146e6278c26a76ed460b729cd5278370f59/$/case-studies/amazon-unplugged",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/case-studies/amazon-unplugged/page"
+    },
+    "isFallback": false
+  }
 }

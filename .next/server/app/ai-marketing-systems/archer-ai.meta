@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/ai-marketing-systems/layout,_N_T_/ai-marketing-systems/archer-ai/layout,_N_T_/ai-marketing-systems/archer-ai/page,_N_T_/ai-marketing-systems/archer-ai"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/ai-marketing-systems/layout,_N_T_/(in)/ai-marketing-systems/archer-ai/layout,_N_T_/(in)/ai-marketing-systems/archer-ai/page,_N_T_/ai-marketing-systems/archer-ai"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/ai-marketing-systems/archer-ai/__PAGE__",
-    "/ai-marketing-systems/archer-ai",
-    "/ai-marketing-systems",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/ai-marketing-systems/archer-ai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4cce6be28e30934513865fa62b8df2a17b92d3ded9252c6baf1f2c48d01461fb/$/ai-marketing-systems/archer-ai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/ai-marketing-systems/archer-ai/page"
+    },
+    "isFallback": false
+  }
 }

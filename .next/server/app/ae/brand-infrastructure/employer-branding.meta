@@ -1,0 +1,49 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(ae)/layout,_N_T_/(ae)/ae/layout,_N_T_/(ae)/ae/brand-infrastructure/layout,_N_T_/(ae)/ae/brand-infrastructure/employer-branding/layout,_N_T_/(ae)/ae/brand-infrastructure/employer-branding/page,_N_T_/ae/brand-infrastructure/employer-branding"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/!KGFlKQ",
+    "/!KGFlKQ/ae/brand-infrastructure/employer-branding/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 96,
+                    "slots": {
+                      "children": {
+                        "hints": 160,
+                        "slots": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/81ff063e1b4afee6d16b3f083c69fb59a58c371c8583cad52ea6ed5ea075ae27/$/ae/brand-infrastructure/employer-branding",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(ae)/ae/brand-infrastructure/employer-branding/page"
+    },
+    "isFallback": false
+  }
+}

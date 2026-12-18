@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/growth-intelligence/layout,_N_T_/growth-intelligence/campaign-intelligence/layout,_N_T_/growth-intelligence/campaign-intelligence/page,_N_T_/growth-intelligence/campaign-intelligence"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/growth-intelligence/layout,_N_T_/(in)/growth-intelligence/campaign-intelligence/layout,_N_T_/(in)/growth-intelligence/campaign-intelligence/page,_N_T_/growth-intelligence/campaign-intelligence"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/growth-intelligence/campaign-intelligence/__PAGE__",
-    "/growth-intelligence/campaign-intelligence",
-    "/growth-intelligence",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/growth-intelligence/campaign-intelligence/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/0706cdbbc281f93d2ff79c883040d0d0ca6666616dd65091c2708c488d3bc64c/$/growth-intelligence/campaign-intelligence",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/growth-intelligence/campaign-intelligence/page"
+    },
+    "isFallback": false
+  }
 }

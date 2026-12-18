@@ -1,0 +1,55 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/43_zkzu3zbhfk.js"
+e:"/_next/static/chunks/393inu7lry5pw.js"
+f:I[46835,["$d","$e"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:"$Sreact.suspense"
+:HL["/css/blog.css?v=1","style"]
+:HL["https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2025/08/onile-gaming.jpeg","image"]
+8:X
+b:X
+b:C
+10:T145f,<p><strong>The Online Gaming Ban of 2025, which forbids all real-money gaming, including poker, rummy, and fantasy sports, has rocked India&#8217;s digital sector. Online gaming used to be one of the biggest sources of digital ad revenue and sports sponsorships, with a billion-dollar industry. Thus, the restriction has had an instant impact on broadcasters, advertising, and sports leagues. </strong></p>
+<p><strong>The action has prompted a significant overhaul of India&#8217;s advertising industry even as it attempts to reduce financial risks and safeguard consumers. Once largely dependent on game-led ad spends, brands, agencies, and publishers are increasingly turning to alternate sectors including entertainment, fintech, social gaming, and e-sports to make up the difference. This change presents a chance as well as a challenge to redefine the way digital advertising interacts with Indian consumers. </strong></p>
+<h2>Key Impacts on the Digital Advertising Landscape</h2>
+<h2>1] Unexpected Exclusion of High-Value Sponsors</h2>
+<p><strong>With Dream11 terminating its ₹3.58 billion cricket shirt agreement and MPL stopping operations while laying off 60% of its employees, fantasy and real-money gaming platforms, once among the biggest spenders in sports advertising, have virtually vanished. Like previous setbacks, but on a far bigger scale, this abrupt pullout has left broadcasters and sports organizations like the BCCI with a significant void, and sponsorship earnings are predicted to fall precipitously. </strong></p>
+<h2>2] Decline in Advertising Income at Important Athletic Events</h2>
+<p><strong>During major events, real-money gambling platforms used to account for about 20–25% of category ad spend, which made them vital sources of income for digital platforms and broadcasters. The financial model of India&#8217;s largest sporting events has been disrupted by their abrupt departure, which has created a significant monetization gap. Media rights holders and advertisers are preparing for reduced yields in the near future, as there aren&#8217;t many immediate successors at the same magnitude. </strong></p>
+<h2>3] The Spur of Regulatory Changes Emphasis on Social Gaming and e-Sports</h2>
+<p><strong>In addition to outlawing real-money gambling, the new law explicitly protects social games and e-sports, providing them with reward programs, training academies, and a specialized regulatory body. To create genuine, trust-driven interaction in a controlled and sustained setting, industry leaders are advising companies to turn their focus toward e-sports competitions and social gaming groups. This change is forcing advertisers to investigate new opportunities. </strong></p>
+<h2>4] Offshore Gambling Companies Profit from Domestic Exit</h2>
+<p><strong>Offshore betting sites have increased their aggressive digital efforts in India as an unintended consequence of the ban, enticing consumers with substantial bonuses and even phony celebrity endorsements. In addition to undermining the goals of the new law, this increase diverts user attention and ad revenue from the domestic ecosystem that is subject to regulation, posing significant difficulties for both advertisers and legislators. </strong></p>
+<h2>5] Tougher Guidelines and Regulations for Advertising</h2>
+<p><strong>By imposing severe penalties, fines of up to ₹50 lakh and potentially jail time for anyone who promotes such platforms and forbidding banks and payment systems from handling associated transactions, the law goes beyond simply outlawing real-money gaming. The advertising environment surrounding the industry is essentially tightened by these strict enforcement requirements, which serve as a powerful deterrent by making influencers and brands cautious of any affiliation with surrogate or residual marketing connected to real-money gaming. </strong></p>
+<h2>Conclusion</h2>
+<p><strong>Sponsorships and ad expenditures from real-money gambling sites have been eliminated by the Online gambling Act, 2025, which has drastically changed digital advertising and sports marketing in India. It will take time for sports federations, broadcasters, and rights holders to recover from the huge financial hole they currently confront. </strong></p>
+<p><strong>Meanwhile, by promoting social gaming and e-sports, the law opens new possibilities. The beginning of a more robust and balanced digital ecosystem is marked by these new areas, which give advertisers the opportunity to interact with audiences through sustainable, community driven channels. </strong></p>
+<p><strong>At Impulse Digital, a Digital Marketing Agency in Thane, we help brands grow with data-driven strategies and<a href="https://www.theimpulsedigital.com/agentic-ai"> agentic AI services</a>. </strong></p>
+<p><strong>Looking to elevate your digital presence? </strong><strong>Let’s connect: <a class="decorated-link" href="https://www.theimpulsedigital.com/contact-us?utm_source=chatgpt.com" target="_new" rel="noopener" data-start="304" data-end="396">https://www.theimpulsedigital.com/contact-us</a></strong></p>
+<p><strong> </strong></p>
+<p><strong> </strong></p>
+<p><strong> </strong></p>
+<p><strong> </strong></p>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[]"}}],["$","main",null,{"className":"blog-post-page","children":[["$","div",null,{"className":"blog-post-featured-wrap","children":["$","img",null,{"src":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2025/08/onile-gaming.jpeg","alt":"How the Online Gaming Ban Reshapes India’s Digital Advertising Landscape","className":"blog-post-featured-img","width":"1200","height":"630"}]}],["$","div",null,{"className":"blog-post-header","children":["$","div",null,{"className":"blog-post-header-inner","children":[["$","$Lf",null,{"href":"/blog/","className":"blog-back-link","children":[["$","svg",null,{"width":"16","height":"16","viewBox":"0 0 16 16","fill":"none","children":["$","path",null,{"d":"M13 8H3M3 8L7 4M3 8L7 12","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}],"All Articles"]}],["$","h1",null,{"className":"blog-post-title","dangerouslySetInnerHTML":{"__html":"How the Online Gaming Ban Reshapes India’s Digital Advertising Landscape "}}],["$","div",null,{"className":"blog-post-meta","children":[["$","time",null,{"dateTime":"2025-08-25T08:52:15","children":"25 August 2025"}],["$","span",null,{"className":"blog-post-meta-dot","children":"·"}],["$","span",null,{"children":"Impulse Digital"}]]}]]}]}],["$","div",null,{"className":"blog-post-content-wrap","children":["$","div",null,{"className":"blog-post-content-inner","children":["$","article",null,{"className":"wp-content","dangerouslySetInnerHTML":{"__html":"$10"}}]}]}],"$L11"]}]],null,"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"how-the-online-gaming-ban-reshapes-indias-digital-advertising-landscape","s":["sitemap-index"]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,[["$","link",null,{"rel":"stylesheet","href":"/css/blog.css?v=1"}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"}]]
+1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Online Gaming Ban and Its Impact on Digital Advertising in India"}],["$","meta","1",{"name":"description","content":"How is India’s 2025 online gaming ban changing digital advertising? Explore what it means for brands, broadcasters, and the rise of e-sports marketing."}],["$","meta","2",{"name":"keywords","content":"digital marketing agency in mumbai,digital marketing company,impulse digital"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/blog/how-the-online-gaming-ban-reshapes-indias-digital-advertising-landscape/"}],["$","meta","5",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","6",{"property":"og:title","content":"Online Gaming Ban and Its Impact on Digital Advertising in India"}],["$","meta","7",{"property":"og:description","content":"How is India’s 2025 online gaming ban changing digital advertising? Explore what it means for brands, broadcasters, and the rise of e-sports marketing."}],["$","meta","8",{"property":"og:url","content":"https://www.theimpulsedigital.com/blog/how-the-online-gaming-ban-reshapes-indias-digital-advertising-landscape/"}],["$","meta","9",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","10",{"property":"og:image","content":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2025/08/onile-gaming.jpeg"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"property":"article:published_time","content":"2025-08-25T08:52:15"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Online Gaming Ban and Its Impact on Digital Advertising in India"}],["$","meta","15",{"name":"twitter:description","content":"How is India’s 2025 online gaming ban changing digital advertising? Explore what it means for brands, broadcasters, and the rise of e-sports marketing."}],["$","meta","16",{"name":"twitter:image","content":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2025/08/onile-gaming.jpeg"}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$8"}},"u":"$@1a","b":"CwJ2fJdnSfFz4mG1pup1Y"}
+1b:I[97367,["$4"],"OutletBoundary"]
+11:["$","div",null,{"className":"blog-post-back-cta","children":["$","div",null,{"className":"blog-post-content-inner","children":["$","$Lf",null,{"href":"/blog/","className":"blog-back-btn","children":"← Back to All Articles"}]}]}]
+12:["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
+8:300
+1c:null
+8:C
+a:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

@@ -1,0 +1,22 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/0cz1d0mv5g_q7.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/2o9y1ilqinnel.js",
+    "static/chunks/2m7z1zbibcxn9.js",
+    "static/chunks/115f_2btd1ls7.js",
+    "static/chunks/10aix-invv6py.js",
+    "static/chunks/turbopack-2lihmh2pdnr2x.js"
+  ],
+  "pages": {},
+  "ampFirstPages": [],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {
+    "/(in)/digital-marketing-agency-in-navi-mumbai/page": {"otherChunks":["static/chunks/2o9y1ilqinnel.js","static/chunks/2m7z1zbibcxn9.js","static/chunks/115f_2btd1ls7.js","static/chunks/10aix-invv6py.js"],"runtimeModuleIds":[94553]}
+  },
+  "chunkLoadingGlobal": "TURBOPACK"
+}

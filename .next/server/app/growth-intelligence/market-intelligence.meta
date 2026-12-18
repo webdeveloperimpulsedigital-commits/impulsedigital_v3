@@ -2,15 +2,43 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/growth-intelligence/layout,_N_T_/growth-intelligence/market-intelligence/layout,_N_T_/growth-intelligence/market-intelligence/page,_N_T_/growth-intelligence/market-intelligence"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/growth-intelligence/layout,_N_T_/(in)/growth-intelligence/market-intelligence/layout,_N_T_/(in)/growth-intelligence/market-intelligence/page,_N_T_/growth-intelligence/market-intelligence"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/growth-intelligence/market-intelligence/__PAGE__",
-    "/growth-intelligence/market-intelligence",
-    "/growth-intelligence",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/growth-intelligence/market-intelligence/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c4093339861c22f60b294795e09632a8b026d6029047bd0eac1d6fc0b17ff833/$/growth-intelligence/market-intelligence",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/growth-intelligence/market-intelligence/page"
+    },
+    "isFallback": false
+  }
 }

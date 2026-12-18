@@ -2,14 +2,38 @@
   "headers": {
     "x-nextjs-stale-time": "300",
     "x-nextjs-prerender": "1",
-    "x-next-cache-tags": "_N_T_/layout,_N_T_/blog/layout,_N_T_/blog/page,_N_T_/blog"
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(in)/layout,_N_T_/(in)/blog/layout,_N_T_/(in)/blog/page,_N_T_/blog"
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
-    "/blog/__PAGE__",
-    "/blog",
-    "/_index",
-    "/_head"
-  ]
+    "/!KGluKQ",
+    "/!KGluKQ/blog/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/b6675b56a63b8a3d0e3fae3bf7d37ed5fb0c69f0e1cc9a6c8ccef59edd40d6f1/$/blog",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(in)/blog/page"
+    },
+    "isFallback": false
+  }
 }
