@@ -11,4 +11,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"top-6-tools-for-ai-video-generator-tools","s":["sitemap-index"]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
-0:{"b":"fJIGActDwpsSJza8_SGQj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GjUDFfztDaEOE6dKSvgQZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
