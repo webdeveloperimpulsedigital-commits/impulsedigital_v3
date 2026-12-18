@@ -25,6 +25,7 @@ import {
 } from '@/components/Service/ServiceTemplate';
 
 import { SEOLocationsGrid } from '@/components/Service/SEOLocationsGrid';
+import ServiceCaseStudies from '@/components/Service/ServiceCaseStudies';
 
 const SearchEngineOptimisation: React.FC<{ data: any }> = ({ data }) => {
   useServicePageBackground();
@@ -236,6 +237,13 @@ const SearchEngineOptimisation: React.FC<{ data: any }> = ({ data }) => {
 
       <Testimonials />
       <ServiceHandoff />
+
+      {data.caseStudies && (
+        <>
+          <ServiceCaseStudies data={data.caseStudies} />
+          <ServiceHandoff />
+        </>
+      )}
 
       {data.fit && <ServiceFit data={data.fit} />}
       <ServiceHandoff />

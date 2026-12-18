@@ -7,6 +7,7 @@ import ServiceHandoff from '@/components/Service/ServiceHandoff';
 import Logos from '@/components/Logos';
 import Testimonials from '@/components/Testimonials';
 import Contact from '@/components/Contact';
+import ServiceCaseStudies from '@/components/Service/ServiceCaseStudies';
 
 import {
   ServiceStats,
@@ -24,7 +25,7 @@ import {
 import { b2bSEOData } from '@/data/b2bSEOData';
 
 
-const B2BSEO: React.FC<any> = ({ data = b2bSEOData }) => {
+const B2BSEO: React.FC<any> = ({ data = b2bSEOData, caseStudies }) => {
   useEffect(() => {
     // We use the 'seo-page' class to share the same styling as standard SEO
     document.body.classList.add('service-page', 'seo-page');
@@ -70,6 +71,13 @@ const B2BSEO: React.FC<any> = ({ data = b2bSEOData }) => {
       
       <Testimonials />
       <ServiceHandoff />
+
+      {caseStudies && (
+        <>
+          <ServiceCaseStudies data={caseStudies} />
+          <ServiceHandoff />
+        </>
+      )}
       
       {data.fit && <ServiceFit data={data.fit} />}
       <ServiceHandoff />

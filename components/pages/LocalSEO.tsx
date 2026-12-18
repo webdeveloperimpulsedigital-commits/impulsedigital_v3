@@ -20,9 +20,10 @@ import {
 import Logos from '@/components/Logos';
 import Testimonials from '@/components/Testimonials';
 import Contact from '@/components/Contact';
+import ServiceCaseStudies, { type ServiceCaseStudiesData } from '@/components/Service/ServiceCaseStudies';
 import { localSEOData as data } from '@/data/localSEOData';
 
-const LocalSEO: React.FC = () => {
+const LocalSEO: React.FC<{ caseStudies?: ServiceCaseStudiesData }> = ({ caseStudies }) => {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.body.classList.add('service-page', 'seo-page');
@@ -81,6 +82,13 @@ const LocalSEO: React.FC = () => {
       
       <Testimonials />
       <ServiceHandoff />
+
+      {caseStudies && (
+        <>
+          <ServiceCaseStudies data={caseStudies} />
+          <ServiceHandoff />
+        </>
+      )}
       
       <ServiceFit data={data.fit} />
       <ServiceHandoff />

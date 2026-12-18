@@ -11,3 +11,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 # Case Study Conventions
 
 - **CTA Section**: The final CTA section (`svc-final-cta`) at the bottom of all case study pages MUST remain exactly identical across every single page. The heading MUST be `"Your Problem Next?"` and the CTA action button MUST be `"START A CONVERSATION"` linking to `"/contact-us"`. Do NOT modify this text based on any client-specific docx or other page copy.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

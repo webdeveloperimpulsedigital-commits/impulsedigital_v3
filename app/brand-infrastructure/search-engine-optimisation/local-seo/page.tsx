@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import LocalSEO from '@/components/pages/LocalSEO';
+import { buildSeoCaseStudiesData } from '@/data/seoCaseStudiesData';
 import { getFAQSchema } from "@/lib/schemaHelper";
 export const metadata: Metadata = {
   title: 'Local SEO Services in Mumbai | Impulse Digital',
@@ -57,7 +58,7 @@ export default function LocalSEOPage() {
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }}
           />
-          <LocalSEO />
+          <LocalSEO caseStudies={buildSeoCaseStudiesData('Proven Outcomes From Our Local SEO Service')} />
         </>
       );
         
