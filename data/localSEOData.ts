@@ -4,10 +4,10 @@ export const localSEOData = {
     "description": "Build local search visibility that turns nearby intent into calls, visits, appointments, and enquiries. Impulse Digital helps businesses improve Google Business Profile, maps visibility, citations, reviews, and location-led search."
   },
   "hero": {
-    "headlineHtml": "The Nearest Customer<br><span class=\"text-violet\">Can Still Miss You.</span>",
-    "headlineParts": ["The Nearest Customer", "Can Still Miss You."],
-    "headlineAccent": "Can Still Miss You.",
-    "description": "People nearby do not always walk in first. They search. Check the map. Read reviews. Look at photos. Compare ratings. Check timings. Decide who feels easiest to trust.",
+    "headlineHtml": "Local SEO Agency in Mumbai<br><span class=\"text-violet\">for Calls, Maps, and Visits.</span>",
+    "headlineParts": ["Local SEO Agency in Mumbai", "for Calls, Maps, and Visits."],
+    "headlineAccent": "for Calls, Maps, and Visits.",
+    "description": "People nearby rarely walk in without checking Google first. They inspect the Map Pack, compare ratings, check opening hours, and read recent reviews before making a call. As a specialist local SEO agency in Mumbai operating across Mumbai, Thane, and Navi Mumbai, Impulse Digital aligns Google Business Profiles, regional landing pages, and citation signals so nearby buyers choose your business first.",
     "buttons": [
       {
         "text": "Find Your Local Search Gaps",
@@ -96,7 +96,7 @@ export const localSEOData = {
     "outro": "The issue is not always distance.\nSometimes the customer is close.\nThey just choose someone clearer."
   },
   "whenToUse": {
-    "title": "We Turn Nearby Intent Into Calls, Visits, and Enquiries.",
+    "title": "How Our Local SEO Services in Mumbai Turn Searches Into Calls and Visits.",
     "paragraphs": [
       "Local SEO becomes weak when the signals are scattered.",
       "A listing says one thing. A website says another. Timings are outdated. Photos are old. Reviews go unanswered. Local pages are thin. The map appears, but does not persuade."
@@ -145,7 +145,7 @@ export const localSEOData = {
     ]
   },
   "process": {
-    "title": "How We Build Local SEO That Compounds",
+    "title": "How Our Local SEO Agency Builds That Compounds",
     "steps": [
       {
         "num": "01",
@@ -176,7 +176,7 @@ export const localSEOData = {
     "footer": "The aim is not to make the business look present.\nThe aim is to make nearby customers act."
   },
   "fit": {
-    "title": "Local SEO Is Right for You If",
+    "title": "Local SEO Service Is Right for You If",
     "list": [
       "Your business depends on calls, visits, appointments, or local enquiries.",
       "Your Google Business Profile is not generating enough action.",
@@ -210,27 +210,27 @@ export const localSEOData = {
     "footnote": "No map-listing guesswork. No local SEO theatre. No empty visibility. Just local search built to help nearby customers choose you."
   },
   "faq": {
-    "title": "What to Know Before You Optimise Local Search",
+    "title": "Questions to Ask Before Hiring a Local SEO Company in Mumbai",
     "items": [
       {
-        "q": "What is Local SEO?",
-        "a": "Local SEO improves how your business appears when people search for services, products, or businesses in a specific location or nearby area."
+        "q": "What do Impulse Digital local SEO services in Mumbai include each month?",
+        "a": "Our monthly local SEO services in Mumbai cover full Google Business Profile management, category and attribute optimisation, local citation audits across Indian directories, branch landing page updates, review response systems, and call-tracking attribution. Rather than stopping at map impressions, we focus on increasing direct phone calls, direction requests, and website enquiries across Mumbai, Thane, and Navi Mumbai."
       },
       {
-        "q": "What does Local SEO include?",
-        "a": "It can include Google Business Profile optimisation, maps visibility, local keyword research, citation management, NAP consistency, review strategy, local pages, and location-led content."
+        "q": "How long does it take to rank in the Google Maps 3-Pack in Mumbai?",
+        "a": "Most businesses see early movement in profile views and calls within 4 to 6 weeks once category errors, duplicate listings, and inconsistent NAP details are cleaned up. Reaching and holding top 3-Pack positions in competitive Mumbai corridors like Andheri, Bandra, Lower Parel, Thane, or Vashi typically takes 3 to 6 months depending on review velocity, physical proximity, and local website authority."
       },
       {
-        "q": "Why is Google Business Profile important?",
-        "a": "For many local searches, the Google Business Profile is the first thing customers see. It helps them check your location, timings, contact details, reviews, photos, services, and directions."
+        "q": "Why choose a local SEO company in Mumbai instead of managing Google Business Profile in-house?",
+        "a": "Setting up a profile is straightforward, but keeping it ranking through Google's local algorithm updates, competitor spam edits, and sudden listing suspensions requires ongoing technical oversight. As a dedicated local SEO company in Mumbai, we connect your Google Business Profile signals with on-site location pages, LocalBusiness schema, and clean external citations so your rankings stay stable across every branch."
       },
       {
-        "q": "What is NAP consistency?",
-        "a": "NAP means name, address, and phone number. Consistent NAP information helps customers and search engines trust that your business details are accurate."
+        "q": "Can your local SEO agency in Mumbai manage multi-location brands, clinics, or retail chains?",
+        "a": "Yes. Multi-location brands often lose local traffic because all branches point to a single generic homepage or copy identical text across city pages. Our local SEO agency in Mumbai builds distinct, high-utility location pages for each branch, links each Google Business Profile directly to its matching branch URL with UTM tracking, and monitors call and direction performance branch by branch."
       },
       {
-        "q": "Can Local SEO help with map visibility?",
-        "a": "Yes. Local SEO strengthens the signals that influence how your business appears across map results, local listings, and location-led searches."
+        "q": "How do you fix conflicting addresses and old phone numbers across directories?",
+        "a": "Old office addresses or inactive landline numbers on directories like Justdial, Sulekha, Apple Maps, and regional roundups quietly suppress local pack visibility. We audit your full citation footprint, suppress duplicate listings, and standardise your exact legal business name, address format, and primary phone number everywhere search engines cross-check your identity."
       },
       {
         "q": "Why do reviews matter for Local SEO?",
@@ -241,12 +241,12 @@ export const localSEOData = {
         "a": "Yes. Local pages help explain your services, service areas, branches, and location relevance in more detail than a profile can."
       },
       {
-        "q": "How do you measure Local SEO success?",
-        "a": "We look at local rankings, Google Business Profile actions, calls, direction requests, website visits, enquiries, review movement, and location-led traffic."
+        "q": "Does local SEO also help our business show up in ChatGPT, Gemini, and voice search?",
+        "a": "Yes. When buyers ask Gemini, ChatGPT, or Apple Siri for the best provider near them in Mumbai, those platforms cross-check Google Business Profile details, Apple Maps, Bing Places, third-party review directories, and structured schema on your website. Keeping all of those local signals aligned helps your business appear accurately in both Google Maps and AI recommendations."
       },
       {
-        "q": "Is Local SEO useful for multi-location businesses?",
-        "a": "Yes. Multi-location businesses need consistent local visibility, location-specific pages, accurate listings, review systems, and reporting across every service area."
+        "q": "How do you measure ROI from local SEO beyond basic keyword rankings?",
+        "a": "Rankings vary block by block in Mumbai depending on where the searcher is standing. We combine geo-grid map tracking with direct commercial actions: phone calls from Google Search and Maps, direction clicks, UTM-tagged website visits from each Google Business Profile, and form enquiries tied to specific local landing pages."
       },
       {
         "q": "Is Local SEO right for every business?",
