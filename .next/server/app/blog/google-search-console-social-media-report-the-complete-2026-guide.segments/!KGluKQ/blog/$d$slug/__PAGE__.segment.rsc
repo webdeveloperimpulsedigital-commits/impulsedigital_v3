@@ -2,27 +2,372 @@
 4:"/_next/static/chunks/12zzghlqdi8c5.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-e:I[97367,["$4"],"OutletBoundary"]
-f:"$Sreact.suspense"
-12:"ViewportBoundary"
-13:I[97367,["$4"],"$12"]
-14:"MetadataBoundary"
+d:"/_next/static/chunks/43_zkzu3zbhfk.js"
+e:"/_next/static/chunks/393inu7lry5pw.js"
+f:I[46835,["$d","$e"],"default"]
+14:"ViewportBoundary"
 15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:"$Sreact.suspense"
 :HL["/css/blog.css?v=1","style"]
+:HL["https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2026/07/instagram-logo-made-of-novelty-items-on-yellow-2026-03-13-01-50-42-utc-1.jpg","image"]
 8:X
 b:X
 b:C
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":["$Ld",null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+10:T4154,
+<p class="wp-block-paragraph">Imagine posting an Instagram Reel or a YouTube Short, and a week later, discovering it ranks on the first page of Google. Until recently, you had no reliable way to track those exact search queries or organic clicks. You were flying blind, relying entirely on native social platform analytics that completely ignored Google Search traffic.</p>
+
+
+
+<p class="wp-block-paragraph">That changes with the introduction of platform properties in Google Search Console. Released in July 2026, this feature bridges the gap between social media content and traditional search engine optimization.</p>
+
+
+
+<p class="wp-block-paragraph">For the first time, creators, brands, and SEO professionals can measure exactly how their social media posts perform in Google Search, Google Discover, and Google News without even needing to own a website.</p>
+
+
+
+<p class="wp-block-paragraph">Here is everything you need to know about setting up, analyzing, and leveraging the new Google Search Console social media report to dominate search results.</p>
+
+
+
+<h2 class="wp-block-heading">What is the New Search Console Social Media Report?</h2>
+
+
+
+<p class="wp-block-paragraph">Officially known as platform properties, this new feature allows users to integrate their social media channels directly into Google Search Console. It pulls your social media content into the exact same reporting environment used for traditional websites.</p>
+
+
+
+<p class="wp-block-paragraph">Currently, the integration supports four major platforms: Instagram, TikTok, X (formerly Twitter), and YouTube. When you connect these accounts, Search Console generates a dedicated dashboard for your social content.</p>
+
+
+
+<p class="wp-block-paragraph">The most revolutionary aspect of this update is its accessibility. You no longer need to verify domain ownership via DNS records or HTML tags to use Search Console. If you are a creator who only operates on TikTok, you can now access enterprise-grade SEO analytics for your videos.</p>
+
+
+
+<h2 class="wp-block-heading">Why Google Introduced This Feature</h2>
+
+
+
+<p class="wp-block-paragraph">Search behavior is shifting. Users increasingly turn to Google to find short-form video content, real-time social commentary, and creator-led tutorials. Google is actively indexing social media posts and videos, placing them in competitive SERP features to satisfy this evolving search intent.</p>
+
+
+
+<p class="wp-block-paragraph">By introducing platform properties, Google acknowledges that social media and video are essential search surfaces. Brands previously had no native way to see if their TikToks or X posts were surfacing in Google Discover or traditional search.</p>
+
+
+
+<p class="wp-block-paragraph">This update provides transparency. It encourages creators to optimize their social content for search intent rather than just designing posts for algorithm-driven social feeds.</p>
+
+
+
+<h2 class="wp-block-heading">Key Features</h2>
+
+
+
+<p class="wp-block-paragraph">The new platform properties function similarly to traditional domain properties but are optimized for creator needs. Once connected, users gain access to three primary reporting sections:</p>
+
+
+
+<ul class="wp-block-list">
+<li>The Performance Report: The core dashboard displaying clicks, impressions, and exact search queries driving traffic to your social posts.</li>
+
+
+
+<li>The Insights Report: A visual, high-level overview showing traffic trends over the last 28 days and highlighting how people discover your account.</li>
+
+
+
+<li>The Achievements Section: Gamified milestones celebrating traffic growth and visibility spikes in Search and Discover.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">You can also utilize filtering tools to isolate specific types of content, such as comparing YouTube Shorts data against traditional long-form YouTube videos.</p>
+
+
+
+<h2 class="wp-block-heading">Available Metrics</h2>
+
+
+
+<p class="wp-block-paragraph">The data provided within the social media report mirrors the metrics SEO professionals have relied on for years. Understanding these data points is critical for refining your cross-channel strategy.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td>Metric</td><td>Definition</td><td>Practical Use Case</td></tr><tr><td>Total Clicks</td><td>The number of times users clicked your social post from Google Search.</td><td>Measure actual traffic generated by organic search.</td></tr><tr><td>Total Impressions</td><td>How often your social post or video appeared in Google Search results.</td><td>Gauge overall search visibility and topical reach.</td></tr><tr><td>Average CTR</td><td>The percentage of impressions that resulted in a click.</td><td>Test the effectiveness of your video thumbnails and captions.</td></tr><tr><td>Average Position</td><td>The average ranking of your social post in search results.</td><td>Track how well your content competes against traditional web pages.</td></tr><tr><td>Top Queries</td><td>The exact keywords users typed into Google to find your content.</td><td>Identify new keyword opportunities for future social posts.</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">How to Access the Report</h2>
+
+
+
+<p class="wp-block-paragraph">Setting up a platform property is straightforward and requires no technical web development knowledge. If you have already claimed your search profile, your verified accounts may be added automatically.</p>
+
+
+
+<p class="wp-block-paragraph">1. Open Google Search Console and sign in to your Google account.</p>
+
+
+
+<p class="wp-block-paragraph">2. Click the property selector dropdown menu in the top left corner.</p>
+
+
+
+<p class="wp-block-paragraph">3. Select &#8216;Add property&#8217; and choose &#8216;Platform property&#8217; from the menu.</p>
+
+
+
+<p class="wp-block-paragraph">4. Select the specific social platform you want to track (Instagram, TikTok, X, or YouTube).</p>
+
+
+
+<p class="wp-block-paragraph">5. Follow the OAuth prompts to connect and verify your social account.</p>
+
+
+
+<p class="wp-block-paragraph">Note that it can take up to 48 hours for data to populate after initial verification. Because this is a gradual rollout, the feature may take a few weeks to appear in all accounts globally.</p>
+
+
+
+<h2 class="wp-block-heading">Benefits for Different Audiences</h2>
+
+
+
+<h3 class="wp-block-heading">Benefits for Website Owners</h3>
+
+
+
+<p class="wp-block-paragraph">Website owners can now see the complete picture of their brand&#8217;s search presence. You can finally measure whether your Instagram Reels are cannibalizing traffic from your blog posts or complementing them. It allows you to identify which topics perform better as a written article versus a short-form video.</p>
+
+
+
+<h3 class="wp-block-heading">Benefits for SEO Professionals</h3>
+
+
+
+<p class="wp-block-paragraph">For SEOs, this expands your optimization footprint. You are no longer restricted to optimizing HTML pages. You can now perform search query analysis on TikToks and X threads, proving the ROI of social SEO to stakeholders. You can extract search terms from the social media report and feed them into your traditional keyword research workflows.</p>
+
+
+
+<h3 class="wp-block-heading">Benefits for Digital Marketers</h3>
+
+
+
+<p class="wp-block-paragraph">Social media managers no longer have to rely solely on fleeting, algorithmic feed visibility. By analyzing the 24-hour search filter, you can spot when a video starts trending on Google Search and immediately cross-promote it across other channels. This shifts social media strategy from short-term engagement farming to creating evergreen assets that generate consistent, passive search traffic.</p>
+
+
+
+<h2 class="wp-block-heading">Real-World Use Cases</h2>
+
+
+
+<p class="wp-block-paragraph">How does this look in practice? Let&#8217;s say you manage a cooking brand. You notice in the Search Console Insights report that a TikTok video about &#8216;sourdough starter troubleshooting&#8217; is generating massive impressions from Google Discover.</p>
+
+
+
+<p class="wp-block-paragraph">Using this data, you can isolate the specific queries driving that traffic. You find that users are searching for &#8216;why is my sourdough starter watery.&#8217;</p>
+
+
+
+<p class="wp-block-paragraph">Instead of guessing what to post next, you create a dedicated YouTube video and an Instagram Carousel specifically addressing that exact keyword, capturing the search intent across multiple platforms.</p>
+
+
+
+<h2 class="wp-block-heading">Comparison with Previous Search Console Reports</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td>Feature</td><td>Domain Properties (Websites)</td><td>Platform Properties (Social Media)</td></tr><tr><td>Verification Method</td><td>DNS record, HTML file, or tag.</td><td>Direct account connection (OAuth).</td></tr><tr><td>Index Coverage Errors</td><td>Detailed reports on crawl and index issues.</td><td>Not available; Google handles social platform indexing.</td></tr><tr><td>Core Web Vitals</td><td>Full reporting on page speed and usability.</td><td>Not applicable to social media platforms.</td></tr><tr><td>Supported Surfaces</td><td>Web, Image, Video, News, Discover.</td><td>Web, Discover, News (Social posts &amp; videos).</td></tr><tr><td>Content Optimization</td><td>Edit title tags, meta descriptions, schema.</td><td>Optimize captions, hashtags, and in-video text.</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">Best Practices</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Treat Social Content Like Web Content: Use your target keywords naturally in your Instagram captions, TikTok descriptions, and YouTube titles.</li>
+
+
+
+<li>Monitor the 24-Hour View: Use the hourly time granularity filter to spot immediate traffic spikes for newly published social posts.</li>
+
+
+
+<li>Export and Combine Data: Download the query data from your platform properties and cross-reference it with your website&#8217;s performance data to spot content gaps.</li>
+
+
+
+<li>Use Comparison Filters: Compare the performance of your YouTube Shorts (/shorts/) against standard videos (/watch) to determine what format Google prefers for your niche.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Common Mistakes to Avoid</h2>
+
+
+
+<p class="wp-block-paragraph">Avoid the temptation to stuff hashtags just because your content is now indexed in search. Google&#8217;s algorithms are sophisticated enough to understand natural language and video entities. Keyword stuffing in TikTok captions will look spammy to both users and search engines.</p>
+
+
+
+<p class="wp-block-paragraph">Furthermore, do not ignore geographical data. If your Insights report shows that your X content is surprisingly popular in a specific country, tailor future posts to that timezone and cultural context.</p>
+
+
+
+<p class="wp-block-paragraph">Lastly, do not panic over lower click-through rates (CTR) on social posts compared to your website. Social content often appears in rich SERP features where users might consume the information directly on the results page without clicking through.</p>
+
+
+
+<h2 class="wp-block-heading">Expert Analysis</h2>
+
+
+
+<p class="wp-block-paragraph">This update signals a massive paradigm shift: the blurring of lines between &#8216;search engines&#8217; and &#8216;social networks.&#8217; Google knows that younger demographics increasingly use platforms like TikTok as primary search engines.</p>
+
+
+
+<p class="wp-block-paragraph">By bringing social data into Search Console, Google is incentivizing creators to build content that satisfies traditional search intent. Google gets better, more relevant video content to serve its users, and creators get access to a massive, previously untracked traffic source.</p>
+
+
+
+<p class="wp-block-paragraph">SEO is no longer just about optimizing your owned domain. Entity-based SEO now dictates that your brand must dominate the search results across every medium text, video, and social.</p>
+
+
+
+<h2 class="wp-block-heading">Future Implications for SEO</h2>
+
+
+
+<p class="wp-block-paragraph">Expect Google to expand platform properties to include LinkedIn, Pinterest, and Reddit in the future. As Google continues to surface &#8216;Perspectives&#8217; and forum discussions in search results, tracking organic visibility across all third-party platforms will become a standard SEO requirement.</p>
+
+
+
+<p class="wp-block-paragraph">Agencies will likely begin offering &#8216;Holistic Search Audits,&#8217; analyzing a brand&#8217;s footprint not just on their .com, but across their entire social ecosystem.</p>
+
+
+
+<h2 class="wp-block-heading">Frequently Asked Questions</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>What are Google Search Console platform properties?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Platform properties are a new type of Google Search Console account that allows you to track the performance of your social media content (like TikTok, Instagram, X, and YouTube) in Google Search and Discover without needing a website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Do I need a website to use the Search Console social media report?</strong></p>
+
+
+
+<p class="wp-block-paragraph">No. For the first time, creators without a personal domain name can verify a platform property and access Google search data.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Which social media platforms are currently supported?</strong></p>
+
+
+
+<p class="wp-block-paragraph">As of July 2026, the supported platforms are Instagram, TikTok, X (formerly Twitter), and YouTube.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>How long does it take for data to appear after verifying an account?</strong></p>
+
+
+
+<p class="wp-block-paragraph">It typically takes up to 48 hours for data to begin populating in your performance and insights reports after you connect your social profile.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Can I see exact search queries for my TikTok videos?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Yes. The performance report displays the exact keywords and search terms users typed into Google before clicking on your TikTok videos or Instagram posts.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Does this report track traffic from inside the social media apps?</strong></p>
+
+
+
+<p class="wp-block-paragraph">No. Search Console only tracks impressions and clicks generated from Google Search, Google Discover, and Google News. It does not track native in-app searches.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>How are clicks counted for video content?</strong></p>
+
+
+
+<p class="wp-block-paragraph">If a social post is indexed in search results, it counts as an impression. A click is registered when a user clicks the link to view the post. This also applies to videos appearing in Google Discover.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Is this feature available to everyone?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Google is rolling out platform properties gradually. If you do not see the option immediately in your Search Console property dropdown, it should be available in the coming weeks.</p>
+
+
+
+<h2 class="wp-block-heading">Key Takeaways</h2>
+
+
+
+<ul class="wp-block-list">
+<li>No Domain Required: You can track search performance for social profiles without owning a website.</li>
+
+
+
+<li>Four Major Platforms: Currently tracks TikTok, Instagram, X, and YouTube.</li>
+
+
+
+<li>Search Intent Matters: Treat your social media captions and videos like rankable web content.</li>
+
+
+
+<li>Deep Analytics: Access total clicks, impressions, CTR, average position, and exact user queries.</li>
+
+
+
+<li>Cross-Channel Strategy: Use the insights to identify trending topics on Google and cross-promote them across your social channels.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Conclusion</h2>
+
+
+
+<p class="wp-block-paragraph">The introduction of the Google Search Console social media report fundamentally changes how digital marketers and SEO professionals operate. By providing visibility into how social content performs in search, Google has finally merged social media marketing with traditional SEO. Brands that adapt quickly by treating their social posts as evergreen, rankable assets will secure a massive competitive advantage in Google Discover and standard search results.</p>
+
+
+
+<p class="wp-block-paragraph">Integrating platform properties is just the first step; executing a strategy that capitalizes on this data is where true growth happens. Reach out to <a href="https://www.theimpulsedigital.com/" target="_blank" rel="noreferrer noopener">Impulse Digital</a> to see how comprehensive digital marketing can transform your cross-channel visibility today.</p>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[]"}}],["$","main",null,{"className":"blog-post-page","children":[["$","div",null,{"className":"blog-post-featured-wrap","children":["$","img",null,{"src":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2026/07/instagram-logo-made-of-novelty-items-on-yellow-2026-03-13-01-50-42-utc-1.jpg","alt":"Google Search Console Social Media Report: The Complete 2026 Guide","className":"blog-post-featured-img","width":"1200","height":"630"}]}],["$","div",null,{"className":"blog-post-header","children":["$","div",null,{"className":"blog-post-header-inner","children":[["$","$Lf",null,{"href":"/blog/","className":"blog-back-link","children":[["$","svg",null,{"width":"16","height":"16","viewBox":"0 0 16 16","fill":"none","children":["$","path",null,{"d":"M13 8H3M3 8L7 4M3 8L7 12","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}],"All Articles"]}],["$","h1",null,{"className":"blog-post-title","dangerouslySetInnerHTML":{"__html":"Google Search Console Social Media Report: The Complete 2026 Guide"}}],["$","div",null,{"className":"blog-post-meta","children":[["$","time",null,{"dateTime":"2026-07-30T07:48:16","children":"30 July 2026"}],["$","span",null,{"className":"blog-post-meta-dot","children":"·"}],["$","span",null,{"children":"Impulse Digital"}]]}]]}]}],["$","div",null,{"className":"blog-post-content-wrap","children":["$","div",null,{"className":"blog-post-content-inner","children":["$","article",null,{"className":"wp-content","dangerouslySetInnerHTML":{"__html":"$10"}}]}]}],"$L11"]}]],null,"$L12"]}],"p":"$@13","v":null,"s":"$8"}}]]
 9:[["children",{"s":{"n":"slug","t":"d","k":"google-search-console-social-media-report-the-complete-2026-guide","s":["sitemap-index"]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
 2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,[["$","link",null,{"rel":"stylesheet","href":"/css/blog.css?v=1"}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"}]]
 1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Best Digital Marketing Agency in Mumbai | Impulse Digital"}],["$","meta","1",{"name":"description","content":"Impulse Digital is a top digital marketing agency in Mumbai that helps businesses expand their reach in the digital space with strategy, performance marketing, SEO, social media, content, and creative solutions."}],["$","meta","2",{"name":"keywords","content":"digital marketing agency in mumbai,digital marketing company,impulse digital"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","5",{"property":"og:title","content":"Best Digital Marketing Agency in Mumbai | Impulse Digital"}],["$","meta","6",{"property":"og:description","content":"Impulse Digital is a top digital marketing agency in Mumbai helping brands with SEO, social media, performance marketing, content, website development, branding, Agentic AI, and AI video production."}],["$","meta","7",{"property":"og:url","content":"https://www.theimpulsedigital.com/"}],["$","meta","8",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","9",{"property":"og:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:site","content":"@impulsedigi"}],["$","meta","13",{"name":"twitter:title","content":"Best Digital Marketing Agency in Mumbai | Impulse Digital"}],["$","meta","14",{"name":"twitter:description","content":"Impulse Digital is a top digital marketing agency in Mumbai helping brands with SEO, social media, performance marketing, content, website development, branding, Agentic AI, and AI video production."}],["$","meta","15",{"name":"twitter:image","content":"https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg"}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"CwJ2fJdnSfFz4mG1pup1Y"}
-d:E{"digest":"NEXT_HTTP_ERROR_FALLBACK;404"}
-10:null
-17:true
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Google Search Console Social Media Report: The Complete 2026 Guide"}],["$","meta","1",{"name":"description","content":"Learn how to use Google Search Console's new social media report (platform properties) to track TikTok, Instagram, X, and YouTube search performance."}],["$","meta","2",{"name":"keywords","content":"digital marketing agency in mumbai,digital marketing company,impulse digital"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://www.theimpulsedigital.com/blog/google-search-console-social-media-report-the-complete-2026-guide/"}],["$","meta","5",{"name":"google-site-verification","content":"L2DP6cEE1zUFFR1Sf-AMVqeFURObeTfpBRPnTOGZ6xw"}],["$","meta","6",{"property":"og:title","content":"Google Search Console Social Media Report: The Complete 2026 Guide"}],["$","meta","7",{"property":"og:description","content":"Learn how to use Google Search Console's new social media report (platform properties) to track TikTok, Instagram, X, and YouTube search performance."}],["$","meta","8",{"property":"og:url","content":"https://www.theimpulsedigital.com/blog/google-search-console-social-media-report-the-complete-2026-guide/"}],["$","meta","9",{"property":"og:site_name","content":"Impulse Digital"}],["$","meta","10",{"property":"og:image","content":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2026/07/instagram-logo-made-of-novelty-items-on-yellow-2026-03-13-01-50-42-utc-1.jpg"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"property":"article:published_time","content":"2026-07-30T07:48:16"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Google Search Console Social Media Report: The Complete 2026 Guide"}],["$","meta","15",{"name":"twitter:description","content":"Learn how to use Google Search Console's new social media report (platform properties) to track TikTok, Instagram, X, and YouTube search performance."}],["$","meta","16",{"name":"twitter:image","content":"https://impulsedigital.co.in/ID-web-blog/wp-content/uploads/2026/07/instagram-logo-made-of-novelty-items-on-yellow-2026-03-13-01-50-42-utc-1.jpg"}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$8"}},"u":"$@1a","b":"0c_0rdeuPUlYcrXahp2Tq"}
+1b:I[97367,["$4"],"OutletBoundary"]
+11:["$","div",null,{"className":"blog-post-back-cta","children":["$","div",null,{"className":"blog-post-content-inner","children":["$","$Lf",null,{"href":"/blog/","className":"blog-back-btn","children":"← Back to All Articles"}]}]}]
+12:["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]
+1a:true
 8:300
+1c:null
 8:C
 a:"$undefined"
 7:"$undefined"
-16:"$undefined"
-11:"$undefined"
+19:"$undefined"
+13:"$undefined"

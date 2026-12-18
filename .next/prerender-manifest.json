@@ -17,8 +17,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/",
       "dataRoute": "/index.rsc",
       "allowHeader": [
@@ -103,8 +102,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/about-us",
       "dataRoute": "/about-us.rsc",
       "allowHeader": [
@@ -132,8 +130,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae",
       "dataRoute": "/ae.rsc",
       "allowHeader": [
@@ -161,8 +158,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/about-us",
       "dataRoute": "/ae/about-us.rsc",
       "allowHeader": [
@@ -190,8 +186,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ai-marketing-systems",
       "dataRoute": "/ae/ai-marketing-systems.rsc",
       "allowHeader": [
@@ -219,8 +214,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ai-marketing-systems/agentic-ai",
       "dataRoute": "/ae/ai-marketing-systems/agentic-ai.rsc",
       "allowHeader": [
@@ -248,8 +242,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ai-marketing-systems/ai-video-production",
       "dataRoute": "/ae/ai-marketing-systems/ai-video-production.rsc",
       "allowHeader": [
@@ -277,8 +270,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ai-marketing-systems/archer-ai",
       "dataRoute": "/ae/ai-marketing-systems/archer-ai.rsc",
       "allowHeader": [
@@ -306,8 +298,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ai-marketing-systems/generative-search-optimisation",
       "dataRoute": "/ae/ai-marketing-systems/generative-search-optimisation.rsc",
       "allowHeader": [
@@ -381,7 +372,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20398,
+      "htmlSize": 69134,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -787,7 +778,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20511,
+      "htmlSize": 59044,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1077,7 +1068,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 52176,
+      "htmlSize": 20254,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1889,7 +1880,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20572,
+      "htmlSize": 58441,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2324,7 +2315,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 52910,
+      "htmlSize": 20246,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2858,8 +2849,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure",
       "dataRoute": "/ae/brand-infrastructure.rsc",
       "allowHeader": [
@@ -2887,8 +2877,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/branding",
       "dataRoute": "/ae/brand-infrastructure/branding.rsc",
       "allowHeader": [
@@ -2916,8 +2905,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/employer-branding",
       "dataRoute": "/ae/brand-infrastructure/employer-branding.rsc",
       "allowHeader": [
@@ -2945,8 +2933,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation.rsc",
       "allowHeader": [
@@ -2974,8 +2961,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/abu-dhabi.rsc",
       "allowHeader": [
@@ -3003,8 +2989,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/ajman",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/ajman.rsc",
       "allowHeader": [
@@ -3032,8 +3017,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/al-ain",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/al-ain.rsc",
       "allowHeader": [
@@ -3061,8 +3045,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/b2b-seo",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/b2b-seo.rsc",
       "allowHeader": [
@@ -3090,8 +3073,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/business-bay",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/business-bay.rsc",
       "allowHeader": [
@@ -3119,8 +3101,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/deira",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/deira.rsc",
       "allowHeader": [
@@ -3148,8 +3129,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/dubai",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/dubai.rsc",
       "allowHeader": [
@@ -3177,8 +3157,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/ecommerce-seo",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/ecommerce-seo.rsc",
       "allowHeader": [
@@ -3206,8 +3185,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/enterprise-seo",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/enterprise-seo.rsc",
       "allowHeader": [
@@ -3235,8 +3213,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/fujairah",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/fujairah.rsc",
       "allowHeader": [
@@ -3264,8 +3241,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/local-seo",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/local-seo.rsc",
       "allowHeader": [
@@ -3293,8 +3269,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/ras-al-khaimah.rsc",
       "allowHeader": [
@@ -3322,8 +3297,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/sharjah",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/sharjah.rsc",
       "allowHeader": [
@@ -3351,8 +3325,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/search-engine-optimisation/uae",
       "dataRoute": "/ae/brand-infrastructure/search-engine-optimisation/uae.rsc",
       "allowHeader": [
@@ -3380,8 +3353,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/social-media-marketing",
       "dataRoute": "/ae/brand-infrastructure/social-media-marketing.rsc",
       "allowHeader": [
@@ -3409,8 +3381,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/video-production",
       "dataRoute": "/ae/brand-infrastructure/video-production.rsc",
       "allowHeader": [
@@ -3438,8 +3409,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/brand-infrastructure/website-development",
       "dataRoute": "/ae/brand-infrastructure/website-development.rsc",
       "allowHeader": [
@@ -3467,8 +3437,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/careers",
       "dataRoute": "/ae/careers.rsc",
       "allowHeader": [
@@ -3496,8 +3465,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies",
       "dataRoute": "/ae/case-studies.rsc",
       "allowHeader": [
@@ -3525,8 +3493,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/abg-brut-india",
       "dataRoute": "/ae/case-studies/abg-brut-india.rsc",
       "allowHeader": [
@@ -3554,8 +3521,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/abg-kbc",
       "dataRoute": "/ae/case-studies/abg-kbc.rsc",
       "allowHeader": [
@@ -3583,8 +3549,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/amazon-india-evp-strategy",
       "dataRoute": "/ae/case-studies/amazon-india-evp-strategy.rsc",
       "allowHeader": [
@@ -3612,8 +3577,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/amazon-talent-communication-engine",
       "dataRoute": "/ae/case-studies/amazon-talent-communication-engine.rsc",
       "allowHeader": [
@@ -3641,8 +3605,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/amazon-unplugged",
       "dataRoute": "/ae/case-studies/amazon-unplugged.rsc",
       "allowHeader": [
@@ -3670,8 +3633,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/automag-bajaj-auto",
       "dataRoute": "/ae/case-studies/automag-bajaj-auto.rsc",
       "allowHeader": [
@@ -3699,8 +3661,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/automag-india",
       "dataRoute": "/ae/case-studies/automag-india.rsc",
       "allowHeader": [
@@ -3728,8 +3689,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/chings-foodfarmer",
       "dataRoute": "/ae/case-studies/chings-foodfarmer.rsc",
       "allowHeader": [
@@ -3757,8 +3717,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/chings-kurkure",
       "dataRoute": "/ae/case-studies/chings-kurkure.rsc",
       "allowHeader": [
@@ -3786,8 +3745,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/dmart",
       "dataRoute": "/ae/case-studies/dmart.rsc",
       "allowHeader": [
@@ -3815,8 +3773,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/electromech",
       "dataRoute": "/ae/case-studies/electromech.rsc",
       "allowHeader": [
@@ -3844,8 +3801,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/fours-for-good",
       "dataRoute": "/ae/case-studies/fours-for-good.rsc",
       "allowHeader": [
@@ -3873,8 +3829,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/hul",
       "dataRoute": "/ae/case-studies/hul.rsc",
       "allowHeader": [
@@ -3902,8 +3857,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/lg-hing",
       "dataRoute": "/ae/case-studies/lg-hing.rsc",
       "allowHeader": [
@@ -3931,8 +3885,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/mastercard",
       "dataRoute": "/ae/case-studies/mastercard.rsc",
       "allowHeader": [
@@ -3960,8 +3913,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/qure-ai",
       "dataRoute": "/ae/case-studies/qure-ai.rsc",
       "allowHeader": [
@@ -3989,8 +3941,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/shaking-things-up",
       "dataRoute": "/ae/case-studies/shaking-things-up.rsc",
       "allowHeader": [
@@ -4018,8 +3969,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/tata-soulfull",
       "dataRoute": "/ae/case-studies/tata-soulfull.rsc",
       "allowHeader": [
@@ -4047,8 +3997,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/tcpl",
       "dataRoute": "/ae/case-studies/tcpl.rsc",
       "allowHeader": [
@@ -4076,8 +4025,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/case-studies/uppercase",
       "dataRoute": "/ae/case-studies/uppercase.rsc",
       "allowHeader": [
@@ -4105,8 +4053,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/contact-us",
       "dataRoute": "/ae/contact-us.rsc",
       "allowHeader": [
@@ -4134,8 +4081,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/digital-marketing-agency-in-abu-dhabi",
       "dataRoute": "/ae/digital-marketing-agency-in-abu-dhabi.rsc",
       "allowHeader": [
@@ -4163,8 +4109,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/digital-marketing-agency-in-ajman",
       "dataRoute": "/ae/digital-marketing-agency-in-ajman.rsc",
       "allowHeader": [
@@ -4192,8 +4137,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/digital-marketing-agency-in-dubai",
       "dataRoute": "/ae/digital-marketing-agency-in-dubai.rsc",
       "allowHeader": [
@@ -4221,8 +4165,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/digital-marketing-agency-in-sharjah",
       "dataRoute": "/ae/digital-marketing-agency-in-sharjah.rsc",
       "allowHeader": [
@@ -4250,8 +4193,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/growth-intelligence",
       "dataRoute": "/ae/growth-intelligence.rsc",
       "allowHeader": [
@@ -4279,8 +4221,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/growth-intelligence/campaign-intelligence",
       "dataRoute": "/ae/growth-intelligence/campaign-intelligence.rsc",
       "allowHeader": [
@@ -4308,8 +4249,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/growth-intelligence/customer-intelligence",
       "dataRoute": "/ae/growth-intelligence/customer-intelligence.rsc",
       "allowHeader": [
@@ -4337,8 +4277,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/growth-intelligence/market-intelligence",
       "dataRoute": "/ae/growth-intelligence/market-intelligence.rsc",
       "allowHeader": [
@@ -4366,8 +4305,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/growth-intelligence/social-intelligence",
       "dataRoute": "/ae/growth-intelligence/social-intelligence.rsc",
       "allowHeader": [
@@ -4395,8 +4333,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt",
       "dataRoute": "/ae/ppt.rsc",
       "allowHeader": [
@@ -4424,8 +4361,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt/[category]",
       "dataRoute": "/ae/ppt/content-marketing.rsc",
       "allowHeader": [
@@ -4453,8 +4389,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt/[category]",
       "dataRoute": "/ae/ppt/employer-branding.rsc",
       "allowHeader": [
@@ -4482,8 +4417,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt/[category]",
       "dataRoute": "/ae/ppt/google-ads-sem.rsc",
       "allowHeader": [
@@ -4511,8 +4445,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt/[category]",
       "dataRoute": "/ae/ppt/social-media.rsc",
       "allowHeader": [
@@ -4540,8 +4473,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/ppt/[category]",
       "dataRoute": "/ae/ppt/website-design-development.rsc",
       "allowHeader": [
@@ -4569,8 +4501,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/privacy-policy",
       "dataRoute": "/ae/privacy-policy.rsc",
       "allowHeader": [
@@ -4598,8 +4529,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/services",
       "dataRoute": "/ae/services.rsc",
       "allowHeader": [
@@ -4627,8 +4557,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/terms-and-conditions",
       "dataRoute": "/ae/terms-and-conditions.rsc",
       "allowHeader": [
@@ -4656,8 +4585,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/test-chatbot",
       "dataRoute": "/ae/test-chatbot.rsc",
       "allowHeader": [
@@ -4685,8 +4613,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ae/thank-you",
       "dataRoute": "/ae/thank-you.rsc",
       "allowHeader": [
@@ -4714,8 +4641,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ai-marketing-systems",
       "dataRoute": "/ai-marketing-systems.rsc",
       "allowHeader": [
@@ -4743,8 +4669,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ai-marketing-systems/agentic-ai",
       "dataRoute": "/ai-marketing-systems/agentic-ai.rsc",
       "allowHeader": [
@@ -4772,8 +4697,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ai-marketing-systems/ai-video-production",
       "dataRoute": "/ai-marketing-systems/ai-video-production.rsc",
       "allowHeader": [
@@ -4801,8 +4725,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ai-marketing-systems/archer-ai",
       "dataRoute": "/ai-marketing-systems/archer-ai.rsc",
       "allowHeader": [
@@ -4830,8 +4753,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ai-marketing-systems/generative-search-optimisation",
       "dataRoute": "/ai-marketing-systems/generative-search-optimisation.rsc",
       "allowHeader": [
@@ -4847,7 +4769,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 72154,
+      "htmlSize": 39037,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4876,7 +4798,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18711,
+      "htmlSize": 75640,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4963,7 +4885,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18844,
+      "htmlSize": 59553,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4992,7 +4914,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18817,
+      "htmlSize": 73990,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5021,7 +4943,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18856,
+      "htmlSize": 74367,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5050,7 +4972,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18851,
+      "htmlSize": 61806,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5137,7 +5059,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18906,
+      "htmlSize": 64968,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5195,7 +5117,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18996,
+      "htmlSize": 61933,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5253,7 +5175,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18760,
+      "htmlSize": 18655,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5340,7 +5262,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18937,
+      "htmlSize": 18679,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5398,7 +5320,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18980,
+      "htmlSize": 63750,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5427,7 +5349,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18643,
+      "htmlSize": 74191,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5456,7 +5378,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18715,
+      "htmlSize": 75722,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5485,7 +5407,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19084,
+      "htmlSize": 18693,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5514,7 +5436,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18962,
+      "htmlSize": 62920,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5543,7 +5465,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18980,
+      "htmlSize": 18685,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5775,7 +5697,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18655,
+      "htmlSize": 61805,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5804,7 +5726,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18639,
+      "htmlSize": 61590,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5833,7 +5755,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18643,
+      "htmlSize": 61751,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5920,7 +5842,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18899,
+      "htmlSize": 61395,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5978,7 +5900,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18813,
+      "htmlSize": 18675,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6007,7 +5929,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18719,
+      "htmlSize": 80272,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6036,7 +5958,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18651,
+      "htmlSize": 62187,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6065,7 +5987,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18980,
+      "htmlSize": 18667,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6239,7 +6161,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 55649,
+      "htmlSize": 18691,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6268,7 +6190,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18691,
+      "htmlSize": 75689,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6500,7 +6422,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18994,
+      "htmlSize": 60918,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6529,7 +6451,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74261,
+      "htmlSize": 18735,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6616,7 +6538,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18907,
+      "htmlSize": 18665,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6674,7 +6596,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18931,
+      "htmlSize": 61270,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6732,7 +6654,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18874,
+      "htmlSize": 60910,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6761,7 +6683,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18896,
+      "htmlSize": 58579,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6877,7 +6799,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18663,
+      "htmlSize": 67414,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6906,7 +6828,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18859,
+      "htmlSize": 61657,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6935,7 +6857,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18913,
+      "htmlSize": 18681,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6993,7 +6915,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18909,
+      "htmlSize": 57915,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7051,7 +6973,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18739,
+      "htmlSize": 18661,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7109,7 +7031,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18874,
+      "htmlSize": 18707,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7341,7 +7263,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18643,
+      "htmlSize": 63365,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7370,7 +7292,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19064,
+      "htmlSize": 18747,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7399,7 +7321,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18738,
+      "htmlSize": 53370,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7660,7 +7582,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18861,
+      "htmlSize": 18719,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7788,8 +7710,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure",
       "dataRoute": "/brand-infrastructure.rsc",
       "allowHeader": [
@@ -7817,8 +7738,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/branding",
       "dataRoute": "/brand-infrastructure/branding.rsc",
       "allowHeader": [
@@ -7846,8 +7766,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/employer-branding",
       "dataRoute": "/brand-infrastructure/employer-branding.rsc",
       "allowHeader": [
@@ -7875,8 +7794,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation.rsc",
       "allowHeader": [
@@ -7904,8 +7822,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/airoli",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/airoli.rsc",
       "allowHeader": [
@@ -7933,8 +7850,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/andheri",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/andheri.rsc",
       "allowHeader": [
@@ -7962,8 +7878,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/b2b-seo",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/b2b-seo.rsc",
       "allowHeader": [
@@ -7991,8 +7906,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/bandra",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/bandra.rsc",
       "allowHeader": [
@@ -8020,8 +7934,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/borivali",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/borivali.rsc",
       "allowHeader": [
@@ -8049,8 +7962,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/dadar",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/dadar.rsc",
       "allowHeader": [
@@ -8078,8 +7990,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/ecommerce-seo",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/ecommerce-seo.rsc",
       "allowHeader": [
@@ -8107,8 +8018,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/enterprise-seo",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/enterprise-seo.rsc",
       "allowHeader": [
@@ -8136,8 +8046,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/ghansoli",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/ghansoli.rsc",
       "allowHeader": [
@@ -8165,8 +8074,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/ghatkopar",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/ghatkopar.rsc",
       "allowHeader": [
@@ -8194,8 +8102,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/goregaon",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/goregaon.rsc",
       "allowHeader": [
@@ -8223,8 +8130,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/jogeshwari",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/jogeshwari.rsc",
       "allowHeader": [
@@ -8252,8 +8158,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/kandivali",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/kandivali.rsc",
       "allowHeader": [
@@ -8281,8 +8186,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/kharghar",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/kharghar.rsc",
       "allowHeader": [
@@ -8310,8 +8214,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/koparkhairane",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/koparkhairane.rsc",
       "allowHeader": [
@@ -8339,8 +8242,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/local-seo",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/local-seo.rsc",
       "allowHeader": [
@@ -8368,8 +8270,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/malad",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/malad.rsc",
       "allowHeader": [
@@ -8397,8 +8298,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/mansarovar",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/mansarovar.rsc",
       "allowHeader": [
@@ -8426,8 +8326,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/mira-road",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/mira-road.rsc",
       "allowHeader": [
@@ -8455,8 +8354,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/mulund",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/mulund.rsc",
       "allowHeader": [
@@ -8484,8 +8382,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/mumbai",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/mumbai.rsc",
       "allowHeader": [
@@ -8513,8 +8410,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/navi-mumbai",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/navi-mumbai.rsc",
       "allowHeader": [
@@ -8542,8 +8438,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/nerul",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/nerul.rsc",
       "allowHeader": [
@@ -8571,8 +8466,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/panvel",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/panvel.rsc",
       "allowHeader": [
@@ -8600,8 +8494,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/sanpada",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/sanpada.rsc",
       "allowHeader": [
@@ -8629,8 +8522,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/thane",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/thane.rsc",
       "allowHeader": [
@@ -8658,8 +8550,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/turbhe",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/turbhe.rsc",
       "allowHeader": [
@@ -8687,8 +8578,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/search-engine-optimisation/vashi",
       "dataRoute": "/brand-infrastructure/search-engine-optimisation/vashi.rsc",
       "allowHeader": [
@@ -8716,8 +8606,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing",
       "dataRoute": "/brand-infrastructure/social-media-marketing.rsc",
       "allowHeader": [
@@ -8745,8 +8634,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/andheri",
       "dataRoute": "/brand-infrastructure/social-media-marketing/andheri.rsc",
       "allowHeader": [
@@ -8774,8 +8662,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/malad",
       "dataRoute": "/brand-infrastructure/social-media-marketing/malad.rsc",
       "allowHeader": [
@@ -8803,8 +8690,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/mumbai",
       "dataRoute": "/brand-infrastructure/social-media-marketing/mumbai.rsc",
       "allowHeader": [
@@ -8832,8 +8718,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/navi-mumbai",
       "dataRoute": "/brand-infrastructure/social-media-marketing/navi-mumbai.rsc",
       "allowHeader": [
@@ -8861,8 +8746,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/thane",
       "dataRoute": "/brand-infrastructure/social-media-marketing/thane.rsc",
       "allowHeader": [
@@ -8890,8 +8774,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/social-media-marketing/vashi",
       "dataRoute": "/brand-infrastructure/social-media-marketing/vashi.rsc",
       "allowHeader": [
@@ -8919,8 +8802,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/video-production",
       "dataRoute": "/brand-infrastructure/video-production.rsc",
       "allowHeader": [
@@ -8948,8 +8830,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/brand-infrastructure/website-development",
       "dataRoute": "/brand-infrastructure/website-development.rsc",
       "allowHeader": [
@@ -8977,8 +8858,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/careers",
       "dataRoute": "/careers.rsc",
       "allowHeader": [
@@ -9006,8 +8886,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies",
       "dataRoute": "/case-studies.rsc",
       "allowHeader": [
@@ -9035,8 +8914,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/abg-brut-india",
       "dataRoute": "/case-studies/abg-brut-india.rsc",
       "allowHeader": [
@@ -9064,8 +8942,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/abg-kbc",
       "dataRoute": "/case-studies/abg-kbc.rsc",
       "allowHeader": [
@@ -9093,8 +8970,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/amazon-india-evp-strategy",
       "dataRoute": "/case-studies/amazon-india-evp-strategy.rsc",
       "allowHeader": [
@@ -9122,8 +8998,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/amazon-talent-communication-engine",
       "dataRoute": "/case-studies/amazon-talent-communication-engine.rsc",
       "allowHeader": [
@@ -9151,8 +9026,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/amazon-unplugged",
       "dataRoute": "/case-studies/amazon-unplugged.rsc",
       "allowHeader": [
@@ -9180,8 +9054,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/automag-bajaj-auto",
       "dataRoute": "/case-studies/automag-bajaj-auto.rsc",
       "allowHeader": [
@@ -9209,8 +9082,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/automag-india",
       "dataRoute": "/case-studies/automag-india.rsc",
       "allowHeader": [
@@ -9238,8 +9110,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/chings-foodfarmer",
       "dataRoute": "/case-studies/chings-foodfarmer.rsc",
       "allowHeader": [
@@ -9267,8 +9138,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/chings-kurkure",
       "dataRoute": "/case-studies/chings-kurkure.rsc",
       "allowHeader": [
@@ -9296,8 +9166,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/dmart",
       "dataRoute": "/case-studies/dmart.rsc",
       "allowHeader": [
@@ -9325,8 +9194,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/electromech",
       "dataRoute": "/case-studies/electromech.rsc",
       "allowHeader": [
@@ -9354,8 +9222,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/fours-for-good",
       "dataRoute": "/case-studies/fours-for-good.rsc",
       "allowHeader": [
@@ -9383,8 +9250,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/hul",
       "dataRoute": "/case-studies/hul.rsc",
       "allowHeader": [
@@ -9412,8 +9278,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/lg-hing",
       "dataRoute": "/case-studies/lg-hing.rsc",
       "allowHeader": [
@@ -9441,8 +9306,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/mastercard",
       "dataRoute": "/case-studies/mastercard.rsc",
       "allowHeader": [
@@ -9470,8 +9334,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/qure-ai",
       "dataRoute": "/case-studies/qure-ai.rsc",
       "allowHeader": [
@@ -9499,8 +9362,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/shaking-things-up",
       "dataRoute": "/case-studies/shaking-things-up.rsc",
       "allowHeader": [
@@ -9528,8 +9390,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/tata-soulfull",
       "dataRoute": "/case-studies/tata-soulfull.rsc",
       "allowHeader": [
@@ -9557,8 +9418,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/tcpl",
       "dataRoute": "/case-studies/tcpl.rsc",
       "allowHeader": [
@@ -9586,8 +9446,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/case-studies/uppercase",
       "dataRoute": "/case-studies/uppercase.rsc",
       "allowHeader": [
@@ -9615,8 +9474,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/contact-us",
       "dataRoute": "/contact-us.rsc",
       "allowHeader": [
@@ -9644,8 +9502,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/digital-marketing-agency-in-india",
       "dataRoute": "/digital-marketing-agency-in-india.rsc",
       "allowHeader": [
@@ -9673,8 +9530,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/digital-marketing-agency-in-navi-mumbai",
       "dataRoute": "/digital-marketing-agency-in-navi-mumbai.rsc",
       "allowHeader": [
@@ -9702,8 +9558,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/digital-marketing-agency-in-pune",
       "dataRoute": "/digital-marketing-agency-in-pune.rsc",
       "allowHeader": [
@@ -9731,8 +9586,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/digital-marketing-agency-in-thane",
       "dataRoute": "/digital-marketing-agency-in-thane.rsc",
       "allowHeader": [
@@ -9760,8 +9614,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/growth-intelligence",
       "dataRoute": "/growth-intelligence.rsc",
       "allowHeader": [
@@ -9789,8 +9642,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/growth-intelligence/campaign-intelligence",
       "dataRoute": "/growth-intelligence/campaign-intelligence.rsc",
       "allowHeader": [
@@ -9818,8 +9670,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/growth-intelligence/customer-intelligence",
       "dataRoute": "/growth-intelligence/customer-intelligence.rsc",
       "allowHeader": [
@@ -9847,8 +9698,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/growth-intelligence/market-intelligence",
       "dataRoute": "/growth-intelligence/market-intelligence.rsc",
       "allowHeader": [
@@ -9876,8 +9726,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/growth-intelligence/social-intelligence",
       "dataRoute": "/growth-intelligence/social-intelligence.rsc",
       "allowHeader": [
@@ -9905,8 +9754,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt",
       "dataRoute": "/ppt.rsc",
       "allowHeader": [
@@ -9934,8 +9782,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt/[category]",
       "dataRoute": "/ppt/content-marketing.rsc",
       "allowHeader": [
@@ -9963,8 +9810,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt/[category]",
       "dataRoute": "/ppt/employer-branding.rsc",
       "allowHeader": [
@@ -9992,8 +9838,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt/[category]",
       "dataRoute": "/ppt/google-ads-sem.rsc",
       "allowHeader": [
@@ -10021,8 +9866,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt/[category]",
       "dataRoute": "/ppt/social-media.rsc",
       "allowHeader": [
@@ -10050,8 +9894,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/ppt/[category]",
       "dataRoute": "/ppt/website-design-development.rsc",
       "allowHeader": [
@@ -10079,8 +9922,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/privacy-policy",
       "dataRoute": "/privacy-policy.rsc",
       "allowHeader": [
@@ -10140,8 +9982,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/services",
       "dataRoute": "/services.rsc",
       "allowHeader": [
@@ -10201,8 +10042,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/terms-and-conditions",
       "dataRoute": "/terms-and-conditions.rsc",
       "allowHeader": [
@@ -10230,8 +10070,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/test-chatbot",
       "dataRoute": "/test-chatbot.rsc",
       "allowHeader": [
@@ -10259,8 +10098,7 @@
           "value": "multipart/form-data;.*"
         }
       ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
+      "initialRevalidateSeconds": false,
       "srcRoute": "/thank-you",
       "dataRoute": "/thank-you.rsc",
       "allowHeader": [
@@ -10401,8 +10239,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "8015736c85fef5538fd5975d3998ba3d",
-    "previewModeSigningKey": "415946c8cd4b46b9ac7098f9754e2dd10953720608a1dbbe47f0eb0950425c88",
-    "previewModeEncryptionKey": "fcb3005e31b027f77431d20599857bbfdf72bfe225403e5e3b53cbb19306b5eb"
+    "previewModeId": "752c29bba52c7036130bc201eb352c15",
+    "previewModeSigningKey": "00cc44c7cfd3f24a848ed62d993348af3be52652d4778a508900ed6aaa72fa6e",
+    "previewModeEncryptionKey": "3ec4028ffa0535ec540d4640736dc7326f51229e3abbdf786eacd3eac70b91ee"
   }
 }
