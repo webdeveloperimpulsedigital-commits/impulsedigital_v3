@@ -17,8 +17,8 @@ test('approved entity facts drive organization and founder schema', async () => 
 });
 
 test('India and UAE about pages publish the shared entity graph', async () => {
-  const india = await read('app/about-us/page.tsx');
-  const uae = await read('app/ae/about-us/page.tsx');
+  const india = await read('app/(in)/about-us/page.tsx');
+  const uae = await read('app/(ae)/ae/about-us/page.tsx');
 
   assert.match(india, /buildAboutGraph\(['"]in['"]\)/);
   assert.match(uae, /buildAboutGraph\(['"]ae['"]\)/);
