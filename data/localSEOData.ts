@@ -114,36 +114,6 @@ export const localSEOData = {
     ],
     "punchline": ["Not more map presence.", "More nearby customers taking action."]
   },
-  "guardrails": {
-    "title": "Not more map presence. More nearby customers taking action.",
-    "intro": "",
-    "rows": [
-      {
-        "title": "Local intent",
-        "desc": "What customers nearby are searching, comparing, and trying to do."
-      },
-      {
-        "title": "Profile clarity",
-        "desc": "How clearly your Google Business Profile explains your business, services, timings, location, and next steps."
-      },
-      {
-        "title": "Location signals",
-        "desc": "How consistently your business information appears across maps, listings, directories, and local pages."
-      },
-      {
-        "title": "Review trust",
-        "desc": "How ratings, review quality, recency, and responses shape confidence."
-      },
-      {
-        "title": "Local content",
-        "desc": "How pages answer the real questions customers ask before visiting, calling, or booking."
-      },
-      {
-        "title": "Conversion path",
-        "desc": "How easily people move from search to call, direction request, appointment, visit, or enquiry."
-      }
-    ]
-  },
   "process": {
     "title": "How Our Local SEO Agency Builds That Compounds",
     "steps": [
