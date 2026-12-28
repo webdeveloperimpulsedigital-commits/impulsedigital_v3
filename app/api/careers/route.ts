@@ -157,6 +157,8 @@ export async function POST(req: NextRequest) {
       port: smtpPort,
       secure: smtpSecure,
       requireTLS: !smtpSecure && smtpPort === 587,
+      disableFileAccess: true,
+      disableUrlAccess: true,
       auth: {
         user: smtpUser,
         pass: smtpPass,

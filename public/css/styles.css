@@ -13638,3 +13638,301 @@ body[data-impulse-route="/blog/"] {
   font-size: 0.82rem;
   line-height: 1.5;
 }
+
+/* ============================================================
+   SERVICE PAGE CASE STUDIES SHOWCASE (.svc-case-studies)
+   Matches Impulse Digital's dark obsidian + violet glass theme
+   ============================================================ */
+.svc-case-studies {
+  position: relative;
+  padding: clamp(5rem, 9vw, 8.5rem) 0;
+}
+
+.svc-cs-header {
+  width: 100%;
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
+.svc-cs-title {
+  margin: 0 !important;
+  max-width: none !important;
+  color: var(--white) !important;
+  font-size: clamp(2.15rem, 3.85vw, 4.5rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.025em !important;
+  white-space: nowrap;
+}
+
+.svc-cs-title.svc-cs-title--compact {
+  font-size: clamp(1.95rem, 3.25vw, 4.15rem) !important;
+}
+
+.svc-cs-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.svc-cs-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1.55rem;
+  border-radius: 999px;
+  border: 1px solid rgba(138, 92, 246, 0.42);
+  background: rgba(138, 92, 246, 0.1);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.svc-cs-all-link svg {
+  transition: transform 0.3s ease;
+}
+
+.svc-cs-all-link:hover,
+.svc-cs-all-link:focus-visible {
+  background: rgba(138, 92, 246, 0.22);
+  border-color: rgba(188, 178, 255, 0.72);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(84, 61, 152, 0.32);
+}
+
+.svc-cs-all-link:hover svg,
+.svc-cs-all-link:focus-visible svg {
+  transform: translateX(4px);
+}
+
+.svc-cs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.4vw, 2.25rem);
+  align-items: stretch;
+}
+
+.svc-cs-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: linear-gradient(155deg, rgba(12, 8, 34, 0.82) 0%, rgba(2, 0, 20, 0.72) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px 44px 10px 44px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  overflow: hidden;
+  transition:
+    border-color 0.4s ease,
+    transform 0.5s cubic-bezier(0.2, 1, 0.3, 1),
+    box-shadow 0.45s ease;
+}
+
+.svc-cs-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    360px circle at var(--mouse-x, -260px) var(--mouse-y, -260px),
+    rgba(138, 92, 246, 0.16),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.svc-cs-card:hover,
+.svc-cs-card:focus-visible {
+  border-color: rgba(138, 92, 246, 0.55);
+  transform: translateY(-7px);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    0 0 36px rgba(138, 92, 246, 0.18);
+}
+
+.svc-cs-card:hover::before,
+.svc-cs-card:focus-visible::before {
+  opacity: 1;
+}
+
+.svc-cs-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #070514;
+}
+
+.svc-cs-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.75s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.svc-cs-card:hover .svc-cs-img,
+.svc-cs-card:focus-visible .svc-cs-img {
+  transform: scale(1.06);
+}
+
+.svc-cs-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(6, 4, 22, 0.94) 0%,
+    rgba(6, 4, 22, 0.25) 45%,
+    rgba(6, 4, 22, 0.18) 100%
+  );
+  pointer-events: none;
+}
+
+.svc-cs-category {
+  position: absolute;
+  left: 1.25rem;
+  bottom: 1rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(12, 8, 34, 0.78);
+  border: 1px solid rgba(138, 92, 246, 0.4);
+  color: rgb(206, 198, 255);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.svc-cs-body {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.75rem 1.85rem 2rem;
+}
+
+.svc-cs-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.svc-cs-metric {
+  font-family: var(--font-heading);
+  font-size: clamp(1.22rem, 1.55vw, 1.48rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: rgb(196, 181, 253);
+}
+
+.svc-cs-metric-sub {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: rgba(245, 245, 247, 0.56);
+}
+
+.svc-cs-client {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 1.9vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  margin: 0 0 0.8rem;
+}
+
+.svc-cs-desc {
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  line-height: 1.62;
+  color: rgba(245, 245, 247, 0.7);
+  margin: 0 0 1.6rem;
+}
+
+.svc-cs-footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.svc-cs-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+  transition: color 0.3s ease;
+}
+
+.svc-cs-read-more svg {
+  color: var(--impulse-violet);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.svc-cs-card:hover .svc-cs-read-more,
+.svc-cs-card:focus-visible .svc-cs-read-more {
+  color: rgb(206, 198, 255);
+}
+
+.svc-cs-card:hover .svc-cs-read-more svg,
+.svc-cs-card:focus-visible .svc-cs-read-more svg {
+  transform: translateX(6px);
+}
+
+@media (max-width: 1080px) {
+  .svc-cs-header {
+    flex-wrap: wrap;
+  }
+
+  .svc-cs-title {
+    white-space: normal;
+  }
+
+  .svc-cs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .svc-case-studies {
+    padding: 4.5rem 0;
+  }
+
+  .svc-cs-header {
+    align-items: flex-start;
+    margin-bottom: 2.25rem;
+  }
+
+  .svc-cs-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .svc-cs-card {
+    border-radius: 10px 32px 10px 32px;
+  }
+
+  .svc-cs-body {
+    padding: 1.45rem 1.45rem 1.65rem;
+  }
+}
