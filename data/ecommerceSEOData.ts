@@ -1,11 +1,11 @@
 export const ecommerceSEOData = {
   "hero": {
     "headlineParts": [
-      "Your Store Is Open.",
-      "The Route to It May Not Be."
+      "eCommerce SEO Agency",
+      "Built to Turn Searches Into Orders."
     ],
-    "headlineAccent": "The Route to It May Not Be.",
-    "description": "Your products can be live, priced well, and ready to sell. But shoppers do not always start at your store. They search, compare, filter, read reviews, check marketplaces, and choose whoever feels easier to trust. Impulse Digital builds eCommerce SEO systems that make your products easier to find, understand, and buy.",
+    "headlineAccent": "Built to Turn Searches Into Orders.",
+    "description": "Your products can be live, priced well, and ready to ship, yet shoppers still start on Google, marketplaces, and AI shopping assistants before visiting your store. As a specialist eCommerce SEO agency in Mumbai serving D2C and retail brands across India, Impulse Digital fixes category architecture, filter bloat, and product-page clarity so ready buyers find your store first.",
     "buttons": [
       {
         "text": "Find Your Store's Search Gaps",
@@ -112,7 +112,7 @@ export const ecommerceSEOData = {
     "outro": "The issue is not always demand.\nSometimes the demand is already there.\nIt is just landing somewhere else."
   },
   "whenToUse": {
-    "title": "We Build eCommerce SEO Around the Shopping Decision",
+    "title": "What Our eCommerce SEO Services Cover Across Your Store",
     "paragraphs": [
       "eCommerce SEO becomes weak when the store is treated like a catalogue.",
       "Products are added. Collections are created. Descriptions are copied. Filters multiply. Blogs chase traffic. Reports show sessions.",
@@ -132,7 +132,7 @@ export const ecommerceSEOData = {
     "punchline": ["Not more clicks.", "Fewer shoppers lost between search and cart."]
   },
   "process": {
-    "title": "How We Build eCommerce SEO That Compounds",
+    "title": "How Our eCommerce SEO Agency Grows Non-Brand Store Revenue",
     "steps": [
       {
         "num": "1.",
@@ -163,7 +163,7 @@ export const ecommerceSEOData = {
     "footer": "The aim is not to make the store look busier.\n\nThe aim is to make organic discovery bring shoppers closer to buying."
   },
   "fit": {
-    "title": "eCommerce SEO Is Right for You If",
+    "title": "eCommerce SEO Services Is Right for You If",
     "list": [
       "Your store is live, but organic sales are not strong enough.",
       "Your product pages need more visibility and persuasion.",
@@ -197,39 +197,39 @@ export const ecommerceSEOData = {
     "footnote": "No product-page stuffing. No empty traffic. No ranking theatre. Just eCommerce SEO built to help ready shoppers move."
   },
   "faq": {
-    "title": "What to Know Before You Optimise Your Store",
+    "title": "Questions to Ask Before Hiring an eCommerce SEO Agency",
     "items": [
       {
-        "q": "What is eCommerce SEO?",
-        "a": "eCommerce SEO improves how online stores are found, understood, and trusted through search. It focuses on product pages, category pages, technical structure, content, internal linking, schema, and conversion-led discovery."
+        "q": "What do your eCommerce SEO services in Mumbai include for D2C and retail brands?",
+        "a": "Our eCommerce SEO services in Mumbai cover full technical store audits, category and collection architecture, product page optimisation, faceted filter controls, Product and Review schema markup, and internal linking from buying guides to commercial collections. Whether your store runs on Shopify, WooCommerce, Magento, or a custom build, we align technical health directly with organic revenue and lower dependence on paid ads."
       },
       {
         "q": "How is eCommerce SEO different from traditional SEO?",
         "a": "Traditional SEO often focuses on service pages, blogs, and business websites. eCommerce SEO works with product depth, category architecture, filters, variants, stock behaviour, reviews, product content, and buying journeys."
       },
       {
-        "q": "What parts of the store do you optimise?",
-        "a": "We can optimise product pages, category pages, metadata, descriptions, internal linking, schema inputs, image signals, collection pages, buying guides, FAQs, technical structure, and conversion paths."
+        "q": "How does an eCommerce SEO agency handle thousands of product variants and filter URLs without hurting rankings?",
+        "a": "Uncontrolled colour, size, price, and sort filters are the most common reason large Indian online stores stall in Google Search. As an eCommerce SEO agency, we audit server crawl logs and Search Console indexation reports to decide which high-demand filter combinations deserve clean, indexable landing pages and which low-value parameter URLs should be canonicalised or blocked from crawling."
       },
       {
-        "q": "Why do product pages fail to rank?",
-        "a": "Product pages often fail because they have thin descriptions, weak metadata, duplicate content, poor internal linking, slow load times, missing schema, unclear intent, or too little useful information for shoppers and search engines."
+        "q": "Which eCommerce platforms does your eCommerce SEO company support?",
+        "a": "Our eCommerce SEO company works across Shopify, Shopify Plus, WooCommerce, Magento (Adobe Commerce), BigCommerce, and custom headless storefronts. Each platform has specific technical quirks, such as Shopify's default /collections/ canonical paths or WooCommerce's slow database queries on large catalogues, and we write platform-specific developer tickets so fixes deploy cleanly."
       },
       {
-        "q": "Why are category pages important?",
-        "a": "Category pages often capture high-intent searches before a shopper chooses a specific product. Strong category pages help organise demand, improve discovery, and guide shoppers toward the right product."
+        "q": "How should online stores handle out-of-stock or discontinued products without losing SEO equity?",
+        "a": "Deleting out-of-stock product URLs immediately throws away accumulated backlinks and search history. For temporarily unavailable items, we keep the page live with clear restock notices and links to close in-stock alternatives. For permanently discontinued SKUs that still hold external links or traffic, we set up direct 301 redirects to the closest matching replacement product or parent category page."
       },
       {
-        "q": "Can SEO help improve sales, not just traffic?",
-        "a": "Yes, when SEO is connected to product clarity, category structure, trust signals, page experience, and conversion paths. Traffic alone is not the goal. Movement toward cart and purchase is."
+        "q": "How do your eCommerce SEO services help our products appear in ChatGPT, Gemini, and Google AI Overviews?",
+        "a": "Shoppers increasingly ask Gemini, ChatGPT, and Perplexity to recommend products by budget, material, or use case before opening individual stores. We structure clear specification tables, verified review signals, and valid Product, Offer, and AggregateRating schema while confirming that search and answer crawlers can access your storefront without firewall blocks."
       },
       {
-        "q": "Do you work on technical eCommerce SEO?",
-        "a": "Yes. We review crawlability, indexation, site architecture, Core Web Vitals, duplicate content, filters, URL structures, internal linking, schema inputs, and other technical issues that affect performance."
+        "q": "How long does it take to see organic sales growth from eCommerce SEO?",
+        "a": "Technical fixes such as resolving duplicate filter bloat, broken canonicals, and missing product schema often improve crawl efficiency and category impressions within 4 to 6 weeks. Meaningful compounding growth in non-brand category rankings and organic store revenue typically builds over 3 to 6 months as collection pages gain internal authority and buyer-intent content matures."
       },
       {
-        "q": "Can you support Shopify SEO?",
-        "a": "Yes. Shopify SEO can include product and collection optimisation, metadata, internal linking, technical checks, content recommendations, speed inputs, and search-led store structure improvements."
+        "q": "How do you measure eCommerce SEO ROI beyond basic website traffic?",
+        "a": "Sessions alone do not pay for inventory. We connect Google Search Console and GA4 eCommerce tracking to report on non-brand category rankings, organic product views, add-to-cart rate, organic checkout conversion rate, and net revenue contribution by collection. That gives your leadership team a clear view of how organic search lowers blended customer acquisition cost alongside Meta and Google Shopping ads."
       },
       {
         "q": "How do you measure eCommerce SEO success?",
