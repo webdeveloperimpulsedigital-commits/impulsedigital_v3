@@ -314,7 +314,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 72594,
+      "htmlSize": 72598,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -401,7 +401,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20325,
+      "htmlSize": 52363,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -488,7 +488,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 70285,
+      "htmlSize": 20218,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -575,7 +575,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 75345,
+      "htmlSize": 20434,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -633,7 +633,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 57951,
+      "htmlSize": 20262,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -691,7 +691,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74430,
+      "htmlSize": 20323,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -720,7 +720,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 56708,
+      "htmlSize": 20596,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -778,7 +778,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 59044,
+      "htmlSize": 20240,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -865,7 +865,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 71719,
+      "htmlSize": 20437,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1126,7 +1126,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 58564,
+      "htmlSize": 20260,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1184,7 +1184,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 58258,
+      "htmlSize": 20250,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1300,7 +1300,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 71257,
+      "htmlSize": 20246,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1358,7 +1358,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 58166,
+      "htmlSize": 20258,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1503,7 +1503,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 59671,
+      "htmlSize": 20244,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1590,7 +1590,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 57865,
+      "htmlSize": 20250,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1619,7 +1619,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 72069,
+      "htmlSize": 20422,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1677,7 +1677,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 59821,
+      "htmlSize": 20278,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1706,7 +1706,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 58361,
+      "htmlSize": 20528,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1793,7 +1793,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 20580,
+      "htmlSize": 20256,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1822,7 +1822,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 71750,
+      "htmlSize": 20230,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1992,6 +1992,35 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/ae/blog/ramadan-ads-vs-seo-uae": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 65055,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 3600,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/ae/blog/[slug]",
+      "dataRoute": "/ae/blog/ramadan-ads-vs-seo-uae.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/ae/blog/ramadan-search-behaviour-uae": {
       "routeType": "page",
       "response": "complete",
@@ -2054,7 +2083,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 73343,
+      "htmlSize": 20440,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2257,7 +2286,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 69509,
+      "htmlSize": 20232,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2373,7 +2402,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61453,
+      "htmlSize": 20258,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2460,7 +2489,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 57177,
+      "htmlSize": 20240,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -3145,7 +3174,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 95762,
+      "htmlSize": 99210,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4769,7 +4798,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 72154,
+      "htmlSize": 39037,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4794,11 +4823,40 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/blog/2027-b2b-marketing-budget-questions": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18659,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 3600,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/blog/[slug]",
+      "dataRoute": "/blog/2027-b2b-marketing-budget-questions.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/blog/5-best-ways-to-use-social-media-for-employer-branding-in-2024": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 75640,
+      "htmlSize": 18711,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4827,7 +4885,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18719,
+      "htmlSize": 18925,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4856,7 +4914,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18886,
+      "htmlSize": 18719,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4872,6 +4930,35 @@
       "initialExpireSeconds": 31536000,
       "srcRoute": "/blog/[slug]",
       "dataRoute": "/blog/5-social-media-mistakes-small-businesses-make-and-how-to-fix-them.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/blog/60000-month-seo-proposal-scope-india": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18661,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 3600,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/blog/[slug]",
+      "dataRoute": "/blog/60000-month-seo-proposal-scope-india.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -4914,7 +5001,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18817,
+      "htmlSize": 73990,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4943,7 +5030,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74367,
+      "htmlSize": 18661,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -4972,7 +5059,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61806,
+      "htmlSize": 18851,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5088,7 +5175,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 65227,
+      "htmlSize": 19171,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5175,7 +5262,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 50798,
+      "htmlSize": 18655,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5233,7 +5320,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18733,
+      "htmlSize": 18962,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5262,7 +5349,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18937,
+      "htmlSize": 57972,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5349,7 +5436,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 74191,
+      "htmlSize": 18754,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5374,11 +5461,40 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/blog/chatgpt-vs-gemini-b2b-marketing-brief": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18663,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 3600,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/blog/[slug]",
+      "dataRoute": "/blog/chatgpt-vs-gemini-b2b-marketing-brief.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/blog/chatgpts-ai-search-update-2024-transforming-search-capabilities": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18715,
+      "htmlSize": 18866,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5407,7 +5523,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19084,
+      "htmlSize": 18693,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5494,7 +5610,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 70209,
+      "htmlSize": 18929,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5523,7 +5639,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61110,
+      "htmlSize": 18900,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5552,7 +5668,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 66622,
+      "htmlSize": 18859,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5581,7 +5697,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 54871,
+      "htmlSize": 18733,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5668,7 +5784,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 57669,
+      "htmlSize": 18957,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5697,7 +5813,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61805,
+      "htmlSize": 18655,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5726,7 +5842,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18957,
+      "htmlSize": 61590,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5755,7 +5871,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61751,
+      "htmlSize": 18643,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5784,7 +5900,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 67910,
+      "htmlSize": 18657,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5871,7 +5987,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 75419,
+      "htmlSize": 18750,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5929,7 +6045,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 80272,
+      "htmlSize": 18719,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -5954,40 +6070,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/blog/googles-august-2024-core-update": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 18651,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/blog/[slug]",
-      "dataRoute": "/blog/googles-august-2024-core-update.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
     "/blog/healthcare-digital-marketing-india-2026": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18980,
+      "htmlSize": 55371,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6016,7 +6103,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19146,
+      "htmlSize": 18705,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6074,7 +6161,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 69153,
+      "htmlSize": 19003,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6103,7 +6190,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18761,
+      "htmlSize": 19022,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6132,7 +6219,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61309,
+      "htmlSize": 19006,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6161,7 +6248,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18691,
+      "htmlSize": 19107,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6186,40 +6273,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/blog/how-googles-ai-update-is-evolving-search-efficiency": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 75689,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/blog/[slug]",
-      "dataRoute": "/blog/how-googles-ai-update-is-evolving-search-efficiency.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
     "/blog/how-googles-algorithm-updates-impact-your-rankings": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18966,
+      "htmlSize": 18689,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6248,7 +6306,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 92548,
+      "htmlSize": 19156,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6277,7 +6335,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19012,
+      "htmlSize": 18705,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6306,7 +6364,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 63382,
+      "htmlSize": 19375,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6335,7 +6393,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 54141,
+      "htmlSize": 18731,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6389,35 +6447,6 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/blog/how-to-make-social-media-videos-that-capture-attention": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 18697,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/blog/[slug]",
-      "dataRoute": "/blog/how-to-make-social-media-videos-that-capture-attention.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
     "/blog/how-to-rank-google-local-pack-2026": {
       "routeType": "page",
       "response": "complete",
@@ -6451,7 +6480,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18735,
+      "htmlSize": 19036,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6538,7 +6567,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18907,
+      "htmlSize": 18665,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6567,7 +6596,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18735,
+      "htmlSize": 19025,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6654,7 +6683,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 60910,
+      "htmlSize": 18874,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6670,6 +6699,35 @@
       "initialExpireSeconds": 31536000,
       "srcRoute": "/blog/[slug]",
       "dataRoute": "/blog/local-seo-mumbai-thane-businesses.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/blog/manufacturing-product-pages-ai-search-clarity": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 18679,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": 3600,
+      "initialExpireSeconds": 31536000,
+      "srcRoute": "/blog/[slug]",
+      "dataRoute": "/blog/manufacturing-product-pages-ai-search-clarity.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -6741,7 +6799,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 56963,
+      "htmlSize": 19143,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6770,7 +6828,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 73217,
+      "htmlSize": 19335,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6828,7 +6886,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18859,
+      "htmlSize": 18633,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6857,7 +6915,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18913,
+      "htmlSize": 18681,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6886,7 +6944,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 60115,
+      "htmlSize": 18941,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6944,7 +7002,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 59491,
+      "htmlSize": 18635,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -6973,7 +7031,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18739,
+      "htmlSize": 18661,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7002,7 +7060,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18808,
+      "htmlSize": 66046,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7031,7 +7089,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18707,
+      "htmlSize": 51111,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7060,7 +7118,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61890,
+      "htmlSize": 18850,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7089,7 +7147,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 52572,
+      "htmlSize": 18964,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7118,7 +7176,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18715,
+      "htmlSize": 53847,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7172,40 +7230,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/blog/top-18-ai-tools-for-video-editing-and-creation": {
-      "routeType": "page",
-      "response": "complete",
-      "compute": "static",
-      "htmlSize": 103226,
-      "experimentalBypassFor": [
-        {
-          "type": "header",
-          "key": "next-action"
-        },
-        {
-          "type": "header",
-          "key": "content-type",
-          "value": "multipart/form-data;.*"
-        }
-      ],
-      "initialRevalidateSeconds": 3600,
-      "initialExpireSeconds": 31536000,
-      "srcRoute": "/blog/[slug]",
-      "dataRoute": "/blog/top-18-ai-tools-for-video-editing-and-creation.rsc",
-      "allowHeader": [
-        "host",
-        "x-matched-path",
-        "x-prerender-revalidate",
-        "x-prerender-revalidate-if-generated",
-        "x-next-revalidated-tags",
-        "x-next-revalidate-tag-token"
-      ]
-    },
     "/blog/top-6-tools-for-ai-video-generator-tools": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18669,
+      "htmlSize": 18860,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7234,7 +7263,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 19002,
+      "htmlSize": 76184,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7495,7 +7524,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 53821,
+      "htmlSize": 18912,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7524,7 +7553,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18982,
+      "htmlSize": 18719,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7553,7 +7582,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 56693,
+      "htmlSize": 18707,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7611,7 +7640,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 71042,
+      "htmlSize": 18967,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7640,7 +7669,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 18880,
+      "htmlSize": 18719,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7669,7 +7698,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 60286,
+      "htmlSize": 18867,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -7978,7 +8007,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 100353,
+      "htmlSize": 104861,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -10239,8 +10268,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "6967475fe2a67ae5c3c79c9db79a55e7",
-    "previewModeSigningKey": "1c60e75fa9dd65319ad3f66d90b5501120362bacd2691f352aade52c0518b451",
-    "previewModeEncryptionKey": "87f57600ce46c82bbdd39783acc96e72c84b508ffb6049cccd88d79252252e08"
+    "previewModeId": "4236cc42e740dfbe41aa0f71f0e853b8",
+    "previewModeSigningKey": "72eca9278fcb93e68aacd1ae2a883e2d8d642799480eb970451630820bceaf47",
+    "previewModeEncryptionKey": "0a0b1d564f461eaac03413337532160f913426a01666e9f36d0b766d629374d9"
   }
 }
