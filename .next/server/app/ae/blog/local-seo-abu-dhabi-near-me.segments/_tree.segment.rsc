@@ -7,9 +7,10 @@
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=optional","style"]
 :HL["https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css","style",{"media":"print"}]
 :HL["/css/blog.css?v=1","style"]
+:HL["https://impulsedigital.co.in/ae/blog/wp-content/uploads/2026/12/local-seo-abu-dhabi-near-me.webp","image"]
 5:[["children",{"s":"__PAGE__","h":160}]]
 4:[["children",{"s":{"n":"slug","t":"d","k":"local-seo-abu-dhabi-near-me","s":["sitemap-index"]},"h":96,"c":"$Q5"}]]
 3:[["children",{"s":"blog","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"ae","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(ae)","h":48,"c":"$Q2"}]]
-0:{"b":"gcgEynl0yqfyjN1EBflK0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SoXl7qA_j-eKS50CdHxcv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
