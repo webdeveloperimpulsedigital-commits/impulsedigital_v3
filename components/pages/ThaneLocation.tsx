@@ -37,8 +37,7 @@ const ThaneLocation: React.FC = () => {
   }, []);
 
   const headline = `Digital Marketing Agency in Thane`;
-  const description = `Headquartered in Wagle Industrial Estate, Thane West, Impulse Digital is a full - service digital marketing agency in Thane built for measurable pipeline.Backed by 34 + years of senior leadership, we have delivered 20x verified leads for <a href="/case-studies/electromech/" target="_blank" rel="noopener noreferrer">ElectroMech</a>, 12, 548 + customer journeys for <a href="/case-studies/hul/" target="_blank" rel="noopener noreferrer">HUL</a>, and 5.49M plays for <a href="/case-studies/uppercase/" target="_blank" rel="noopener noreferrer">Uppercase</a> through Growth Intelligence, AI Marketing Systems, SEO, social media, paid media, and web development.
-< br > Choose Impulse Digital - your trusted digital marketing company in Thane.`;
+  const description = `Headquartered in Wagle Industrial Estate, Thane West, Impulse Digital is a full - service digital marketing agency in Thane built for measurable pipeline.Backed by 34 + years of senior leadership, we have delivered 20x verified leads for <a href="/case-studies/electromech/" target="_blank" rel="noopener noreferrer">ElectroMech</a>, 12, 548 + customer journeys for <a href="/case-studies/hul/" target="_blank" rel="noopener noreferrer">HUL</a>, and 5.49M plays for <a href="/case-studies/uppercase/" target="_blank" rel="noopener noreferrer">Uppercase</a> through Growth Intelligence, AI Marketing Systems, SEO, social media, paid media, and web development. Choose Impulse Digital - your trusted digital marketing company in Thane.`;
 
   return (
     <main id="main-content">
