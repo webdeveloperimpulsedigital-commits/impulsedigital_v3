@@ -7,12 +7,12 @@ import { withRegistryMetadata } from '@/seo/registries/pages';
 
 export const metadata: Metadata = withRegistryMetadata('/digital-marketing-agency-in-thane/', {
   title: 'Digital Marketing Agency in Thane | Impulse Digital',
-  description: 'Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane.',
+  description: 'Headquartered in Wagle Industrial Estate, Thane. Full-service digital marketing agency in Thane for SEO, social media, performance ads, and web builds.',
   keywords: 'digital marketing agency in thane, digital marketing company thane, digital marketing service in thane, impulse digital',
   robots: { index: true, follow: true },
   openGraph: {
     title: 'Digital Marketing Agency in Thane | Impulse Digital',
-    description: 'Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane.',
+    description: 'Headquartered in Wagle Industrial Estate, Thane. Full-service digital marketing agency in Thane for SEO, social media, performance ads, and web builds.',
     url: `${SITE_URL}/digital-marketing-agency-in-thane/`,
     images: [{ url: `https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg` }],
     type: 'website',
@@ -21,7 +21,7 @@ export const metadata: Metadata = withRegistryMetadata('/digital-marketing-agenc
   twitter: {
     card: 'summary_large_image',
     title: 'Digital Marketing Agency in Thane | Impulse Digital',
-    description: 'Impulse Digital is a leading digital marketing agency in Thane offering SEO, social media, content, and performance marketing solutions for businesses in Thane.',
+    description: 'Headquartered in Wagle Industrial Estate, Thane. Full-service digital marketing agency in Thane for SEO, social media, performance ads, and web builds.',
     images: [`https://www.theimpulsedigital.com/ImpulseDigital_Logo.svg`],
     site: '@impulsedigi',
   },

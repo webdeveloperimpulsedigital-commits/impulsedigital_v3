@@ -26,8 +26,8 @@ export const thaneLocationFaqs: FAQItem[] = [
     "answer": "Yes, we work with clients across Mumbai, Pune, and other cities in India as well as globally. Our team is equipped to manage projects remotely while maintaining seamless communication and performance tracking."
   },
   {
-    "question": "How long does it take to see results from digital marketing services in thane?",
-    "answer": "It depends on the service. The timeline depends on the digital marketing services in Thane you are investing in. Search Engine Optimisation the most compounding channel in our Brand Infrastructure suite typically takes 3 to 6 months to show significant ranking and traffic improvement, with results strengthening every month thereafter. Social Media Marketing and paid performance channels can generate qualified leads within 2 to 4 weeks. AI Video Production and Generative Search Optimisation through our AI Marketing Systems pillar can accelerate content velocity and search visibility significantly faster than traditional production cycles. A blended strategy across all three pillars consistently delivers the best combination of short-term leads and long-term authority."
+    "question": "How long does it take to see results from digital marketing services in Thane?",
+    "answer": "The timeline depends on the digital marketing services in Thane you are investing in. Search Engine Optimisation the most compounding channel in our Brand Infrastructure suite typically takes 3 to 6 months to show significant ranking and traffic improvement, with results strengthening every month thereafter. Social Media Marketing and paid performance channels can generate qualified leads within 2 to 4 weeks. AI Video Production and Generative Search Optimisation through our AI Marketing Systems pillar can accelerate content velocity and search visibility significantly faster than traditional production cycles. A blended strategy across all three pillars consistently delivers the best combination of short-term leads and long-term authority."
   },
   {
     "question": "Do you offer a free consultation or strategy session for digital marketing services?",
