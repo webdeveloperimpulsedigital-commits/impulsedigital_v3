@@ -11,4 +11,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"manufacturing-product-pages-ai-search-clarity","s":["sitemap-index"]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(in)","h":48,"c":"$Q2"}]]
-0:{"b":"SoXl7qA_j-eKS50CdHxcv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"C4cXel0FDgtVrnkx0GnRy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
